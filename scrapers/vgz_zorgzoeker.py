@@ -44,7 +44,10 @@ def parse(result: dict) -> dict | None:
     status, cap = STATUSES.get(str(info.get("contractStatus")), (None, False))
     if not status or not info.get("agbCode"):
         return None
-    row = {"name": info.get("naam"), "agb": str(info["agbCode"]).zfill(8),
+    # agbCode is the AGB of the establishment (vestiging), agbCodeOnderneming that of the organisation;
+    # for most hospitals they are the same
+    org = info.get("agbCodeOnderneming") or info["agbCode"]
+    row = {"name": info.get("naam"), "agb": str(org).zfill(8), "agb_vestiging": str(info["agbCode"]).zfill(8),
            "postcode": str(info.get("postcode") or "").replace(" ", "").upper(),
            "address": f"{info.get('straat') or ''} {info.get('huisnummer') or ''}".strip(),
            "city": str(info.get("plaatsnaam") or "").title(), "status": status, "omzetplafond": cap,

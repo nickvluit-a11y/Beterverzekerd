@@ -179,6 +179,12 @@ def match_by_agb(entries: pd.DataFrame, locations: pd.DataFrame) -> pd.DataFrame
     compatible location at the same postcode (placeholder 00000000 or verified register alias) with
     a similar name; else the organisation (location unknown)."""
     known = set(locations["location_key"])
+    # the establishment's own AGB code is the most reliable key (Zorginzicht: locatie_agb; VGZ: agbCode)
+    by_vestiging = {}
+    if "locatie_agb" in locations:
+        for vk, lk in zip(locations["locatie_agb"], locations["location_key"]):
+            if isinstance(vk, str) and valid_agb(vk):
+                by_vestiging.setdefault(vk.zfill(8), set()).add(lk)
     by_postcode = locations.groupby("postcode")
     orgs = {a for a in locations["organisatie_agb"].dropna() if valid_agb(a)}
     keys, agbs, levels = [], [], []
@@ -189,7 +195,13 @@ def match_by_agb(entries: pd.DataFrame, locations: pd.DataFrame) -> pd.DataFrame
         pc = str(e.postcode).replace(" ", "").upper() if e.postcode is not None and not pd.isna(e.postcode) else ""
         city = str(e.city) if has_city and e.city is not None and not pd.isna(e.city) else ""
         key, level = f"{agb}-{pc}", None
-        if valid_agb(agb) and key in known:
+        vest = getattr(e, "agb_vestiging", None)
+        vest = str(vest).zfill(8) if isinstance(vest, str) and vest.strip() else ""
+        vest_hits = by_vestiging.get(vest, set()) if valid_agb(vest) else set()
+        if len(vest_hits) == 1:
+            key, level = next(iter(vest_hits)), "locatie"
+            agb = locations.loc[locations["location_key"] == key, "organisatie_agb"].iloc[0]
+        elif valid_agb(agb) and key in known:
             level = "locatie"
         elif pc in by_postcode.groups:
             here = by_postcode.get_group(pc)
