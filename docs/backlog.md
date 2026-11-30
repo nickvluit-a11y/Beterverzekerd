@@ -2,10 +2,14 @@
 
 Dingen die bewust wachten. Bovenaan staat wat het eerst weer opgepakt wordt.
 
-## Nieuwe look (in overleg, 30-11-2026)
-De app oogt als een standaard AI-webapp en reageert traag (Streamlit bouwt bij elke klik de pagina opnieuw op).
-Voorstel: nieuwe voorkant als gewone website met alle data in de browser; pijplijn, data en tests blijven.
-Eerst 2–3 klikbare ontwerprichtingen, dan bouwen. Open vragen aan Nick: Streamlit eruit? Zelf zichtbaar of neutraal merk?
+## Naam kiezen (30-11-2026)
+"Beterverzekerd" zet de verzekering voorop; de kern is kwaliteit. Werktitel blijft tot er een betere is.
+Wensen van Nick: iets met "zorg", opvallend, positief (niet negatief beladen).
+Al afgewezen: Beterbehandeld, Zorgpeil, Zorgmaat, Zorgklasse, Goedezorg, Goedgekozen, Bewezen Beter, Zorgkeuze,
+Kieskwaliteit, Zorgloep, Zorgradar, ZorgOps, Hulpbijzorg, Zorgkeurmerk, Zorgzoeker (= naam van de VGZ/ZK-tool),
+ZoekZelfZorg, Zorgvoorkwaliteit, Geenzorgen, BetereZorg.
+Niet gebruiken: namen die lijken op Zorginzicht, Zorgzoeker/Zorgvinder, Kiesbeter, Zorgwijzer, Zorgkaart.
+Bij een kandidaat: .nl vrij? BOIP-merkenregister? al in gebruik in de zorg? Daarna naam in site, logo, login en teksten.
 
 ## Galblaas verwijderen (geparkeerd 30-11-2026, besluit eigenaar)
 Klaar: ingreep in `data/manual/procedures.csv`, NZa-wachttijden (66 locaties), VGZ-status Chirurgie, indicatorgids 2024

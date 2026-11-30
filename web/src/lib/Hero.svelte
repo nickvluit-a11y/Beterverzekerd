@@ -182,7 +182,10 @@
     .go { justify-content: center; }
   }
   @media (max-width: 560px) {
-    .form { grid-template-columns: minmax(0, 1fr); }
+    /* on a phone the hero fills the first screen: a lighter blue and less padding keep it airy */
+    .hero { background: linear-gradient(160deg, #1D4FE0 0%, #3B82FF 100%); padding: 1.75rem 1.1rem 1.4rem; gap: 1rem; }
+    .form { grid-template-columns: minmax(0, 1fr); gap: .75rem; }
+    input, .picker-btn, select, .go { height: 56px; }
     .cross { width: 56px; top: 14px; right: 10px; }
     h1 { padding-right: 48px; }
   }
