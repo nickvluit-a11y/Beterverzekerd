@@ -1,5 +1,5 @@
 source: https://www.skbwinterswijk.nl/wachttijden
-fetched: 2026-11-26
+fetched: 2026-11-30
 
 Wachttijden
 Naar de hoofdinhoud

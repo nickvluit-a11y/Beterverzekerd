@@ -1,5 +1,5 @@
 source: https://www.viecuri.nl/naar-het-ziekenhuis/wachttijden/
-fetched: 2026-11-26
+fetched: 2026-11-30
 
 Wachttijden
 direct naar inhoud
@@ -34,12 +34,12 @@ Diagnostiek, 24-uurs ECG (Holter)
 *
 Cardiologie
 Behandeling, dotteren
-27
+25
 *
 *
 Cardiologie
 Behandeling, hartkatheterisatie
-27
+25
 *
 *
 Chirurgie
@@ -75,12 +75,12 @@ Polikliniek, algemeen
 90
 Dermatologie
 Behandeling, spataderen
-195
+59
 69
 *
 Dermatologie
 Behandeling, Mohs-chirurgie
-81
+88
 *
 *
 Geriatrie
@@ -95,7 +95,7 @@ Polikliniek, algemeen
 *
 Gynaecologie
 Behandeling, baarmoederverwijdering
-71
+67
 *
 *
 Gynaecologie
@@ -110,7 +110,7 @@ Behandeling, Intra-Uteriene Inseminatie (IUI)
 *
 Gynaecologie
 Behandeling, operatie urine-incontinentie en/of verzakking bij vrouw
-56
+52
 *
 *
 Interne Geneeskunde
@@ -130,17 +130,17 @@ Polikliniek, algemeen
 *
 Keel-, neus- en oorheelkunde (KNO)
 Behandeling, plaatsen buisjes
-27
+22
 *
 *
 Keel-, neus-, en oorheelkunde (KNO)
 Behandeling, operatie van afwijkingen van neustussenschot
-155
+154
 *
 *
 Keel-, neus- en oorheelkunde (KNO)
 Behandeling, tonsillectomie/adenotomie
-47
+42
 *
 *
 Keel-, neus- en oorheelkunde (KNO)
@@ -303,7 +303,7 @@ Behandeling, kijkoperatie knie (diagnostisch en/of therapeutisch)
 *
 Orthopedie
 Behandeling, operatie meniscus en/of kniebanden
-56
+50
 *
 *
 Plastische chirurgie
@@ -318,12 +318,12 @@ Behandeling, triggerfingerrelease
 *
 Plastische chirurgie
 Behandeling, borstreconstructie
-147
+179
 *
 *
 Plastische chirurgie
 Behandeling, operatie contractuur van Dupuytren
-69
+66
 *
 *
 Pijnbestrijding (anesthesiologie)
@@ -348,7 +348,7 @@ Polikliniek, algemeen
 27
 Urologie
 Behandeling, vergrote prostaat
-35
+53
 *
 *
 Urologie
@@ -358,7 +358,7 @@ Behandeling, vergruizing niersteen
 *
 Urologie
 Behandeling, besnijdenis
-**
+57
 *
 *
 Urologie

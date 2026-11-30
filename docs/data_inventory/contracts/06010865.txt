@@ -127,42 +127,42 @@ U vindt de gecontracteerde zorgverzekeraars Bijzondere Tandheelkunde onder deze 
 Aan deze pagina kunnen geen rechten worden ontleend.
 Zorgverzekeraar
 Label
-Status 2025
 Status 2026
+Status 2027
 Zilveren Kruis
 Zilveren Kruis
 contract
-contract
+in onderhandeling
 De Friesland
 contract
-contract
+in onderhandeling
 www.fbto.nl FBTO
 contract
-contract
+in onderhandeling
 Interpolis
 contract
-contract
+in onderhandeling
 De christelijke zorgverzekeraar
 contract
-contract
+in onderhandeling
 ZieZo
-contract
+in onderhandeling
 CZ
 CZ
 contract
-contract
+in onderhandeling
 CZdirect
 contract
-contract
+in onderhandeling
 Just
 contract
-contract
+in onderhandeling
 Nationale-Nederlanden
 contract
-contract
+in onderhandeling
 OHRA
 contract
-contract
+in onderhandeling
 EUcare
 Aevitae
 contract
@@ -173,38 +173,41 @@ contract
 VGZ
 IZA
 contract
-contract
+in onderhandeling
 IZZ (door VGZ)
 contract
-contract
+in onderhandeling
 UMC
 contract
-contract
+in onderhandeling
 Univé
 contract
-contract
+in onderhandeling
 VGZ
 contract
-contract
+in onderhandeling
 VGZBewuzt
 contract
-contract
+in onderhandeling
 Zekur
 contract
-contract
+in onderhandeling
 United Consumers
 contract
+in onderhandeling
+ONVZ
 contract
+in onderhandeling
 Menzis
 Anderzorg
 contract
-contract
+in onderhandeling
 Menzis
 contract
-contract
+in onderhandeling
 VinkVink
 contract
-contract
+in onderhandeling
 ASR
 a.s.r.
 contract
@@ -223,24 +226,14 @@ Salland Zorgverzekeraar
 Salland
 contract
 contract
-ONVZ
-ONVZ
-contract
-contract
-VvAA
-contract
-contract
 Zorg en Zekerheid
 AZVZ
 contract
-contract
+in onderhandeling
 Zorg en Zekerheid
 contract
-contract
-CIGNA
-CIGNA
-contract
-contract
+in onderhandeling
+Deze tabel wordt tweewekelijks bijgewerkt. Laatste update: 27 november 2026
 Bijzondere Tandheelkunde
 Lijst Gecontracteerde zorgverzekeraars CBT 2016-2018 20180312.pdf Gecontracteerde zorgverzekeraars Bijzondere Tandheelkunde >
 Gecontracteerde zorgverzekeraars

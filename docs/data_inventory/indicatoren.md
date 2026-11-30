@@ -2,6 +2,12 @@
 
 Automatisch gemaakt door `pipeline/zorginzicht_ingest.py`. `ratio` = aantal rijen met een noemer (alleen die indicatoren kunnen we statistisch vergelijken).
 
+## galblaas
+
+| code | nr | type | eenheid | thema | indicator | jaren | ratio |
+|---|---|---|---|---|---|---|---|
+| INID000128 | 1 | Uitkomst | Percentage | Heropname | Percentage patiënten dat binnen 30 dagen na de galblaasverwijdering heropgenomen is geweest vanwege een complicatie | 2022,2024,2025 | 214 |
+
 ## heup
 
 | code | nr | type | eenheid | thema | indicator | jaren | ratio |

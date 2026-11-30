@@ -1,5 +1,5 @@
 source: https://www.olvg.nl/uw-bezoek-aan-olvg/wachttijden
-fetched: 2026-11-26
+fetched: 2026-11-30
 
 Wachttijden per specialisatie en locatie | OLVG | OLVG
 Uw bezoek aan OLVG

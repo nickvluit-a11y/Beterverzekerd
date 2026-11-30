@@ -1,5 +1,5 @@
 source: https://www.jeroenboschziekenhuis.nl/afdelingen/orthopedie/wachttijden-orthopedie
-fetched: 2026-11-26
+fetched: 2026-11-30
 
 Wachttijden Orthopedie | Jeroen Bosch Ziekenhuis
 Overslaan en naar de inhoud gaan

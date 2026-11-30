@@ -1,6 +1,6 @@
 # Controle premies 2027 op de eigen site van de verzekeraar
 
-Run: 2026-11-26. 34 van 40 polissen bevestigd.
+Run: 2026-11-30. 33 van 40 polissen bevestigd.
 
 | label | polis | premie | bevestigd op |
 |---|---|---|---|
@@ -15,22 +15,22 @@ Run: 2026-11-26. 34 van 40 polissen bevestigd.
 | De Friesland | Alles Verzorgd Polis | 164.95 | https://www.defriesland.nl/zorgverzekering |
 | ZieZo | ZieZo Basis | 164.95 | https://www.zilverenkruis.nl/ziezo/zorgverzekering/premie |
 | De christelijke zorgverzekeraar | Principe Polis | 160.95 | nan |
-| VGZ | VGZ Basis Keuze | 167.4 | https://www.vgz.nl/zorgverzekering/premie-overzicht |
-| VGZ | VGZ Ruime Keuze | 170.75 | https://www.vgz.nl/zorgverzekering/premie-overzicht |
+| VGZ | VGZ Basis Keuze | 167.4 | https://www.vgz.nl/ |
+| VGZ | VGZ Ruime Keuze | 170.75 | https://www.vgz.nl/zorgverzekering/basisverzekering/ruime-keuze |
 | VGZ | VGZ Eigen Keuze | 188.15 | https://www.vgz.nl/zorgverzekering/premie-overzicht |
 | Bewuzt | VGZbewuzt Basis (Bewuste Keuze) | 165.4 | nan |
-| IZA | IZA Basis Keuze | 166.4 | https://www.iza.nl/collectieve-zorgverzekering |
-| IZA | IZA Ruime Keuze | 177.45 | https://www.iza.nl/collectieve-zorgverzekering/premie-overzicht |
-| IZA | IZA Eigen Keuze | 170.15 | https://www.iza.nl/collectieve-zorgverzekering/premie-overzicht |
+| IZA | IZA Basis Keuze | 166.4 | https://www.iza.nl/collectieve-zorgverzekering/premie-overzicht |
+| IZA | IZA Ruime Keuze | 170.15 | https://www.iza.nl/collectieve-zorgverzekering/premie-overzicht |
+| IZA | IZA Eigen Keuze | 177.45 | https://www.iza.nl/collectieve-zorgverzekering/premie-overzicht |
 | IZZ | IZZ door VGZ Variant Bewuzt | 165.4 | https://izz.nl/zorgverzekering/zorgpremie-2027 |
 | IZZ | IZZ door VGZ Variant Basis | 167.4 | nan |
 | IZZ | IZZ door CZ Zorgbewustpolis | nan | nan |
-| UMC Zorgverzekering | UMC Ruime Keuze | 167.4 | https://www.umczorgverzekering.nl/zorgverzekering |
+| UMC Zorgverzekering | UMC Ruime Keuze | 167.4 | nan |
 | UMC Zorgverzekering | UMC Eigen Keuze | 176.45 | nan |
 | UnitedConsumers | UnitedConsumers Bewuste Keuze | 165.4 | https://www.unitedconsumers.com/zorgverzekering |
 | Univé | Univé Zorg Select | 165.4 | https://www.unive.nl/actueel/cooperatie-unive-maakt-zorgpremies-2027-bekend |
-| Univé | Univé Zorg Basis | 167.9 | https://www.unive.nl/actueel/cooperatie-unive-maakt-zorgpremies-2027-bekend |
-| Univé | Univé Zorg Geregeld | 171.25 | https://www.unive.nl/actueel/cooperatie-unive-maakt-zorgpremies-2027-bekend |
+| Univé | Univé Zorg Basis | 167.9 | https://www.unive.nl/zorgverzekering |
+| Univé | Univé Zorg Geregeld | 171.25 | https://www.unive.nl/zorgverzekering |
 | Univé | Univé Zorg Uitgebreid | 189.7 | https://www.unive.nl/actueel/cooperatie-unive-maakt-zorgpremies-2027-bekend |
 | CZ | Zorgbewustpolis | 176.25 | https://www.cz.nl/en/zorgverzekering |
 | CZ | Zorg-op-maatpolis | 177.25 | https://www.cz.nl/en/zorgverzekering |

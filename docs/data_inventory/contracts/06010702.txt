@@ -2,11 +2,75 @@ source: https://www.nwz.nl/algemene-informatie/kosten-en-vergoedingen/gecontract
 
 Gecontracteerde zorgverzekeraars Noordwest Ziekenhuisgroep
 Gecontracteerde zorgverzekeraars
-Intro tekst Tekst Voor 2026 heeft Noordwest met alle zorgverzekeraars een contract afgesloten.
-2025
-Voor 2025 heeft Noordwest met alle zorgverzekeraars een contract afgesloten.
-Let op: dit geldt niet voor de budgetpolissen van Zilveren Kruis. Hiervoor heeft Noordwest géén contract afgesloten.
-Veelgestelde vragen Bekijk het actuele overzicht van 2026 Bekijk het actuele overzicht van 2026
+Intro tekst Tekst 2027
+Noordwest Ziekenhuisgroep is momenteel in gesprek met zorgverzekeraars over de contracten voor 2027. Met een groot aantal zorgverzekeraars hebben wij inmiddels overeenstemming bereikt. Met enkele zorgverzekeraars lopen de onderhandelingen nog. Bekijk de actuele stand van zaken in het nieuwsbericht .
+Veelgestelde vragen Bekijk het actuele overzicht van 2027 Bekijk het actuele overzicht van 2027
+Tekst Zorgverzekeraar
+Label
+Contract
+VGZ
+VGZ
+Ja
+VGZbewuzt
+Ja
+United Consumers
+Ja
+Univé
+Ja
+UMC
+Ja
+IZA
+Ja
+IZZ
+Ja
+ONVZ
+Ja
+Zilveren Kruis
+FBTO
+Nee, nog in onderhandeling
+De Friesland
+Nee, nog in onderhandeling
+De christelijke zorgverzekeraar
+Nee, nog in onderhandeling
+ZieZo
+Nee, nog in onderhandeling
+Interpolis
+Nee, nog in onderhandeling
+CZ
+CZdirect
+Nee, nog in onderhandeling
+Just
+Nee, nog in onderhandeling
+Nationale Nederlanden
+Nee, nog in onderhandeling
+OHRA
+Nee, nog in onderhandeling
+Menzis
+Menzis
+Nee, nog in onderhandeling
+VinkVink
+Nee, nog in onderhandeling
+DSW
+Stad Holland
+Ja
+DSW
+Ja
+ASR
+A.S.R.
+Ja
+A.S.R. Ik kies zelf
+Ja
+Zorg en Zekerheid
+Zorg en Zekerheid
+Ja
+Eucare
+Aevitae
+Nee, nog in onderhandeling
+Eno
+Salland
+Ja
+*1 Volmachten zijn zelfstandig, maar wel verbonden aan een zorgverzekeraar
+Bekijk het actuele overzicht van 2026 Bekijk het actuele overzicht van 2026
 Tekst Zorgverzekeraar
 Label
 Contract
@@ -51,85 +115,6 @@ Menzis
 Anderzorg
 Ja
 Menzis
-Ja
-VinkVink
-Ja
-DSW
-Stad Holland
-Ja
-DSW
-Ja
-ONVZ
-ONVZ
-Ja
-VvAA
-Ja
-ASR
-A.S.R.
-Ja
-A.S.R. Ik kies zelf
-Ja
-Zorg en Zekerheid
-Zorg en Zekerheid
-Ja
-Eucare
-Aevitae
-Ja
-Eno
-Salland
-Ja
-*1 Volmachten zijn zelfstandig, maar wel verbonden aan een zorgverzekeraar
-Bekijk het actuele overzicht van 2025 Bekijk het actuele overzicht van 2025
-Tekst Zorgverzekeraar
-Label
-Contract
-VGZ
-VGZ
-Ja
-Unive
-Ja
-UMC Zorgverzekeraar
-Ja
-Zekur
-Ja
-VGZ Bewuzt
-Ja
-IZZ
-Ja
-IZA
-Ja
-United Consumers
-Ja
-Zilveren Kruis
-De Friesland
-Ja
-FBTO
-Ja
-Interpolis
-Ja
-Zilveren Kruis
-Ja
-De christelijke zorgverzekeraar
-Ja
-ZieZo
-Ja
-CZ
-Nationale Nederlanden
-Ja
-OHRA
-Ja
-CZ
-Ja
-Just
-Ja
-CZ direct
-Ja
-Menzis
-Anderzorg
-Ja
-Menzis
-Ja
-Hema
 Ja
 VinkVink
 Ja

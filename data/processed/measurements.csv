@@ -1,4 +1,233 @@
 procedure_id,verslagjaar,location_key,indicator_code,value,numerator,denominator,n_waarnemingen,nvt,source
+galblaas,2022,06010107-9728NT,INID000128,9.45,31,328,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2022.xlsx:MSZ verslagjaar 2022
+galblaas,2022,06010110-9679BJ,INID000128,2.67,10,374,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2022.xlsx:MSZ verslagjaar 2022
+galblaas,2022,06010202-9202NN,INID000128,2.50,6,240,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2022.xlsx:MSZ verslagjaar 2022
+galblaas,2022,06010205-8441PW,INID000128,1.66,7,421,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2022.xlsx:MSZ verslagjaar 2022
+galblaas,2022,06010209-8601ZK,INID000128,1.54,3,195,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2022.xlsx:MSZ verslagjaar 2022
+galblaas,2022,06010210-8934AD,INID000128,5.50,11,200,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2022.xlsx:MSZ verslagjaar 2022
+galblaas,2022,06010301-9401RK,INID000128,5.17,14,271,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2022.xlsx:MSZ verslagjaar 2022
+galblaas,2022,06010304-7909AA,INID000128,2.21,11,497,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2022.xlsx:MSZ verslagjaar 2022
+galblaas,2022,06010417-7416SE,INID000128,2.70,9,333,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2022.xlsx:MSZ verslagjaar 2022
+galblaas,2022,06010418-7772SE,INID000128,1.89,8,424,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2022.xlsx:MSZ verslagjaar 2022
+galblaas,2022,06010419-7512KZ,INID000128,3.13,15,480,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2022.xlsx:MSZ verslagjaar 2022
+galblaas,2022,06010420-8025AB,INID000128,,,,,1,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2022.xlsx:MSZ verslagjaar 2022
+galblaas,2022,06010421-7609PP,INID000128,4.91,17,346,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2022.xlsx:MSZ verslagjaar 2022
+galblaas,2022,06010509-7009BL,INID000128,3.40,7,206,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2022.xlsx:MSZ verslagjaar 2022
+galblaas,2022,06010518-6532SZ,INID000128,4.94,23,466,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2022.xlsx:MSZ verslagjaar 2022
+galblaas,2022,06010520-4002WP,INID000128,2.93,9,307,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2022.xlsx:MSZ verslagjaar 2022
+galblaas,2022,06010530-7101BN,INID000128,3.82,6,157,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2022.xlsx:MSZ verslagjaar 2022
+galblaas,2022,06010533-3844DG,INID000128,0.83,4,484,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2022.xlsx:MSZ verslagjaar 2022
+galblaas,2022,06010534-6716RP,INID000128,3.30,11,333,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2022.xlsx:MSZ verslagjaar 2022
+galblaas,2022,06010535-6815AD,INID000128,1.33,8,602,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2022.xlsx:MSZ verslagjaar 2022
+galblaas,2022,06010536-7334DZ,INID000128,2.68,11,411,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2022.xlsx:MSZ verslagjaar 2022
+galblaas,2022,06010618-3582KE,INID000128,1.04,5,482,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2022.xlsx:MSZ verslagjaar 2022
+galblaas,2022,06010619-3813TZ,INID000128,2.27,11,484,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2022.xlsx:MSZ verslagjaar 2022
+galblaas,2022,06010620-3435CM,INID000128,2.43,16,659,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2022.xlsx:MSZ verslagjaar 2022
+galblaas,2022,06010702-1815JD,INID000128,2.87,16,557,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2022.xlsx:MSZ verslagjaar 2022
+galblaas,2022,06010704-1186AM,INID000128,4.35,11,253,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2022.xlsx:MSZ verslagjaar 2022
+galblaas,2022,06010713-1091AC,INID000128,5.41,23,425,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2022.xlsx:MSZ verslagjaar 2022
+galblaas,2022,06010742-1502DV,INID000128,2.66,5,188,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2022.xlsx:MSZ verslagjaar 2022
+galblaas,2022,06010752-1624NP,INID000128,1.70,8,471,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2022.xlsx:MSZ verslagjaar 2022
+galblaas,2022,06010753-1034CS,INID000128,1.82,5,274,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2022.xlsx:MSZ verslagjaar 2022
+galblaas,2022,06010754-2000AK,INID000128,3.21,15,467,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2022.xlsx:MSZ verslagjaar 2022
+galblaas,2022,06010755-1942LE,INID000128,4.56,13,285,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2022.xlsx:MSZ verslagjaar 2022
+galblaas,2022,06010758-1213XZ,INID000128,5.71,18,315,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2022.xlsx:MSZ verslagjaar 2022
+galblaas,2022,06010805-3247BW,INID000128,2.44,4,164,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2022.xlsx:MSZ verslagjaar 2022
+galblaas,2022,06010831-3083AN,INID000128,3.55,6,169,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2022.xlsx:MSZ verslagjaar 2022
+galblaas,2022,06010848-4204AA,INID000128,0.77,2,259,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2022.xlsx:MSZ verslagjaar 2022
+galblaas,2022,06010850-2725NA,INID000128,0.47,1,215,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2022.xlsx:MSZ verslagjaar 2022
+galblaas,2022,06010852-2906ZC,INID000128,1.39,4,287,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2022.xlsx:MSZ verslagjaar 2022
+galblaas,2022,06010855-2803HH,INID000128,3.44,11,320,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2022.xlsx:MSZ verslagjaar 2022
+galblaas,2022,06010857-2625AD,INID000128,2.33,7,301,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2022.xlsx:MSZ verslagjaar 2022
+galblaas,2022,06010859-3318AT,INID000128,3.37,18,534,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2022.xlsx:MSZ verslagjaar 2022
+galblaas,2022,06010861-3079DZ,INID000128,0.27,1,376,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2022.xlsx:MSZ verslagjaar 2022
+galblaas,2022,06010862-2545AA,INID000128,2.13,6,282,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2022.xlsx:MSZ verslagjaar 2022
+galblaas,2022,06010863-3201GZ,INID000128,0.00,0,222,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2022.xlsx:MSZ verslagjaar 2022
+galblaas,2022,06010865-2353GA,INID000128,1.37,7,512,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2022.xlsx:MSZ verslagjaar 2022
+galblaas,2022,06010866-2512VA,INID000128,3.00,17,566,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2022.xlsx:MSZ verslagjaar 2022
+galblaas,2022,06010867-3045PM,INID000128,3.26,23,706,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2022.xlsx:MSZ verslagjaar 2022
+galblaas,2022,06010901-4462RA,INID000128,3.95,10,253,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2022.xlsx:MSZ verslagjaar 2022
+galblaas,2022,06010916-4535PA,INID000128,2.42,4,165,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2022.xlsx:MSZ verslagjaar 2022
+galblaas,2022,06011002-5835DV,INID000128,3.81,8,210,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2022.xlsx:MSZ verslagjaar 2022
+galblaas,2022,06011009-5623EJ,INID000128,2.91,12,413,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2022.xlsx:MSZ verslagjaar 2022
+galblaas,2022,06011011-5664EH,INID000128,3.80,10,263,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2022.xlsx:MSZ verslagjaar 2022
+galblaas,2022,06011026-5707HA,INID000128,1.38,3,218,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2022.xlsx:MSZ verslagjaar 2022
+galblaas,2022,06011032-5406PT,INID000128,2.35,7,298,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2022.xlsx:MSZ verslagjaar 2022
+galblaas,2022,06011033-4818CK,INID000128,2.95,16,542,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2022.xlsx:MSZ verslagjaar 2022
+galblaas,2022,06011034-5223GZ,INID000128,2.15,11,512,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2022.xlsx:MSZ verslagjaar 2022
+galblaas,2022,06011035-5504DB,INID000128,2.27,7,309,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2022.xlsx:MSZ verslagjaar 2022
+galblaas,2022,06011036-4708AE,INID000128,2.52,11,437,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2022.xlsx:MSZ verslagjaar 2022
+galblaas,2022,06011037-5022GC,INID000128,2.43,14,577,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2022.xlsx:MSZ verslagjaar 2022
+galblaas,2022,06011108-6043CV,INID000128,2.74,6,219,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2022.xlsx:MSZ verslagjaar 2022
+galblaas,2022,06011113-6001BE,INID000128,2.29,3,131,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2022.xlsx:MSZ verslagjaar 2022
+galblaas,2022,06011115-5912BL,INID000128,3.28,8,244,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2022.xlsx:MSZ verslagjaar 2022
+galblaas,2022,06011118-6419PC,INID000128,2.56,19,743,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2022.xlsx:MSZ verslagjaar 2022
+galblaas,2022,06011202-1315RA,INID000128,2.77,12,433,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2022.xlsx:MSZ verslagjaar 2022
+galblaas,2022,06020101-9713GZ,INID000128,4.41,3,68,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2022.xlsx:MSZ verslagjaar 2022
+galblaas,2022,06020502-6525GA,INID000128,2.86,1,35,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2022.xlsx:MSZ verslagjaar 2022
+galblaas,2022,06020602-3584CX,INID000128,0.00,0,30,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2022.xlsx:MSZ verslagjaar 2022
+galblaas,2022,06020801-2333ZA,INID000128,6.12,3,49,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2022.xlsx:MSZ verslagjaar 2022
+galblaas,2022,06020806-3015GD,INID000128,1.75,1,57,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2022.xlsx:MSZ verslagjaar 2022
+galblaas,2022,06021101-6229HX,INID000128,1.99,4,201,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2022.xlsx:MSZ verslagjaar 2022
+galblaas,2022,22220026-6216EG,INID000128,0.00,0,73,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2022.xlsx:MSZ verslagjaar 2022
+galblaas,2022,22221031-6216EG,INID000128,2.13,1,47,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2022.xlsx:MSZ verslagjaar 2022
+galblaas,2022,22227497-1043HP,INID000128,0.68,1,147,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2022.xlsx:MSZ verslagjaar 2022
+galblaas,2022,99999999-1100DD,INID000128,7.89,9,114,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2022.xlsx:MSZ verslagjaar 2022
+galblaas,2024,06010107-9728NT,INID000128,3.95,19,481,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2024.xlsx:MSZ VJ2024
+galblaas,2024,06010110-9679BJ,INID000128,2.97,10,337,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2024.xlsx:MSZ VJ2024
+galblaas,2024,06010202-9202NN,INID000128,3.75,11,293,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2024.xlsx:MSZ VJ2024
+galblaas,2024,06010205-8441PW,INID000128,3.28,12,366,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2024.xlsx:MSZ VJ2024
+galblaas,2024,06010209-8601ZK,INID000128,5.51,14,254,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2024.xlsx:MSZ VJ2024
+galblaas,2024,06010210-8934AD,INID000128,4.98,11,221,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2024.xlsx:MSZ VJ2024
+galblaas,2024,06010301-9401RK,INID000128,0.73,2,274,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2024.xlsx:MSZ VJ2024
+galblaas,2024,06010304-7909AA,INID000128,2.17,11,506,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2024.xlsx:MSZ VJ2024
+galblaas,2024,06010417-7416SE,INID000128,3.46,11,318,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2024.xlsx:MSZ VJ2024
+galblaas,2024,06010418-7772SE,INID000128,0.00,0,312,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2024.xlsx:MSZ VJ2024
+galblaas,2024,06010419-7512KZ,INID000128,2.78,11,395,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2024.xlsx:MSZ VJ2024
+galblaas,2024,06010420-8025AB,INID000128,5.56,41,738,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2024.xlsx:MSZ VJ2024
+galblaas,2024,06010421-7609PP,INID000128,3.38,15,444,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2024.xlsx:MSZ VJ2024
+galblaas,2024,06010509-7009BL,INID000128,2.82,7,248,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2024.xlsx:MSZ VJ2024
+galblaas,2024,06010518-6532SZ,INID000128,6.51,27,415,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2024.xlsx:MSZ VJ2024
+galblaas,2024,06010520-4002WP,INID000128,2.51,7,279,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2024.xlsx:MSZ VJ2024
+galblaas,2024,06010530-7101BN,INID000128,3.55,7,197,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2024.xlsx:MSZ VJ2024
+galblaas,2024,06010533-3844DG,INID000128,4.15,19,458,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2024.xlsx:MSZ VJ2024
+galblaas,2024,06010534-6716RP,INID000128,3.41,15,440,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2024.xlsx:MSZ VJ2024
+galblaas,2024,06010535-6815AD,INID000128,1.89,11,581,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2024.xlsx:MSZ VJ2024
+galblaas,2024,06010536-7334DZ,INID000128,2.24,10,447,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2024.xlsx:MSZ VJ2024
+galblaas,2024,06010618-3582KE,INID000128,1.10,6,546,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2024.xlsx:MSZ VJ2024
+galblaas,2024,06010619-3813TZ,INID000128,2.16,10,464,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2024.xlsx:MSZ VJ2024
+galblaas,2024,06010620-3435CM,INID000128,2.72,18,661,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2024.xlsx:MSZ VJ2024
+galblaas,2024,06010702-1815JD,INID000128,4.89,30,614,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2024.xlsx:MSZ VJ2024
+galblaas,2024,06010704-1186AM,INID000128,2.70,8,296,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2024.xlsx:MSZ VJ2024
+galblaas,2024,06010713-1091AC,INID000128,6.84,27,395,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2024.xlsx:MSZ VJ2024
+galblaas,2024,06010742-1502DV,INID000128,1.26,3,239,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2024.xlsx:MSZ VJ2024
+galblaas,2024,06010752-1624NP,INID000128,1.43,7,491,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2024.xlsx:MSZ VJ2024
+galblaas,2024,06010753-1034CS,INID000128,2.74,11,402,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2024.xlsx:MSZ VJ2024
+galblaas,2024,06010754-2000AK,INID000128,0.61,4,658,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2024.xlsx:MSZ VJ2024
+galblaas,2024,06010755-1942LE,INID000128,3.77,9,239,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2024.xlsx:MSZ VJ2024
+galblaas,2024,06010758-1212VG,INID000128,4.75,15,316,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2024.xlsx:MSZ VJ2024
+galblaas,2024,06010805-3247BW,INID000128,0.55,1,183,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2024.xlsx:MSZ VJ2024
+galblaas,2024,06010831-3083AN,INID000128,5.17,15,290,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2024.xlsx:MSZ VJ2024
+galblaas,2024,06010848-4204AA,INID000128,1.08,2,186,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2024.xlsx:MSZ VJ2024
+galblaas,2024,06010852-2906ZC,INID000128,2.27,7,308,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2024.xlsx:MSZ VJ2024
+galblaas,2024,06010855-2803HH,INID000128,2.89,11,380,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2024.xlsx:MSZ VJ2024
+galblaas,2024,06010857-2625AD,INID000128,4.23,15,355,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2024.xlsx:MSZ VJ2024
+galblaas,2024,06010859-3318AT,INID000128,2.93,18,614,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2024.xlsx:MSZ VJ2024
+galblaas,2024,06010861-3079DZ,INID000128,0.00,0,468,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2024.xlsx:MSZ VJ2024
+galblaas,2024,06010862-2545AA,INID000128,0.99,7,707,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2024.xlsx:MSZ VJ2024
+galblaas,2024,06010865-2353GA,INID000128,3.51,20,569,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2024.xlsx:MSZ VJ2024
+galblaas,2024,06010866-2512VA,INID000128,4.97,29,583,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2024.xlsx:MSZ VJ2024
+galblaas,2024,06010867-3045PM,INID000128,2.64,18,683,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2024.xlsx:MSZ VJ2024
+galblaas,2024,06010901-4462RA,INID000128,1.18,3,255,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2024.xlsx:MSZ VJ2024
+galblaas,2024,06010916-4535PA,INID000128,2.23,5,224,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2024.xlsx:MSZ VJ2024
+galblaas,2024,06011002-5835DV,INID000128,1.52,3,197,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2024.xlsx:MSZ VJ2024
+galblaas,2024,06011009-5623EJ,INID000128,2.65,12,453,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2024.xlsx:MSZ VJ2024
+galblaas,2024,06011011-5664EH,INID000128,2.16,5,231,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2024.xlsx:MSZ VJ2024
+galblaas,2024,06011026-5707HA,INID000128,1.97,6,304,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2024.xlsx:MSZ VJ2024
+galblaas,2024,06011032-5406PT,INID000128,2.81,11,392,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2024.xlsx:MSZ VJ2024
+galblaas,2024,06011033-4818CK,INID000128,3.21,18,560,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2024.xlsx:MSZ VJ2024
+galblaas,2024,06011034-5223GZ,INID000128,1.63,9,551,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2024.xlsx:MSZ VJ2024
+galblaas,2024,06011035-5504DB,INID000128,2.55,9,353,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2024.xlsx:MSZ VJ2024
+galblaas,2024,06011036-4708AE,INID000128,1.93,9,467,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2024.xlsx:MSZ VJ2024
+galblaas,2024,06011037-5022GC,INID000128,2.16,10,464,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2024.xlsx:MSZ VJ2024
+galblaas,2024,06011108-6043CV,INID000128,3.30,6,182,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2024.xlsx:MSZ VJ2024
+galblaas,2024,06011113-6001BE,INID000128,2.67,4,150,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2024.xlsx:MSZ VJ2024
+galblaas,2024,06011115-5912BL,INID000128,2.90,9,310,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2024.xlsx:MSZ VJ2024
+galblaas,2024,06011118-6419PC,INID000128,4.22,32,758,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2024.xlsx:MSZ VJ2024
+galblaas,2024,06011202-1315RA,INID000128,1.23,6,489,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2024.xlsx:MSZ VJ2024
+galblaas,2024,06020101-9713GZ,INID000128,7.94,5,63,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2024.xlsx:MSZ VJ2024
+galblaas,2024,06020502-6525GA,INID000128,5.41,2,37,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2024.xlsx:MSZ VJ2024
+galblaas,2024,06020602-3584CX,INID000128,9.09,2,22,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2024.xlsx:MSZ VJ2024
+galblaas,2024,06020701-1100DD,INID000128,7.27,8,110,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2024.xlsx:MSZ VJ2024
+galblaas,2024,06020801-2333ZA,INID000128,6.25,2,32,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2024.xlsx:MSZ VJ2024
+galblaas,2024,06020806-3015GD,INID000128,4.26,2,47,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2024.xlsx:MSZ VJ2024
+galblaas,2024,06021101-6229HX,INID000128,1.16,3,258,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2024.xlsx:MSZ VJ2024
+galblaas,2024,22220026-6216EG,INID000128,3.30,3,91,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2024.xlsx:MSZ VJ2024
+galblaas,2024,22220087-1101GB,INID000128,0.00,0,304,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2024.xlsx:MSZ VJ2024
+galblaas,2024,22220087-2726JG,INID000128,0.00,0,15,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2024.xlsx:MSZ VJ2024
+galblaas,2024,22220087-3542AZ,INID000128,0.00,0,76,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2024.xlsx:MSZ VJ2024
+galblaas,2024,22220087-6891DG,INID000128,0.00,0,39,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2024.xlsx:MSZ VJ2024
+galblaas,2024,22221031-6216EG,INID000128,0.00,0,57,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2024.xlsx:MSZ VJ2024
+galblaas,2024,22227497-1043HP,INID000128,2.65,3,113,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2024.xlsx:MSZ VJ2024
+galblaas,2025,06010107-9728NT,INID000128,2.494,11,441,,0,zorginzicht_odb:versie-3-openbaar-databestand-msz-verslagjaar-2025.xlsx:ODB MSZ vj2025
+galblaas,2025,06010110-9679BJ,INID000128,0,0,337,,0,zorginzicht_odb:versie-3-openbaar-databestand-msz-verslagjaar-2025.xlsx:ODB MSZ vj2025
+galblaas,2025,06010202-9202NN,INID000128,3.759,10,266,,0,zorginzicht_odb:versie-3-openbaar-databestand-msz-verslagjaar-2025.xlsx:ODB MSZ vj2025
+galblaas,2025,06010205-8441PW,INID000128,3.291,13,395,,0,zorginzicht_odb:versie-3-openbaar-databestand-msz-verslagjaar-2025.xlsx:ODB MSZ vj2025
+galblaas,2025,06010209-8601ZK,INID000128,0.35,1,282,,0,zorginzicht_nalevering:naleveringen-msz-verslagjaar-2025.xlsx:Nalevering
+galblaas,2025,06010210-8934AD,INID000128,1.327,,,,0,zorginzicht_odb:versie-3-openbaar-databestand-msz-verslagjaar-2025.xlsx:ODB MSZ vj2025
+galblaas,2025,06010301-9401RK,INID000128,0.348,,,,0,zorginzicht_odb:versie-3-openbaar-databestand-msz-verslagjaar-2025.xlsx:ODB MSZ vj2025
+galblaas,2025,06010304-7909AA,INID000128,3.151,15,476,,0,zorginzicht_odb:versie-3-openbaar-databestand-msz-verslagjaar-2025.xlsx:ODB MSZ vj2025
+galblaas,2025,06010417-7416SE,INID000128,4.384,16,365,,0,zorginzicht_odb:versie-3-openbaar-databestand-msz-verslagjaar-2025.xlsx:ODB MSZ vj2025
+galblaas,2025,06010418-7772SE,INID000128,0,0,328,,0,zorginzicht_odb:versie-3-openbaar-databestand-msz-verslagjaar-2025.xlsx:ODB MSZ vj2025
+galblaas,2025,06010419-7512KZ,INID000128,4.082,14,343,,0,zorginzicht_odb:versie-3-openbaar-databestand-msz-verslagjaar-2025.xlsx:ODB MSZ vj2025
+galblaas,2025,06010420-8025AB,INID000128,3.29,23,699,,0,zorginzicht_odb:versie-3-openbaar-databestand-msz-verslagjaar-2025.xlsx:ODB MSZ vj2025
+galblaas,2025,06010421-7609PP,INID000128,3.828,16,418,,0,zorginzicht_odb:versie-3-openbaar-databestand-msz-verslagjaar-2025.xlsx:ODB MSZ vj2025
+galblaas,2025,06010509-7009BL,INID000128,2.39,6,251,,0,zorginzicht_odb:versie-3-openbaar-databestand-msz-verslagjaar-2025.xlsx:ODB MSZ vj2025
+galblaas,2025,06010518-6532SZ,INID000128,6.709,32,477,,0,zorginzicht_odb:versie-3-openbaar-databestand-msz-verslagjaar-2025.xlsx:ODB MSZ vj2025
+galblaas,2025,06010520-4002WP,INID000128,1.163,,,,0,zorginzicht_odb:versie-3-openbaar-databestand-msz-verslagjaar-2025.xlsx:ODB MSZ vj2025
+galblaas,2025,06010530-7101BN,INID000128,4.42,8,181,,0,zorginzicht_odb:versie-3-openbaar-databestand-msz-verslagjaar-2025.xlsx:ODB MSZ vj2025
+galblaas,2025,06010533-3844DG,INID000128,1.359,7,515,,0,zorginzicht_odb:versie-3-openbaar-databestand-msz-verslagjaar-2025.xlsx:ODB MSZ vj2025
+galblaas,2025,06010534-6716RP,INID000128,3.555,15,422,,0,zorginzicht_odb:versie-3-openbaar-databestand-msz-verslagjaar-2025.xlsx:ODB MSZ vj2025
+galblaas,2025,06010535-6815AD,INID000128,1.867,9,482,,0,zorginzicht_odb:versie-3-openbaar-databestand-msz-verslagjaar-2025.xlsx:ODB MSZ vj2025
+galblaas,2025,06010536-7334DZ,INID000128,3.371,18,534,,0,zorginzicht_odb:versie-3-openbaar-databestand-msz-verslagjaar-2025.xlsx:ODB MSZ vj2025
+galblaas,2025,06010618-3582KE,INID000128,1.047,6,573,,0,zorginzicht_odb:versie-3-openbaar-databestand-msz-verslagjaar-2025.xlsx:ODB MSZ vj2025
+galblaas,2025,06010619-3813TZ,INID000128,3.289,15,456,,0,zorginzicht_odb:versie-3-openbaar-databestand-msz-verslagjaar-2025.xlsx:ODB MSZ vj2025
+galblaas,2025,06010620-3435CM,INID000128,2.692,20,743,,0,zorginzicht_odb:versie-3-openbaar-databestand-msz-verslagjaar-2025.xlsx:ODB MSZ vj2025
+galblaas,2025,06010702-1815JD,INID000128,3.12,19,609,,0,zorginzicht_odb:versie-3-openbaar-databestand-msz-verslagjaar-2025.xlsx:ODB MSZ vj2025
+galblaas,2025,06010704-1186AM,INID000128,4.693,13,277,,0,zorginzicht_odb:versie-3-openbaar-databestand-msz-verslagjaar-2025.xlsx:ODB MSZ vj2025
+galblaas,2025,06010713-1091AC,INID000128,4.623,19,411,,0,zorginzicht_odb:versie-3-openbaar-databestand-msz-verslagjaar-2025.xlsx:ODB MSZ vj2025
+galblaas,2025,06010742-1502DV,INID000128,1.014,,,,0,zorginzicht_odb:versie-3-openbaar-databestand-msz-verslagjaar-2025.xlsx:ODB MSZ vj2025
+galblaas,2025,06010752-1624NP,INID000128,2.064,9,436,,0,zorginzicht_odb:versie-3-openbaar-databestand-msz-verslagjaar-2025.xlsx:ODB MSZ vj2025
+galblaas,2025,06010753-1034CS,INID000128,3.655,14,383,,0,zorginzicht_odb:versie-3-openbaar-databestand-msz-verslagjaar-2025.xlsx:ODB MSZ vj2025
+galblaas,2025,06010754-2000AK,INID000128,1.329,8,602,,0,zorginzicht_odb:versie-3-openbaar-databestand-msz-verslagjaar-2025.xlsx:ODB MSZ vj2025
+galblaas,2025,06010755-1942LE,INID000128,3.167,7,221,,0,zorginzicht_odb:versie-3-openbaar-databestand-msz-verslagjaar-2025.xlsx:ODB MSZ vj2025
+galblaas,2025,06010758-1212VG,INID000128,3.409,12,352,,0,zorginzicht_odb:versie-3-openbaar-databestand-msz-verslagjaar-2025.xlsx:ODB MSZ vj2025
+galblaas,2025,06010805-3247BW,INID000128,1.63,,,,0,zorginzicht_odb:versie-3-openbaar-databestand-msz-verslagjaar-2025.xlsx:ODB MSZ vj2025
+galblaas,2025,06010831-3083AN,INID000128,1.623,5,308,,0,zorginzicht_odb:versie-3-openbaar-databestand-msz-verslagjaar-2025.xlsx:ODB MSZ vj2025
+galblaas,2025,06010848-4204AA,INID000128,0.813,,,,0,zorginzicht_odb:versie-3-openbaar-databestand-msz-verslagjaar-2025.xlsx:ODB MSZ vj2025
+galblaas,2025,06010852-2906ZC,INID000128,0.735,,,,0,zorginzicht_odb:versie-3-openbaar-databestand-msz-verslagjaar-2025.xlsx:ODB MSZ vj2025
+galblaas,2025,06010855-2803HH,INID000128,3.03,11,363,,0,zorginzicht_odb:versie-3-openbaar-databestand-msz-verslagjaar-2025.xlsx:ODB MSZ vj2025
+galblaas,2025,06010857-2625AD,INID000128,2.035,7,344,,0,zorginzicht_odb:versie-3-openbaar-databestand-msz-verslagjaar-2025.xlsx:ODB MSZ vj2025
+galblaas,2025,06010859-3318AT,INID000128,1.689,10,592,,0,zorginzicht_odb:versie-3-openbaar-databestand-msz-verslagjaar-2025.xlsx:ODB MSZ vj2025
+galblaas,2025,06010861-3079DZ,INID000128,5.474,26,475,,0,zorginzicht_odb:versie-3-openbaar-databestand-msz-verslagjaar-2025.xlsx:ODB MSZ vj2025
+galblaas,2025,06010862-2545AA,INID000128,1.221,8,655,,0,zorginzicht_odb:versie-3-openbaar-databestand-msz-verslagjaar-2025.xlsx:ODB MSZ vj2025
+galblaas,2025,06010865-2353GA,INID000128,2.872,11,383,,0,zorginzicht_odb:versie-3-openbaar-databestand-msz-verslagjaar-2025.xlsx:ODB MSZ vj2025
+galblaas,2025,06010866-2512VA,INID000128,2.115,11,520,,0,zorginzicht_odb:versie-3-openbaar-databestand-msz-verslagjaar-2025.xlsx:ODB MSZ vj2025
+galblaas,2025,06010867-3045PM,INID000128,1.917,12,626,,0,zorginzicht_odb:versie-3-openbaar-databestand-msz-verslagjaar-2025.xlsx:ODB MSZ vj2025
+galblaas,2025,06010901-4462RA,INID000128,2.778,7,252,,0,zorginzicht_odb:versie-3-openbaar-databestand-msz-verslagjaar-2025.xlsx:ODB MSZ vj2025
+galblaas,2025,06010916-4535PA,INID000128,3.83,9,235,,0,zorginzicht_odb:versie-3-openbaar-databestand-msz-verslagjaar-2025.xlsx:ODB MSZ vj2025
+galblaas,2025,06011002-5835DV,INID000128,3.141,6,191,,0,zorginzicht_odb:versie-3-openbaar-databestand-msz-verslagjaar-2025.xlsx:ODB MSZ vj2025
+galblaas,2025,06011009-5623EJ,INID000128,3.542,17,480,,0,zorginzicht_odb:versie-3-openbaar-databestand-msz-verslagjaar-2025.xlsx:ODB MSZ vj2025
+galblaas,2025,06011011-5664EH,INID000128,1.802,,,,0,zorginzicht_odb:versie-3-openbaar-databestand-msz-verslagjaar-2025.xlsx:ODB MSZ vj2025
+galblaas,2025,06011026-5707HA,INID000128,2.405,7,291,,0,zorginzicht_odb:versie-3-openbaar-databestand-msz-verslagjaar-2025.xlsx:ODB MSZ vj2025
+galblaas,2025,06011032-5406PT,INID000128,4.11,15,365,,0,zorginzicht_odb:versie-3-openbaar-databestand-msz-verslagjaar-2025.xlsx:ODB MSZ vj2025
+galblaas,2025,06011033-4818CK,INID000128,3.345,19,568,,0,zorginzicht_odb:versie-3-openbaar-databestand-msz-verslagjaar-2025.xlsx:ODB MSZ vj2025
+galblaas,2025,06011034-5223GZ,INID000128,2.747,15,546,,0,zorginzicht_odb:versie-3-openbaar-databestand-msz-verslagjaar-2025.xlsx:ODB MSZ vj2025
+galblaas,2025,06011035-5504DB,INID000128,2.807,8,285,,0,zorginzicht_odb:versie-3-openbaar-databestand-msz-verslagjaar-2025.xlsx:ODB MSZ vj2025
+galblaas,2025,06011036-4708AE,INID000128,3.175,14,441,,0,zorginzicht_odb:versie-3-openbaar-databestand-msz-verslagjaar-2025.xlsx:ODB MSZ vj2025
+galblaas,2025,06011037-5022GC,INID000128,2.088,10,479,,0,zorginzicht_odb:versie-3-openbaar-databestand-msz-verslagjaar-2025.xlsx:ODB MSZ vj2025
+galblaas,2025,06011108-6043CV,INID000128,1.304,,,,0,zorginzicht_odb:versie-3-openbaar-databestand-msz-verslagjaar-2025.xlsx:ODB MSZ vj2025
+galblaas,2025,06011113-6001BE,INID000128,2.4,,,,0,zorginzicht_odb:versie-3-openbaar-databestand-msz-verslagjaar-2025.xlsx:ODB MSZ vj2025
+galblaas,2025,06011115-5912BL,INID000128,2.768,8,289,,0,zorginzicht_odb:versie-3-openbaar-databestand-msz-verslagjaar-2025.xlsx:ODB MSZ vj2025
+galblaas,2025,06011118-6419PC,INID000128,2.524,16,634,,0,zorginzicht_odb:versie-3-openbaar-databestand-msz-verslagjaar-2025.xlsx:ODB MSZ vj2025
+galblaas,2025,06011202-1315RA,INID000128,1.915,9,470,,0,zorginzicht_odb:versie-3-openbaar-databestand-msz-verslagjaar-2025.xlsx:ODB MSZ vj2025
+galblaas,2025,06020502-6525GA,INID000128,6.977,,,,0,zorginzicht_odb:versie-3-openbaar-databestand-msz-verslagjaar-2025.xlsx:ODB MSZ vj2025
+galblaas,2025,06020602-3584CX,INID000128,2.703,,,,0,zorginzicht_odb:versie-3-openbaar-databestand-msz-verslagjaar-2025.xlsx:ODB MSZ vj2025
+galblaas,2025,06020701-1100DD,INID000128,8.462,11,130,,0,zorginzicht_odb:versie-3-openbaar-databestand-msz-verslagjaar-2025.xlsx:ODB MSZ vj2025
+galblaas,2025,06020801-2333ZA,INID000128,2.439,,,,0,zorginzicht_odb:versie-3-openbaar-databestand-msz-verslagjaar-2025.xlsx:ODB MSZ vj2025
+galblaas,2025,06020806-3015GD,INID000128,0,0,60,,0,zorginzicht_odb:versie-3-openbaar-databestand-msz-verslagjaar-2025.xlsx:ODB MSZ vj2025
+galblaas,2025,06021101-6229HX,INID000128,4.587,10,218,,0,zorginzicht_odb:versie-3-openbaar-databestand-msz-verslagjaar-2025.xlsx:ODB MSZ vj2025
+galblaas,2025,22220026-6216EG,INID000128,0,0,111,,0,zorginzicht_odb:versie-3-openbaar-databestand-msz-verslagjaar-2025.xlsx:ODB MSZ vj2025
+galblaas,2025,22220087-1181NC,INID000128,0,0,74,,0,zorginzicht_odb:versie-3-openbaar-databestand-msz-verslagjaar-2025.xlsx:ODB MSZ vj2025
+galblaas,2025,22220087-1681PA,INID000128,0,0,6,,0,zorginzicht_odb:versie-3-openbaar-databestand-msz-verslagjaar-2025.xlsx:ODB MSZ vj2025
+galblaas,2025,22220087-3067GH,INID000128,0,0,40,,0,zorginzicht_odb:versie-3-openbaar-databestand-msz-verslagjaar-2025.xlsx:ODB MSZ vj2025
+galblaas,2025,22220087-3543AZ,INID000128,0,0,104,,0,zorginzicht_odb:versie-3-openbaar-databestand-msz-verslagjaar-2025.xlsx:ODB MSZ vj2025
+galblaas,2025,22220087-5652XR,INID000128,0,0,7,,0,zorginzicht_odb:versie-3-openbaar-databestand-msz-verslagjaar-2025.xlsx:ODB MSZ vj2025
+galblaas,2025,22220087-6891DG,INID000128,0,0,101,,0,zorginzicht_odb:versie-3-openbaar-databestand-msz-verslagjaar-2025.xlsx:ODB MSZ vj2025
+galblaas,2025,22220087-7521PL,INID000128,0,0,23,,0,zorginzicht_odb:versie-3-openbaar-databestand-msz-verslagjaar-2025.xlsx:ODB MSZ vj2025
+galblaas,2025,22221316-1333LJ,INID000128,0,0,13,,0,zorginzicht_odb:versie-3-openbaar-databestand-msz-verslagjaar-2025.xlsx:ODB MSZ vj2025
+galblaas,2025,22227497-1043HP,INID000128,0.84,,,,0,zorginzicht_odb:versie-3-openbaar-databestand-msz-verslagjaar-2025.xlsx:ODB MSZ vj2025
+galblaas,2025,?-6216EG,INID000128,5.08,,,,0,zorginzicht_odb:versie-3-openbaar-databestand-msz-verslagjaar-2025.xlsx:ODB MSZ vj2025
 heup,2022,00000000-2725NA,INID000526,100.00,850,850,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2022.xlsx:MSZ verslagjaar 2022
 heup,2022,00000000-2725NA,INID001646,850,,,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2022.xlsx:MSZ verslagjaar 2022
 heup,2022,00000000-2725NA,INID001669,nee,,,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2022.xlsx:MSZ verslagjaar 2022
@@ -58587,13 +58816,13 @@ staar,2023,22220126-1942LJ,INID011518,98.01,1134,1157,,0,zorginzicht_odb:openbaa
 staar,2023,22220126-1942LJ,INID011519,98.96,1145,1157,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2023.xlsx:ODB MSZ VJ2023
 staar,2023,22220126-1942LJ,INID014442,100.00,1386,1386,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2023.xlsx:ODB MSZ VJ2023
 staar,2023,22220126-1942LJ,INID014443,16.88,234,1386,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2023.xlsx:ODB MSZ VJ2023
-staar,2023,22220126-3543AZ,INID004969,72.87,1491,2046,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2023.xlsx:ODB MSZ VJ2023
-staar,2023,22220126-3543AZ,INID004971,60.72,773,1273,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2023.xlsx:ODB MSZ VJ2023
+staar,2023,22220126-3543AZ,INID004969,42.59,414,972,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2023.xlsx:ODB MSZ VJ2023
+staar,2023,22220126-3543AZ,INID004971,80.79,185,229,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2023.xlsx:ODB MSZ VJ2023
 staar,2023,22220126-3543AZ,INID004972,Ja continu,,,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2023.xlsx:ODB MSZ VJ2023
 staar,2023,22220126-3543AZ,INID011518,92.02,1372,1491,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2023.xlsx:ODB MSZ VJ2023
 staar,2023,22220126-3543AZ,INID011519,94.97,1416,1491,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2023.xlsx:ODB MSZ VJ2023
-staar,2023,22220126-3543AZ,INID014442,90.50,1152,1273,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2023.xlsx:ODB MSZ VJ2023
-staar,2023,22220126-3543AZ,INID014443,31.19,397,1273,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2023.xlsx:ODB MSZ VJ2023
+staar,2023,22220126-3543AZ,INID014442,3.93,9,229,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2023.xlsx:ODB MSZ VJ2023
+staar,2023,22220126-3543AZ,INID014443,25.33,58,229,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2023.xlsx:ODB MSZ VJ2023
 staar,2023,22220126-7824AA,INID004969,88.46,1862,2105,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2023.xlsx:ODB MSZ VJ2023
 staar,2023,22220126-7824AA,INID004971,64.33,824,1281,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2023.xlsx:ODB MSZ VJ2023
 staar,2023,22220126-7824AA,INID004972,Ja continu,,,,0,zorginzicht_odb:openbaar-databestand-msz-verslagjaar-2023.xlsx:ODB MSZ VJ2023

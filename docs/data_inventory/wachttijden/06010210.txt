@@ -1,5 +1,5 @@
 source: https://www.frisiusmc.nl/patienten-en-bezoekers/naar-het-ziekenhuis/wachttijden
-fetched: 2026-11-26
+fetched: 2026-11-30
 
 Wachttijden › Frisius MC
 Spring naar inhoud
@@ -13,10 +13,6 @@ Zoek
 Naar het ziekenhuis
 Toon kruimelpad
 Wachttijden
-​mijnMCL en mijnTjongerschans worden mijnFrisiusMC
-In november 2026 gaan we met één elektronisch patiëntendossier werken. Hierdoor is er straks ook één patiëntenportaal: mijnFrisiusMC. MijnMCL en mijnTjongerschans verdwijnen.
-Meer informatie
-Melding sluiten
 Informatie over onze wachttijden
 Wij doen altijd ons best om u zo snel mogelijk te helpen. De wachttijden die u hieronder ziet, zijn een inschatting. De echte wachttijd is soms langer of korter. Bijvoorbeeld omdat u een eigen keuze wil maken voor uw arts of omdat u speciale zorg nodig heeft. Of de arts vindt dat u sneller geholpen moet worden. Patiënten met spoed krijgen altijd voorrang.
 Oude namen
