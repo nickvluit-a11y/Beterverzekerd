@@ -409,3 +409,17 @@ def test_hospital_list_reads_naturally():
     assert _hospital_list(["Rivas Zorggroep, Beatrixziekenhuis, Gorinchem", "Park Medisch Centrum, Rotterdam"]) == \
         "Rivas Zorggroep, Beatrixziekenhuis (Gorinchem) en Park Medisch Centrum (Rotterdam)"
     assert _hospital_list(["UMC Utrecht"]) == "UMC Utrecht"
+
+
+def test_policy_row_zooms_in_per_hospital():
+    import sys
+    from pathlib import Path
+    sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "app"))
+    from components import _per_hospital_html
+    html = _per_hospital_html([("UMC Utrecht, Utrecht", "betaald", "Contract"),
+                               ("Park Medisch Centrum, Rotterdam", "deels", "Geen contract: je krijgt maar 75% van het gewone tarief terug")])
+    assert "Bekijk de 2 ziekenhuizen" in html
+    # the hospital where you may pay extra comes first, with its reason in plain words
+    assert html.index("Park Medisch Centrum (Rotterdam)") < html.index("UMC Utrecht (Utrecht)")
+    assert "75% van het gewone tarief" in html
+    assert _per_hospital_html([]) == ""

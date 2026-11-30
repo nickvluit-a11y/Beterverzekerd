@@ -1153,6 +1153,34 @@ div:has(> [data-testid="stDeckGlJsonChart"]) {
   color: var(--bv-ink-muted);
 }
 
+.bv-policy-zoom {
+  flex-basis: 100%;
+  font-size: 0.88rem;
+}
+.bv-policy-zoom summary {
+  cursor: pointer;
+  color: var(--bv-brand);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.bv-policy-zoom ul {
+  list-style: none;
+  margin: 8px 0 0 0;
+  padding: 0;
+}
+.bv-policy-zoom li {
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+  padding: 6px 0;
+  border-top: 1px solid var(--bv-border-subtle);
+  line-height: 1.4;
+}
+.bv-policy-zoom li svg { flex: 0 0 auto; width: 18px; height: 18px; margin-top: 2px; }
+.bv-policy-zoom li.ok svg { color: var(--bv-good-fg); }
+.bv-policy-zoom li.wait svg { color: var(--bv-warn-fg); }
+.bv-policy-zoom li.unknown svg { color: var(--bv-ink-muted); }
+
 .bv-policy-explain {
   margin: 10px 0 0 0;
   padding: 10px 14px;
