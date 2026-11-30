@@ -2,11 +2,6 @@
 
 Dingen die bewust wachten. Bovenaan staat wat het eerst weer opgepakt wordt.
 
-## Nieuwe look (in overleg, 30-11-2026)
-De app oogt als een standaard AI-webapp en reageert traag (Streamlit bouwt bij elke klik de pagina opnieuw op).
-Voorstel: nieuwe voorkant als gewone website met alle data in de browser; pijplijn, data en tests blijven.
-Eerst 2–3 klikbare ontwerprichtingen, dan bouwen. Open vragen aan Nick: Streamlit eruit? Zelf zichtbaar of neutraal merk?
-
 ## Naam kiezen (30-11-2026)
 "Beterverzekerd" zet de verzekering voorop; de kern is kwaliteit. Werktitel blijft tot er een betere is.
 Wensen van Nick: iets met "zorg", opvallend, positief (niet negatief beladen).
