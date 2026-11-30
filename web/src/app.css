@@ -1,0 +1,85 @@
+/* Koningsblauw: royal-blue hero card, geometric headings at normal weight, pill controls,
+   blue-tinted layered shadows. Everything clickable has a visible hover/focus state and a chevron or underline. */
+:root {
+  --bg: #EAF5FE; --ink: #08285C; --soft: #3E5677; --line: #CFE4F8; --panel: #FFFFFF; --panel-2: #F5FAFF;
+  --accent: #066AFE; --accent-ink: #FFFFFF; --accent-soft: #E3EEFF; --glow: rgba(6,106,254,.2);
+  --hero-a: #0228B8; --hero-b: #066AFE; --hero-accent: #04E1CB;
+  --ok: #0F7A4A; --ok-bg: #E3F5EB; --warn: #9A5308; --warn-bg: #FDF0DC; --unk: #55627A; --unk-bg: #EEF1F6;
+  --band: linear-gradient(180deg, #BFE3FE, #EAF5FE);
+  --lift: 0 1px 2px rgba(6,106,254,.10), 0 4px 8px rgba(6,106,254,.08), 0 12px 24px rgba(6,106,254,.08), 0 24px 40px -12px rgba(6,106,254,.18);
+  --font-display: "Urbanist", "Segoe UI", system-ui, sans-serif;
+  --font-body: "Figtree", "Segoe UI", system-ui, sans-serif;
+  --radius: 22px; --radius-lg: 32px; --ease: cubic-bezier(.4,0,.2,1);
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #020F2E; --ink: #EAF3FF; --soft: #A3B7D6; --line: #1C3566; --panel: #0A1F4D; --panel-2: #0D2758;
+    --accent: #4C9BFF; --accent-ink: #020F2E; --accent-soft: #12306B; --glow: rgba(76,155,255,.25);
+    --ok: #5BD69A; --ok-bg: #0F2E22; --warn: #F2B35E; --warn-bg: #33240F; --unk: #A9B4C8; --unk-bg: #1A2747;
+    --band: linear-gradient(180deg, #0A2A6B, #020F2E);
+    --lift: 0 16px 40px -14px rgba(6,106,254,.45);
+    color-scheme: dark;
+  }
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 400 1.0625rem/1.55 var(--font-body); overflow-x: clip; }
+h1, h2, h3 { font-family: var(--font-display); font-weight: 500; text-wrap: balance; margin: 0; letter-spacing: -.02em; }
+button, input, select { font: inherit; color: inherit; }
+button { cursor: pointer; }
+a { color: var(--accent); text-underline-offset: 3px; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+.num { font-variant-numeric: tabular-nums; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+svg { display: block; }
+
+.wrap { max-width: 1160px; margin: 0 auto; padding-block: 0 4rem;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+
+/* top bar */
+.top { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 1rem 0; flex-wrap: wrap; }
+.brand { display: flex; align-items: center; gap: .6rem; font: 700 1.2rem var(--font-display); letter-spacing: -.01em; color: var(--ink); text-decoration: none; }
+.brand-mark { width: 32px; height: 32px; border-radius: 9px; background: linear-gradient(135deg, var(--hero-a), var(--hero-b)); display: grid; place-items: center; }
+.top small { color: var(--soft); font-size: .9rem; display: flex; align-items: center; gap: .35rem; }
+.top small svg { width: 18px; height: 18px; color: var(--ok); }
+
+/* shared controls */
+.pill-btn { display: inline-flex; align-items: center; gap: .5rem; border: 0; border-radius: 999px; padding: .85rem 1.5rem; font-weight: 600;
+  background: var(--accent); color: var(--accent-ink); transition: transform .2s var(--ease), box-shadow .2s var(--ease), background .15s; box-shadow: 0 6px 16px -6px var(--glow); }
+.pill-btn:hover { transform: translateY(-2px); box-shadow: 0 10px 22px -8px var(--glow); }
+.pill-btn svg { width: 18px; height: 18px; }
+.link-btn { border: 0; background: none; padding: .2rem 0; color: var(--accent); font-weight: 600; display: inline-flex; align-items: center; gap: .3rem;
+  text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1.5px; }
+.link-btn svg { width: 16px; height: 16px; transition: transform .25s var(--ease); }
+.link-btn:hover { color: var(--ink); }
+.link-btn[aria-expanded="true"] svg { transform: rotate(90deg); }
+.seg { display: inline-flex; gap: 4px; padding: 4px; border-radius: 999px; background: var(--panel); box-shadow: var(--lift); flex-wrap: wrap; }
+.seg button { border: 0; background: transparent; padding: .45rem .9rem; border-radius: 999px; font-weight: 600; color: var(--soft); transition: background .15s, color .15s; }
+.seg button:hover { background: var(--accent-soft); color: var(--ink); }
+.seg button[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); }
+.tag { display: inline-flex; align-items: center; font-size: .75rem; font-weight: 700; letter-spacing: .02em; padding: .12rem .5rem; border-radius: 999px;
+  border: 1px solid var(--line); color: var(--soft); white-space: nowrap; }
+.status { display: inline-flex; align-items: center; gap: .35rem; font-weight: 600; font-size: .92rem; padding: .25rem .7rem .25rem .5rem; border-radius: 999px; }
+.status svg { width: 17px; height: 17px; flex: 0 0 auto; }
+.status.ok { background: var(--ok-bg); color: var(--ok); }
+.status.warn { background: var(--warn-bg); color: var(--warn); }
+.status.unknown { background: var(--unk-bg); color: var(--unk); }
+
+.section-title { font-size: clamp(1.7rem, 4vw, 2.9rem); line-height: 1.12; }
+.lede { color: var(--soft); margin: .5rem 0 0; max-width: 62ch; }
+
+@keyframes rise { from { opacity: 0; transform: translateY(12px) } to { opacity: 1; transform: none } }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
+
+/* Leaflet markers (rendered outside Svelte's scope) */
+.bv-marker { display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; background: linear-gradient(135deg, var(--hero-b), var(--hero-a));
+  color: #fff; font: 700 14px var(--font-display); border: 3px solid #fff; box-shadow: 0 6px 14px -4px rgba(2,40,184,.6); transition: transform .2s var(--ease); cursor: pointer; }
+.bv-marker.hot { transform: scale(1.25); }
+.bv-dot { width: 12px; height: 12px; border-radius: 50%; background: #8A97AD; border: 2px solid #fff; box-shadow: 0 1px 3px rgba(0,0,0,.3); }
+.bv-dot.hot { background: var(--accent); transform: scale(1.4); }
+.bv-you { display: grid; place-items: center; width: 44px; height: 44px; }
+.bv-you span { width: 18px; height: 18px; border-radius: 50%; background: #08285C; border: 3px solid #fff; box-shadow: 0 0 0 8px rgba(8,40,92,.18); }
+.leaflet-container { font: inherit; background: var(--panel-2); }
+.leaflet-tooltip.bv-tip { font: 600 13px var(--font-body); border-radius: 10px; border: 0; box-shadow: var(--lift); padding: 6px 10px; }
