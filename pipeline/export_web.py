@@ -29,7 +29,7 @@ from app.data_access import (  # noqa: E402
     get_database, get_policies, get_procedures_df, get_waits,
 )
 from pipeline.db_queries import latest_judged, locations_for_procedure, quality_latest  # noqa: E402
-from pipeline.quality import domain_highlights  # noqa: E402
+from pipeline.quality import DOMAINS, domain_highlights, domain_of  # noqa: E402
 
 OUT = ROOT / "web" / "data"  # served at /data by web/server.py
 OUTCOMES = {"betaald": "ok", "vrij": "ok", "gesprek": "warn", "deels": "warn", "onbekend": "unknown"}
@@ -68,12 +68,52 @@ def export_policies(policies: pd.DataFrame) -> list[dict]:
     return out
 
 
+def _freq(p: float, n: float | None) -> str:
+    """A share as people say it: '1 op de 300', '0 van de 430', '98 van de 100'."""
+    if p >= 0.5:
+        return f"{round(p * 100)} van de 100"
+    if p <= 0:
+        return f"0 van de {int(n)}" if n else "0"
+    n = 1 / p
+    step = 1 if n <= 20 else 5 if n <= 100 else 10 if n <= 1000 else 100  # no false precision
+    return f"1 op de {max(2, int(round(n / step) * step))}"
+
+
+def point_details(con, proc: str) -> dict[str, dict[str, str]]:
+    """{location: {domain: 'Hier 1 op de 300, landelijk 1 op de 90'}} for the indicators judged better.
+
+    Only for shares (complications, re-operations, sight); patient-reported scales get a plain note,
+    because points on a questionnaire scale mean little to most people."""
+    rows = con.execute("""
+        SELECT q.location_key, q.indicator_nl, q.method, q.rate, q.national_rate, q.numerator,
+               coalesce(q.denominator, q.n_waarnemingen) AS n
+        FROM quality_indicator q JOIN v_quality_latest v USING (location_key, procedure_id, verslagjaar)
+        WHERE q.procedure_id = ? AND q.verdict = 'beter'
+    """, [proc]).df()
+    out: dict[str, dict[str, str]] = {}
+    for r in rows.itertuples():
+        domain = domain_of(r.indicator_nl)
+        if not domain or domain in out.get(r.location_key, {}):
+            continue
+        if domain == "herstel":
+            text = "Zo zeggen patiënten het zelf, een jaar na de operatie"
+        elif pd.notna(r.rate) and pd.notna(r.national_rate):
+            scale = 100 if r.method == "interval" else 1  # interval rows are published in percent
+            text = f"Hier {_freq(r.rate / scale, _num(r.n))}, landelijk {_freq(r.national_rate / scale, None)}"
+        else:
+            continue
+        out.setdefault(r.location_key, {})[domain] = text
+    return out
+
+
 def export_procedure(con, proc: str, contracts, index, policies: pd.DataFrame) -> dict:
     # distance is computed in the browser; the centre here is irrelevant
     locs = enrich_all_locations(locations_for_procedure(con, proc), quality_latest(con, proc), get_waits(proc),
                                 52.1, 5.1, ["boven_gemiddeld", "niet_beter", "geen_data"], _shown)
     judged = latest_judged(con, proc)
     by_loc = {k: g for k, g in judged.groupby("location_key")}
+    details = point_details(con, proc)
+    sentence_domain = {better: d for d, _, better, _ in DOMAINS}
 
     # outcome per policy at every hospital (the overview function looks at 'better' rows, so mark all)
     as_better = locs.assign(quality_verdict="boven_gemiddeld")
@@ -92,7 +132,8 @@ def export_procedure(con, proc: str, contracts, index, policies: pd.DataFrame) -
     for r in locs.itertuples():
         head, _, place = str(r.display_name).rpartition(", ")
         group = by_loc.get(r.location_key)
-        points = ([s for v, s in domain_highlights(group) if v == "beter"]
+        points = ([{"text": s, "detail": details.get(r.location_key, {}).get(sentence_domain.get(s))}
+                   for v, s in domain_highlights(group) if v == "beter"]
                   if group is not None and r.quality_verdict == "boven_gemiddeld" else [])
         hospitals.append({
             "key": r.location_key, "name": head or r.display_name, "place": place if head else None,

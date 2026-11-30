@@ -32,6 +32,7 @@ def test_export_hospitals_carry_plain_points_and_pay_per_policy(exported):
     assert better, "expected some better hospitals for knee replacement"
     for h in better:
         assert h["points"], "a better hospital says in plain words why"
+        assert all(p["text"] for p in h["points"])
         assert set(h["pay"]) == {p["id"] for p in meta["policies"]}
         for outcome, reason in h["pay"].values():
             assert outcome in ("ok", "warn", "unknown")
@@ -63,3 +64,11 @@ def test_server_password_gate(monkeypatch):
     assert "klopt niet" in client.post("/login", data={"password": "fout"}).text
     assert client.post("/login", data={"password": "geheim"}, follow_redirects=False).status_code == 303
     assert client.get("/api/locate", params={"postcode": "3584CX"}).status_code == 200
+
+
+def test_frequencies_read_like_people_talk():
+    from pipeline.export_web import _freq
+    assert _freq(0.0033, 430) == "1 op de 300"
+    assert _freq(0.013, None) == "1 op de 75"
+    assert _freq(0, 430) == "0 van de 430"
+    assert _freq(0.9897, 777) == "99 van de 100"

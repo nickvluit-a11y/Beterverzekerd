@@ -14,7 +14,7 @@
     <span class="body">
       <span class="title"><strong>{h.name}</strong><span class="where">{h.place || h.kind}</span></span>
       <ul class="points">
-        {#each h.points as p}<li>{@html ICON.check}<span>{p}</span></li>{/each}
+        {#each h.points as p}<li>{@html ICON.check}<span>{p.text}</span></li>{/each}
       </ul>
       {#if policy && pay}
         <span class="status {pay[0]}">{@html payIcon[pay[0]]}{PAY_TEXT[pay[0]]} met {policy.name}</span>
@@ -26,6 +26,12 @@
     </span>
   </button>
   <div class="drawer"><div>
+    <div class="why-better">
+      <h4>Waarom beter?</h4>
+      <ul>
+        {#each h.points as p}<li><strong>{p.text}</strong>{#if p.detail}<span>{p.detail}</span>{/if}</li>{/each}
+      </ul>
+    </div>
     <div class="facts">
       <div><b class="num">{h.wait != null ? `± ${Math.round(h.wait)} weken` : "Onbekend"}</b><span>wachttijd tot de operatie</span></div>
       <div><b class="num">{h.volume != null ? Math.round(h.volume) : "Onbekend"}</b><span>operaties per jaar</span></div>
@@ -53,6 +59,11 @@
   .where { color: var(--soft); font-size: .92rem; }
   .points { list-style: none; margin: 0; padding: 0; display: grid; gap: .3rem; }
   .points li { display: flex; gap: .45rem; align-items: flex-start; }
+  .why-better { margin: 0 1.2rem .9rem; padding: .9rem 1rem; border-radius: 14px; background: var(--ok-bg); }
+  .why-better h4 { margin: 0 0 .4rem; font: 600 1rem var(--font-display); color: var(--ok); }
+  .why-better ul { list-style: none; margin: 0; padding: 0; display: grid; gap: .45rem; }
+  .why-better li { display: grid; }
+  .why-better span { color: var(--ink); font-size: .95rem; }
   .points :global(svg) { width: 19px; height: 19px; flex: 0 0 auto; margin-top: 2px; color: var(--ok); }
   .status { justify-self: start; }
   .side { display: grid; justify-items: end; gap: .6rem; }
