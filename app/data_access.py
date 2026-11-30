@@ -698,16 +698,16 @@ def enrich_policy_overview(
     return out.sort_values(["vergoed", "premie"], ascending=[False, True], na_position="last").reset_index(drop=True)
 
 
-def select_balanced_policies(table: pd.DataFrame, chosen: str, max_initial: int = 8) -> tuple[pd.DataFrame, pd.DataFrame]:
+def select_balanced_policies(table: pd.DataFrame, chosen: str, max_initial: int = 4) -> tuple[pd.DataFrame, pd.DataFrame]:
     """Return (initial_visible_df, remaining_expander_df).
 
-    When viewing all insurers, prevents 8 expensive combinatiepolissen from burying all
-    mainstream naturapolissen during the November-January negotiation season by selecting
-    up to 4 open-enrollment naturapolissen + up to 4 open-enrollment combinatiepolissen.
+    When viewing all insurers, shows the top balanced open-enrollment naturapolissen + combinatiepolissen
+    (default 4 total: 2 natura + 2 combinatie) so visitors get an immediate, scannable comparison.
     """
     if len(table) <= max_initial or chosen != ALL_INSURERS:
         return table.iloc[:max_initial].copy(), table.iloc[max_initial:].copy()
 
+    half = max(1, max_initial // 2)
     open_pols = table[~table["is_closed_collective"]]
     natura = (
         open_pols[open_pols["polis_type"].astype(str) == "natura"]
@@ -716,7 +716,7 @@ def select_balanced_policies(table: pd.DataFrame, chosen: str, max_initial: int 
             ascending=[False, True, True],
             na_position="last",
         )
-        .head(4)
+        .head(half)
     )
     combi = (
         open_pols[open_pols["polis_type"].astype(str) == "combinatie"]
@@ -725,7 +725,7 @@ def select_balanced_policies(table: pd.DataFrame, chosen: str, max_initial: int 
             ascending=[False, False, True],
             na_position="last",
         )
-        .head(4)
+        .head(max_initial - len(natura))
     )
     picked_idx = list(dict.fromkeys([*natura.index.tolist(), *combi.index.tolist()]))
     if len(picked_idx) < max_initial:
@@ -742,3 +742,35 @@ def select_balanced_policies(table: pd.DataFrame, chosen: str, max_initial: int 
     )
     rest = table.loc[[i for i in table.index if i not in set(picked_idx)]]
     return initial.reset_index(drop=True), rest.reset_index(drop=True)
+
+
+def enrich_all_locations(
+    locs: pd.DataFrame,
+    verdicts: pd.DataFrame,
+    waits: pd.DataFrame,
+    lat: float,
+    lon: float,
+    verdict_order: list[str],
+    shown_verdict_fn: Any,
+) -> pd.DataFrame:
+    """Enrich all active nationwide locations for a procedure with distance, verdict, wait, and display_name."""
+    if locs.empty:
+        return pd.DataFrame()
+    table = locs.dropna(subset=["lat", "lon"]).copy()
+    table["distance_km"] = [haversine_km(lat, lon, a, b) for a, b in zip(table["lat"], table["lon"])]
+    table = table.merge(
+        verdicts[["location_key", "quality_verdict", "verslagjaar", "volume"]],
+        on="location_key",
+        how="left",
+    )
+    w_df = waits.rename(columns={"weeks": "wait_weeks", "peildatum": "wait_date"})
+    table = table.merge(
+        w_df[["location_key", "wait_weeks", "wait_type", "wait_date"]],
+        on="location_key",
+        how="left",
+    )
+    table["quality_verdict"] = table["quality_verdict"].fillna("geen_data").map(shown_verdict_fn)
+    table["_order"] = table["quality_verdict"].map(verdict_order.index)
+    table["display_name"] = [display_name(r) for r in table.itertuples()]
+    table["provider_kind"] = [provider_kind(r) for r in table.itertuples()]
+    return table.sort_values(["distance_km", "display_name"]).reset_index(drop=True)

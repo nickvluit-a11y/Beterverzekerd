@@ -331,11 +331,49 @@ def test_colocated_clinics_offset_and_zero_slop_emojis_trends_wcag_and_colophon(
         assert banned not in joined
     # Check Unicode Supplemental Symbols / Emoticons range (zero OS color emojis)
     assert not re.search(r"[\U0001F300-\U0001FAFF\u2600-\u27BF]", joined)
-    # Verify 3-step checklist & 3-column colophon content
-    assert "Goed voorbereid naar arts en verzekeraar" in joined
+    # Verify concise single-bar colophon & zero duplicate trust/case-mix boilerplate
+    assert "Hoe wij kwaliteit beoordelen" in joined
     assert "bron: Vektis" in joined and "PDOK" in joined
     assert "80%" in joined and "95%" in joined
-    assert "100% onafhankelijk — geen provisie" in joined
+    assert joined.count("100% onafhankelijk — geen provisie") == 1
+    assert "bv-casemix-note" not in joined
+
+
+def test_specific_hospital_search_and_concise_card_count(monkeypatch):
+    at = _app(monkeypatch)
+    assert not at.exception
+
+    # Collect cards inside expanders vs cards visible on the main page
+    expander_cards = sum(
+        m.value.count('<article class="bv-card')
+        for exp in at.expander
+        for m in exp.markdown
+    )
+    total_cards = sum(m.value.count('<article class="bv-card') for m in at.markdown)
+    main_visible_cards = total_cards - expander_cards
+
+    # Utrecht 50 km for hip has 3 'boven_gemiddeld' hospitals and 26 others tucked in expander
+    assert main_visible_cards == 3
+    assert expander_cards >= 20
+    assert any("Bekijk overige" in exp.label for exp in at.expander)
+
+    # Specific Hospital Search includes nationwide hospitals (even outside 50 km radius)
+    lookup = next(s for s in at.selectbox if s.label == "Zoek een specifiek ziekenhuis of kliniek")
+    distant_opt = next(opt for opt in lookup.options if "Sint Maartenskliniek" in opt or "Groningen" in opt)
+    # AppTest selectbox.set_value accepts the underlying option value or formatted label depending on version;
+    # find matching index via options list and select_index
+    idx = list(lookup.options).index(distant_opt)
+    lookup.select_index(idx).run()
+    assert not at.exception
+
+    expander_cards_after = sum(
+        m.value.count('<article class="bv-card')
+        for exp in at.expander
+        for m in exp.markdown
+    )
+    total_cards_after = sum(m.value.count('<article class="bv-card') for m in at.markdown)
+    # Selecting 1 specific hospital adds exactly 1 card to the main visible view
+    assert (total_cards_after - expander_cards_after) == 4
 
 
 def test_show_worse_false_and_app_password_gate(monkeypatch):

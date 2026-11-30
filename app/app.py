@@ -31,7 +31,7 @@ from app.components import (  # noqa: E402
 )
 from app.data_access import (  # noqa: E402
     ALL_INSURERS,
-    display_name,
+    enrich_all_locations,
     fetch_profiles_bulk,
     fetch_trends_bulk,
     find_nearest_better_hospital,
@@ -44,12 +44,12 @@ from app.data_access import (  # noqa: E402
     get_policies,
     get_procedures_df,
     get_waits,
-    provider_kind,
 )
 from app.theme import PAGE_ICON_SVG, compact_html, inject_theme  # noqa: E402
 from pipeline.db_queries import latest_judged, locations_for_procedure, quality_latest  # noqa: E402
 from pipeline.geo import clean_postcode, locate  # noqa: E402, F401
-from pipeline.score import hospitals_within  # noqa: E402
+
+NO_HOSPITAL_PICKED = "Typ of kies een ziekenhuis of kliniek..."
 
 QUICK_REGIONS: dict[str, str] = {
     "Utrecht (3584 CX)": "3584 CX",
@@ -136,11 +136,7 @@ with st.form("zoek", border=False):
     )
     b_left, b_right = st.columns([1.65, 1.35])
     b_left.markdown(
-        compact_html(
-            '<div class="bv-form-helper">'
-            "Gratis en onafhankelijk · Geen opslag van je postcode · Peiljaar polissen 2027"
-            "</div>"
-        ),
+        compact_html('<div class="bv-form-helper">Geen opslag van je postcode</div>'),
         unsafe_allow_html=True,
     )
     submitted = b_right.form_submit_button(
@@ -221,34 +217,43 @@ if active_search:
         )
 
     proc = active_search["procedure_id"]
-    near = hospitals_within(
-        *active_search["coords"],
-        active_search["radius"],
-        locations_for_procedure(con, proc),
+    chosen = active_search.get("insurer", ALL_INSURERS)
+    if chosen != ALL_INSURERS and chosen not in directory["concern_of"]:
+        chosen = ALL_INSURERS
+    chosen_concern = directory["concern_of"].get(chosen, "")
+    main_brand = directory["main_label_by_concern"].get(chosen_concern, chosen)
+    has_contracts = not contracts.empty
+
+    all_locs = enrich_all_locations(
+        locs=locations_for_procedure(con, proc),
+        verdicts=quality_latest(con, proc),
+        waits=get_waits(proc),
+        lat=active_search["coords"][0],
+        lon=active_search["coords"][1],
+        verdict_order=verdict_order,
+        shown_verdict_fn=_shown_verdict,
     )
-    verdicts = quality_latest(con, proc)[["location_key", "quality_verdict", "verslagjaar", "volume"]]
-    near = near.merge(verdicts, on="location_key", how="left")
-    waits = get_waits(proc).rename(columns={"weeks": "wait_weeks", "peildatum": "wait_date"})
-    near = near.merge(waits[["location_key", "wait_weeks", "wait_type", "wait_date"]], on="location_key", how="left")
-    near["quality_verdict"] = near["quality_verdict"].fillna("geen_data").map(_shown_verdict)
-    near["_order"] = near["quality_verdict"].map(verdict_order.index)
-    near["display_name"] = [display_name(r) for r in near.itertuples()]
-    near["provider_kind"] = [provider_kind(r) for r in near.itertuples()]
-    # Sort strictly by quality verdict tier first, then distance within chosen travel radius
-    near = near.sort_values(["_order", "distance_km"]).reset_index(drop=True)
-    near_for_footer = near
+    near = (
+        all_locs[all_locs["distance_km"] <= active_search["radius"]]
+        .sort_values(["_order", "distance_km"])
+        .reset_index(drop=True)
+        if not all_locs.empty
+        else pd.DataFrame()
+    )
+    near_for_footer = near if not near.empty else all_locs
+
+    judged_all = latest_judged(con, proc)
+    empty_judged = judged_all.iloc[0:0]
+    judged_by_loc = {str(lk): grp for lk, grp in judged_all.groupby("location_key", sort=False)}
+    profiles_by_loc: dict[str, pd.DataFrame] = {}
+    trends_by_loc: dict[str, pd.DataFrame] = {}
+
+    remaining_rows = pd.DataFrame()
 
     if near.empty:
         nearest = find_nearest_hospital(con, proc, *active_search["coords"])
         render_empty_radius_guidance(active_search["radius"], active_search["proc_name"], nearest)
     else:
-        chosen = active_search.get("insurer", ALL_INSURERS)
-        if chosen != ALL_INSURERS and chosen not in directory["concern_of"]:
-            chosen = ALL_INSURERS
-        chosen_concern = directory["concern_of"].get(chosen, "")
-        main_brand = directory["main_label_by_concern"].get(chosen_concern, chosen)
-        has_contracts = not contracts.empty
-
         render_verdict_banner(
             near=near,
             radius=active_search["radius"],
@@ -265,15 +270,9 @@ if active_search:
             order=verdict_order,
         )
 
-        # Fetch all indicator profiles, multi-year trends, and domain highlights in bulk (zero N+1 loop)
         loc_keys = near["location_key"].tolist()
         profiles_by_loc = fetch_profiles_bulk(con, loc_keys, proc)
         trends_by_loc = fetch_trends_bulk(con, loc_keys, proc)
-        judged_all = latest_judged(con, proc)
-        empty_judged = judged_all.iloc[0:0]
-        judged_by_loc = {
-            str(lk): grp for lk, grp in judged_all.groupby("location_key", sort=False)
-        }
 
         policies = get_policies(2027)
         better_rows = near[near["quality_verdict"] == "boven_gemiddeld"]
@@ -310,26 +309,7 @@ if active_search:
                 procedure_id=proc,
                 nearest_better=None,
             )
-
-            if not other_rows.empty:
-                render_section_heading(
-                    f"Overige ziekenhuizen binnen {active_search['radius']} km ({len(other_rows)})",
-                    "Rond het landelijk gemiddelde, wisselend beeld of zonder vergelijkbare cijfers",
-                )
-                for row in other_rows.itertuples():
-                    render_hospital_card(
-                        row=row,
-                        judged_for_loc=judged_by_loc.get(row.location_key, empty_judged),
-                        profile_for_loc=profiles_by_loc[row.location_key],
-                        trend_for_loc=trends_by_loc[row.location_key],
-                        badges_catalog=badges_catalog,
-                        chosen=chosen,
-                        directory=directory,
-                        contract_index=contract_index,
-                        has_contracts=has_contracts,
-                        procedure_id=proc,
-                        show_worse=show_worse,
-                    )
+            remaining_rows = other_rows
         else:
             nearest_better = find_nearest_better_hospital(con, proc, *active_search["coords"])
             render_policy_section(
@@ -343,11 +323,79 @@ if active_search:
                 procedure_id=proc,
                 nearest_better=nearest_better,
             )
-            render_section_heading(
-                f"Ziekenhuizen binnen {active_search['radius']} km ({len(near)})",
-                "Gesorteerd op kwaliteitsoordeel en reisafstand",
+            top_close = near.head(3)
+            remaining_rows = near.iloc[3:]
+            heading_lbl = (
+                f"Dichtstbijzijnde ziekenhuizen binnen {active_search['radius']} km ({len(top_close)} van {len(near)})"
+                if not remaining_rows.empty
+                else f"Ziekenhuizen binnen {active_search['radius']} km ({len(top_close)})"
             )
-            for row in near.itertuples():
+            render_section_heading(heading_lbl, "Gesorteerd op kwaliteitsoordeel en reisafstand")
+            for row in top_close.itertuples():
+                render_hospital_card(
+                    row=row,
+                    judged_for_loc=judged_by_loc.get(row.location_key, empty_judged),
+                    profile_for_loc=profiles_by_loc[row.location_key],
+                    trend_for_loc=trends_by_loc[row.location_key],
+                    badges_catalog=badges_catalog,
+                    chosen=chosen,
+                    directory=directory,
+                    contract_index=contract_index,
+                    has_contracts=has_contracts,
+                    procedure_id=proc,
+                    show_worse=show_worse,
+                )
+
+    if not all_locs.empty:
+        render_section_heading(
+            "Zoek een specifiek ziekenhuis",
+            "Bekijk hoe jouw ziekenhuis of een kliniek elders in Nederland presteert",
+        )
+        lookup_by_label: dict[str, object] = {}
+        for r in all_locs.itertuples():
+            d_km = max(1, round(float(r.distance_km))) if float(r.distance_km) >= 0.5 else 0
+            d_str = "< 1 km" if d_km == 0 else f"{d_km} km"
+            lbl = f"{r.display_name} ({d_str} · {badges_catalog[r.quality_verdict][0]})"
+            if lbl in lookup_by_label:
+                lbl = f"{r.display_name} [{r.postcode}] ({d_str} · {badges_catalog[r.quality_verdict][0]})"
+            lookup_by_label[lbl] = r
+
+        picked_label = st.selectbox(
+            "Zoek een specifiek ziekenhuis of kliniek",
+            [NO_HOSPITAL_PICKED] + list(lookup_by_label.keys()),
+            key="specific_hospital_lookup",
+        )
+        if picked_label != NO_HOSPITAL_PICKED and picked_label in lookup_by_label:
+            picked_row = lookup_by_label[picked_label]
+            picked_hosp = str(picked_row.location_key)
+            if picked_hosp not in profiles_by_loc:
+                profiles_by_loc.update(fetch_profiles_bulk(con, [picked_hosp], proc))
+                trends_by_loc.update(fetch_trends_bulk(con, [picked_hosp], proc))
+            render_hospital_card(
+                row=picked_row,
+                judged_for_loc=judged_by_loc.get(picked_hosp, empty_judged),
+                profile_for_loc=profiles_by_loc[picked_hosp],
+                trend_for_loc=trends_by_loc[picked_hosp],
+                badges_catalog=badges_catalog,
+                chosen=chosen,
+                directory=directory,
+                contract_index=contract_index,
+                has_contracts=has_contracts,
+                procedure_id=proc,
+                show_worse=show_worse,
+            )
+
+    if not remaining_rows.empty:
+        with st.expander(f"Bekijk overige {len(remaining_rows)} ziekenhuizen binnen {active_search['radius']} km"):
+            st.markdown(
+                compact_html(
+                    f'<p class="bv-section-sub" style="margin:0 0 10px 0;">'
+                    f"Overige ziekenhuizen binnen {active_search['radius']} km ({len(remaining_rows)})"
+                    f"</p>"
+                ),
+                unsafe_allow_html=True,
+            )
+            for row in remaining_rows.itertuples():
                 render_hospital_card(
                     row=row,
                     judged_for_loc=judged_by_loc.get(row.location_key, empty_judged),

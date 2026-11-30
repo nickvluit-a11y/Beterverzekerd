@@ -32,15 +32,15 @@ from pipeline.score import contract_key, to_date
 
 esc = html.escape
 
-# Spelled-out plain-Dutch 6+1 contract statuses (zero cryptic symbol-only codes)
+# Short, unmistakable plain-Dutch contract statuses
 CONTRACT_UI: dict[str, tuple[str, str]] = {
-    "gecontracteerd": ("Contract: volledig vergoed", "ok"),
-    "gecontracteerd_met_plafond": ("Contract (met omzetplafond)", "ok"),
+    "gecontracteerd": ("Contract", "ok"),
+    "gecontracteerd_met_plafond": ("Contract (plafond)", "ok"),
     "vergoed_als_contract": ("Wel vergoed (nog in gesprek)", "soft"),
-    "in_onderhandeling": ("Nog in gesprek voor 2027", "wait"),
-    "plafond_bereikt": ("Omzetplafond bereikt", "no"),
-    "geen_contract": ("Geen contract (deels zelf betalen)", "no"),
-    "onbekend": ("Contract 2027 nog niet bekend", "unknown"),
+    "in_onderhandeling": ("In gesprek", "wait"),
+    "plafond_bereikt": ("Plafond bereikt", "no"),
+    "geen_contract": ("Geen contract", "no"),
+    "onbekend": ("Nog onbekend", "unknown"),
 }
 
 
@@ -113,19 +113,18 @@ def _external_link(url: object, label_text: str) -> str:
 
 
 def render_masthead() -> None:
-    """Render editorial masthead strip, Newsreader H1, and plain B1 Dutch lead."""
+    """Render concise editorial masthead."""
     st.markdown(
         compact_html(
             f"""
             <header class="bv-masthead">
               <div class="bv-eyebrow">
-                <span class="bv-eyebrow-brand">{ICONS["shield"]} Beterverzekerd · Overzicht 2027</span>
-                <span class="bv-eyebrow-trust">100% onafhankelijk — geen provisie · Officiële cijfers Zorginstituut &amp; NZa</span>
+                <span class="bv-eyebrow-brand">{ICONS["shield"]} Beterverzekerd · 2027</span>
+                <span class="bv-eyebrow-trust">100% onafhankelijk — geen provisie</span>
               </div>
-              <h1 class="bv-hero-title">Welk ziekenhuis in jouw buurt presteert aantoonbaar beter voor jouw operatie?</h1>
+              <h1 class="bv-hero-title">Welk ziekenhuis in jouw buurt presteert aantoonbaar beter?</h1>
               <p class="bv-hero-lead">
-                Vergelijk ziekenhuizen en zelfstandige klinieken op gemeten behandelresultaten en wachttijd —
-                en zie direct welke zorgverzekering jouw keuze in 2027 volledig vergoedt.
+                Vergelijk gemeten behandelresultaten en wachttijd — en zie direct welke zorgverzekering jouw keuze vergoedt.
               </p>
             </header>
             """
@@ -135,16 +134,13 @@ def render_masthead() -> None:
 
 
 def render_preview_strip(postcode_display: str, radius: int, proc_name: str) -> None:
-    """Subtle indicator strip when showing the initial cold-start example view."""
+    """Short 1-line indicator strip when showing the initial cold-start example view."""
     st.markdown(
         compact_html(
             f"""
             <div class="bv-preview-strip" role="status">
               <span class="bv-preview-tag">Voorbeeldweergave</span>
-              <span>
-                Voorbeeldweergave voor Utrecht ({esc(postcode_display)}, tot {int(radius)} km · {esc(proc_name)}) —
-                vul hierboven je eigen postcode en operatie in of kies een regio.
-              </span>
+              <span>Utrecht ({esc(postcode_display)}, tot {int(radius)} km) — vul hierboven je eigen postcode in.</span>
             </div>
             """
         ),
@@ -157,36 +153,28 @@ def render_empty_radius_guidance(
     proc_name: str,
     nearest: dict[str, Any] | None,
 ) -> None:
-    """Helpful dead-end recovery card when 0 active hospitals exist within radius."""
+    """Concise recovery card when 0 active hospitals exist within radius."""
     if nearest:
         dist_km = max(1, round(float(nearest["distance_km"])))
         sug = nearest.get("suggested_radius")
         radius_hint = (
-            f" Kies hierboven <strong>tot {sug} km</strong> om deze locatie mee te nemen."
+            f" Kies <strong>tot {sug} km</strong> om deze locatie te tonen."
             if sug
-            else " Kies hierboven <strong>tot 100 km</strong> om ruimer te zoeken."
+            else " Kies <strong>tot 100 km</strong> om ruimer te zoeken."
         )
         nearest_html = (
-            f"De dichtstbijzijnde locatie met openbare cijfers voor <strong>{esc(proc_name.lower())}</strong> is "
-            f"<strong>{esc(nearest['display_name'])}</strong> op circa "
-            f"<strong class=\"bv-num\">{dist_km} km</strong>.{radius_hint}"
+            f"Dichtstbijzijnde locatie met cijfers: <strong>{esc(nearest['display_name'])}</strong> "
+            f"(± <strong class=\"bv-num\">{dist_km} km</strong>).{radius_hint}"
         )
     else:
-        nearest_html = "Kies hierboven een grotere reisafstand om ziekenhuizen in de regio te bekijken."
+        nearest_html = "Kies hierboven een grotere reisafstand."
 
     st.markdown(
         compact_html(
             f"""
             <section class="bv-guidance-card" aria-live="polite">
               <p class="bv-guidance-title">{ICONS["info"]} Geen ziekenhuizen met cijfers binnen {int(radius)} km</p>
-              <p style="margin:0 0 8px 0;">
-                Binnen <strong class="bv-num">{int(radius)} km</strong> hebben wij geen locatie gevonden die deze operatie
-                uitvoert of hierover cijfers aanlevert. {nearest_html}
-              </p>
-              <p style="margin:0; font-size:0.875rem;">
-                Goed om te weten: ziekenhuisgroepen met meerdere vestigingen leveren hun kwaliteitsdata bij
-                Zorginstituut Nederland vaak aan op het adres van de hoofdlocatie.
-              </p>
+              <p style="margin:0;">{nearest_html}</p>
             </section>
             """
         ),
@@ -202,13 +190,13 @@ def render_verdict_banner(
     contract_index: dict[str, Any],
     procedure_id: str,
 ) -> None:
-    """Answer-first summary banner connecting hospital quality to chosen insurer coverage."""
+    """Single-line answer strip without meta-instruction clutter."""
     n_total = len(near)
     better = near[near["quality_verdict"] == "boven_gemiddeld"]
     n_good = len(better)
 
     total_phrase = (
-        f"1 ziekenhuis of kliniek binnen {int(radius)} km (overzicht van ziekenhuizen)"
+        f"1 locatie (ziekenhuizen/klinieken) binnen {int(radius)} km"
         if n_total == 1
         else f"{n_total} ziekenhuizen en klinieken binnen {int(radius)} km"
     )
@@ -218,81 +206,41 @@ def render_verdict_banner(
             if n_good == 1
             else f"{n_good} scoren aantoonbaar beter dan gemiddeld"
         )
-        top_items: list[str] = []
-        for r in better.head(2).itertuples():
-            w_part = ""
-            if pd.notna(r.wait_weeks) and getattr(r, "wait_type", "") == "behandeling":
-                wv = float(r.wait_weeks)
-                w_str = "< 1 wk" if wv < 0.5 else f"± {round(wv)} wk wachttijd"
-                w_part = f", {w_str}"
-            top_items.append(f"<strong>{esc(r.display_name)}</strong> ({round(float(r.distance_km))} km{w_part})")
-        sub_text = "Dichtstbijzijnde betere keuze: " + " en ".join(top_items) + "."
     else:
-        good_phrase = "geen daarvan scoort aantoonbaar beter dan gemiddeld"
-        sub_text = (
-            "De ziekenhuizen binnen deze afstand presteren vergelijkbaar met het landelijk gemiddelde, "
-            "of hebben nog geen afzonderlijk beoordeelde uitkomsten."
-        )
+        good_phrase = "geen scoort aantoonbaar beter dan gemiddeld"
 
+    pill_html = ""
     if chosen != ALL_INSURERS and n_good > 0:
         concern = directory["concern_of"].get(chosen, "")
-        n_signed = n_soft = n_talks = n_none = 0
+        n_ok = n_talks = n_none = 0
         for r in better.itertuples():
             ck = contract_key(r.organisatie_agb, r.location_key)
             c_row = fast_contract_for(
                 contract_index, ck, concern, chosen, location_key=r.location_key, procedure_id=procedure_id
             )
             st_key = normalized_contract_status(c_row)
-            if st_key in ("gecontracteerd", "gecontracteerd_met_plafond"):
-                n_signed += 1
-            elif st_key == "vergoed_als_contract":
-                n_soft += 1
+            if st_key in ("gecontracteerd", "gecontracteerd_met_plafond", "vergoed_als_contract"):
+                n_ok += 1
             elif st_key == "in_onderhandeling":
                 n_talks += 1
             elif st_key in ("geen_contract", "plafond_bereikt"):
                 n_none += 1
-
-        target_lbl = "dit betere ziekenhuis" if n_good == 1 else f"de {n_good} betere ziekenhuizen"
-        parts_cov: list[str] = []
-        if n_signed:
-            parts_cov.append(f"<strong>{n_signed}</strong> met vastgelegd contract")
-        if n_soft:
-            parts_cov.append(f"<strong>{n_soft}</strong> wel vergoed terwijl gesprekken voor 2027 lopen")
+        bits: list[str] = []
+        if n_ok:
+            bits.append(f"<strong>{n_ok}</strong> vergoed")
         if n_talks:
-            parts_cov.append(f"<strong>{n_talks}</strong> nog in onderhandeling")
+            bits.append(f"<strong>{n_talks}</strong> in gesprek")
         if n_none:
-            parts_cov.append(f"<strong>{n_none}</strong> zonder contract")
-        if not parts_cov:
-            cov_detail = "de contractstatus voor 2027 is nog niet gepubliceerd."
-        else:
-            cov_detail = ", ".join(parts_cov) + "."
-
-        insurer_box = (
-            f"<strong>Jouw verzekeraar ({esc(chosen)}):</strong> voor {target_lbl} geldt op dit moment: "
-            f"{cov_detail} Bekijk per kaart of er een omzetplafond of budgetpolis-uitzondering geldt."
-        )
-    elif n_good > 0:
-        insurer_box = (
-            "<strong>Vergoeding 2027:</strong> zie op elke kaart direct de status bij "
-            "Zilveren Kruis, VGZ, CZ en Menzis, of vergelijk de bijbehorende polissen direct onder de betere ziekenhuizen."
-        )
-    else:
-        insurer_box = (
-            "<strong>Zorgverzekering:</strong> lees hieronder wat dit betekent voor je polis in 2027 "
-            "en welk ziekenhuis buiten deze straal wél aantoonbaar beter scoort."
-        )
+            bits.append(f"<strong>{n_none}</strong> geen contract")
+        summary_str = " · ".join(bits) if bits else "status nog onbekend"
+        pill_html = f'<span class="bv-verdict-pill bv-num">{esc(chosen)}: {summary_str}</span>'
 
     st.markdown(
         compact_html(
             f"""
             <section class="bv-verdict-banner" aria-label="Samenvatting zoekresultaat">
-              <div class="bv-verdict-grid">
-                <div>
-                  <p class="bv-verdict-lead bv-num">{esc(total_phrase)} — {esc(good_phrase)}.</p>
-                  <p class="bv-verdict-sub bv-num">{sub_text}</p>
-                </div>
-                <div class="bv-verdict-insurer bv-num">{insurer_box}</div>
-              </div>
+              <p class="bv-verdict-lead bv-num">{esc(total_phrase)} — {esc(good_phrase)}.</p>
+              {pill_html}
             </section>
             """
         ),
@@ -307,7 +255,7 @@ def render_map_and_legend(
     badges_catalog: dict[str, tuple[str, str, str, list[int]]],
     order: list[str],
 ) -> None:
-    """Render framed PyDeck map with co-located pin offsets, white strokes, HTML tooltips, and flush legend."""
+    """Render compact PyDeck map with co-located pin offsets and flush legend."""
     pts = apply_map_coordinate_offsets(near)
     pts["color"] = pts["quality_verdict"].map(lambda v: badges_catalog[v][3])
 
@@ -317,7 +265,7 @@ def render_map_and_legend(
         if pd.notna(r.wait_weeks):
             wv = float(r.wait_weeks)
             wt = "< 1 week" if wv < 0.5 else f"± {round(wv)} wkn"
-            w_txt = f" · Wachttijd: {wt}"
+            w_txt = f" · {wt}"
         return (
             f"<div style='font-weight:700;margin-bottom:2px;'>{esc(r.display_name)}</div>"
             f"<div>{esc(v_txt)} · {round(float(r.distance_km))} km{esc(w_txt)}</div>"
@@ -329,7 +277,7 @@ def render_map_and_legend(
             {
                 "map_lat": float(coords[0]),
                 "map_lon": float(coords[1]),
-                "tooltip_html": "<div style='font-weight:700;'>Jouw gekozen postcode</div>",
+                "tooltip_html": "<div style='font-weight:700;'>Jouw postcode</div>",
             }
         ]
     )
@@ -371,7 +319,7 @@ def render_map_and_legend(
             "style": {
                 "backgroundColor": "#142321",
                 "color": "#FAF8F4",
-                "fontFamily": "Plus Jakarta Sans, sans-serif",
+                "fontFamily": "Source Sans 3, sans-serif",
                 "fontSize": "13.5px",
                 "borderRadius": "8px",
                 "padding": "8px 12px",
@@ -379,7 +327,7 @@ def render_map_and_legend(
             },
         },
     )
-    st.pydeck_chart(deck, height=295)
+    st.pydeck_chart(deck, height=245)
 
     present = set(near["quality_verdict"])
     shown_kinds = [v for v in order if v in present]
@@ -540,23 +488,17 @@ def _build_drawer_html(
             )
             trend_html = f'<div class="bv-trend-list">{t_items}</div>'
 
-        vol_line = ""
-        if pd.notna(row.volume) and float(row.volume) > 0:
-            vol_fmt = f"{int(round(float(row.volume))):,}".replace(",", ".")
-            vol_line = f" Op deze locatie vonden ± {vol_fmt} van deze operaties per jaar plaats."
-
         body_inner = (
             "".join(fact_blocks)
             + trend_html
-            + f'<p class="bv-drawer-note">Cijfers over {year}, bron: Zorginstituut Nederland (Zorginzicht). '
-            "Kleine verschillen kunnen door toeval of gewone spreiding ontstaan; dan spreken we van "
-            f'"rond het gemiddelde" of "niet duidelijk anders".{esc(vol_line)}</p>'
+            + f'<p class="bv-drawer-note">Cijfers over {year} (Zorginstituut Nederland). '
+            "Kleine verschillen kunnen toeval zijn; dan spreken we van rond het gemiddelde.</p>"
         )
 
     return (
         '<details class="bv-drawer">'
         '<summary class="bv-drawer-summary">'
-        "<span>Waarom dit oordeel? Bekijk gemeten uitkomsten en toelichting</span>"
+        "<span>Waarom dit oordeel?</span>"
         f"{ICONS['chevron']}"
         "</summary>"
         f'<div class="bv-drawer-body">{body_inner}</div>'
@@ -566,42 +508,36 @@ def _build_drawer_html(
 
 def _contract_provenance_html(row: dict | None, chosen: str, fallback_url: str | None) -> str:
     if not row:
-        link = _external_link(fallback_url, "Controleer zorgzoeker")
-        return (
-            f'<div class="bv-provenance">Contractstatus 2027 voor deze locatie is nog niet bevestigd. '
-            f"{link}</div>"
-        )
+        link = _external_link(fallback_url, "Zorgzoeker")
+        return f'<div class="bv-provenance">Status 2027 nog niet bekend. {link}</div>'
 
     origin = row.get("origin")
     who = (
-        "zorgzoeker van de verzekeraar"
+        "Zorgzoeker verzekeraar"
         if origin == "verzekeraar"
-        else "website van het ziekenhuis"
+        else "Ziekenhuis"
         if origin == "ziekenhuis"
-        else "gecontroleerde opgave"
+        else "Gecontroleerd"
     )
     date_str = (
-        f" (peildatum {esc(nice_date(row['peildatum']))})"
+        f" ({esc(nice_date(row['peildatum']))})"
         if isinstance(row.get("peildatum"), str) and row["peildatum"].strip()
         else ""
     )
-    notes: list[str] = [f"Bron: {who}{date_str}."]
+    bits: list[str] = [f"{who}{date_str}"]
     inherited = row.get("inherited_from")
     if inherited:
-        notes.append(
-            f"Volgt het contract van hoofdmerk {esc(str(inherited))} "
-            f"(geldt bij een gewone naturapolis meestal ook voor {esc(chosen)})."
-        )
+        bits.append(f"via hoofdmerk {esc(str(inherited))}")
     if row.get("status") == "plafond_bereikt":
-        notes.append("Let op: omzetplafond bereikt (vraag vooraf of nieuwe patiënten terechtkunnen).")
+        bits.append("let op: omzetplafond bereikt")
     elif has_plafond(row):
-        notes.append("Let op: er geldt een omzetplafond (kan later in het jaar vol raken voor nieuwe patiënten).")
+        bits.append("met omzetplafond")
     if origin == "verzekeraar":
-        notes.append("Geldt voor de gewone naturapolis; bij een budgetpolis doen soms minder locaties mee.")
+        bits.append("gewone naturapolis")
 
     src_url = row.get("source_url") or fallback_url
-    link = _external_link(src_url, "Controleer bij verzekeraar")
-    return f'<div class="bv-provenance">{" ".join(notes)} {link}</div>'
+    link = _external_link(src_url, "Check polis")
+    return f'<div class="bv-provenance">{" · ".join(bits)} {link}</div>'
 
 
 def render_hospital_card(
@@ -617,7 +553,7 @@ def render_hospital_card(
     procedure_id: str,
     show_worse: bool,
 ) -> None:
-    """Render a cohesive .bv-card with clinical highlights, spelled-out contracts, and flush <details> drawer."""
+    """Render a compact, scannable .bv-card with zero duplicate boilerplate."""
     v_text, v_css, v_icon, _ = badges_catalog[row.quality_verdict]
     card_cls = "bv-card bv-card-good" if row.quality_verdict == "boven_gemiddeld" else "bv-card"
 
@@ -626,7 +562,6 @@ def render_hospital_card(
         if pd.notna(row.volume) and float(row.volume) > 0
         else ""
     )
-    year_str = f" · cijfers {int(row.verslagjaar)}" if pd.notna(row.verslagjaar) else ""
     dist_val = max(1, round(float(row.distance_km))) if float(row.distance_km) >= 0.5 else 0
     dist_txt = "< 1 km" if dist_val == 0 else f"{dist_val} km"
 
@@ -647,30 +582,15 @@ def render_hospital_card(
     if pd.notna(row.wait_weeks):
         w_val = float(row.wait_weeks)
         weeks_txt = "< 1 week" if w_val < 0.5 else f"± {round(w_val)} {'week' if round(w_val) == 1 else 'weken'}"
-        old = (pd.Timestamp.now() - pd.Timestamp(row.wait_date)).days > 120 if pd.notna(row.wait_date) else False
-        date_lbl = nice_date(row.wait_date) if pd.notna(row.wait_date) else ""
-        old_lbl = " · oudere meting" if old else ""
         if getattr(row, "wait_type", "") == "behandeling":
-            w_main = f"Wachttijd tot operatie: <strong>{esc(weeks_txt)}</strong>"
-            w_qual = f"(na eerste gesprek op polikliniek · opgave ziekenhuis via NZa, {esc(date_lbl)}{old_lbl})"
+            w_main = f"Wachttijd operatie: <strong>{esc(weeks_txt)}</strong>"
+            w_qual = "(na 1e afspraak)"
         else:
-            w_main = f"Eerste afspraak polikliniek: <strong>{esc(weeks_txt)}</strong>"
-            w_qual = f"(wachttijd operatie niet gemeld · opgave ziekenhuis via NZa, {esc(date_lbl)}{old_lbl})"
+            w_main = f"1e afspraak polikliniek: <strong>{esc(weeks_txt)}</strong>"
+            w_qual = "(wachttijd operatie onbekend)"
         wait_html = (
             f'<div class="bv-wait">{ICONS["clock"]}'
             f'<div>{w_main} <span class="bv-wait-qual">{w_qual}</span></div></div>'
-        )
-
-    casemix_html = ""
-    if row.provider_kind == "Academisch ziekenhuis":
-        casemix_html = (
-            '<div class="bv-casemix-note">Patiëntenmix: academisch ziekenhuis — behandelt vaker patiënten '
-            "met complexe klachten, bijkomende aandoeningen of hersteloperaties.</div>"
-        )
-    elif row.provider_kind == "Zelfstandige kliniek":
-        casemix_html = (
-            '<div class="bv-casemix-note">Patiëntenmix: zelfstandige kliniek — richt zich op planbare zorg; '
-            "patiënten met hogere medische risico's worden soms doorverwezen naar een ziekenhuis.</div>"
         )
 
     ck = contract_key(row.organisatie_agb, row.location_key)
@@ -708,7 +628,6 @@ def render_hospital_card(
         )
     else:
         cells: list[str] = []
-        latest_dates: list[pd.Timestamp] = []
         for concern in concerns:
             main_lbl = main_label_by_concern.get(concern, concern)
             c_row = (
@@ -718,29 +637,19 @@ def render_hospital_card(
                 if has_contracts
                 else None
             )
-            if c_row and c_row.get("peildatum"):
-                ts = to_date(c_row.get("peildatum"))
-                if pd.notna(ts):
-                    latest_dates.append(ts)
             st_key = normalized_contract_status(c_row)
             st_label, st_css = CONTRACT_UI.get(st_key, CONTRACT_UI["onbekend"])
             b_name = brand_by_concern.get(concern, concern)
             src_url = (c_row or {}).get("source_url") or care_finders.get(concern)
-            link_html = _external_link(src_url, "Zorgzoeker")
+            link_html = _external_link(src_url, "Bron")
             cells.append(
                 f'<div class="bv-contract-cell {st_css}">'
                 f'<div class="bv-contract-brand"><span>{esc(b_name)}</span>{link_html}</div>'
                 f'<div class="bv-contract-status">{esc(st_label)}</div>'
                 "</div>"
             )
-        peil_note = (
-            f" · peildatum {esc(nice_date(max(latest_dates)))}"
-            if latest_dates
-            else ""
-        )
         contracts_html = (
             '<div class="bv-contracts-strip">'
-            f'<div class="bv-contracts-label">Contractstatus 2027 per hoofdmerk (gewone naturapolis{peil_note})</div>'
             f'<div class="bv-contract-grid">{"".join(cells)}</div>'
             "</div>"
         )
@@ -754,7 +663,7 @@ def render_hospital_card(
               <div class="bv-card-header">
                 <div class="bv-card-heading-group">
                   <h3 class="bv-card-title">{esc(row.display_name)}</h3>
-                  <div class="bv-meta">{esc(row.provider_kind)}{esc(vol_str)}{esc(year_str)}</div>
+                  <div class="bv-meta">{esc(row.provider_kind)}{esc(vol_str)}</div>
                 </div>
                 <div class="bv-card-badges">
                   <span class="bv-distance">{esc(dist_txt)}</span>
@@ -763,7 +672,6 @@ def render_hospital_card(
               </div>
               {points_html}
               {wait_html}
-              {casemix_html}
               {contracts_html}
               {drawer_html}
             </article>
@@ -780,48 +688,46 @@ def _policy_row_html(r: Any, highlight: bool = False) -> str:
     ptype_raw = str(getattr(r, "polis_type", "") or "")
     ptype_label = {
         "natura": "Naturapolis",
-        "combinatie": "Combinatiepolis (vrije keuze*)",
-        "budget": "Budgetpolis (selectief netwerk)",
-    }.get(ptype_raw, ptype_raw.capitalize() if ptype_raw else "Basisverzekering")
+        "combinatie": "Combinatiepolis*",
+        "budget": "Budgetpolis",
+    }.get(ptype_raw, ptype_raw.capitalize() if ptype_raw else "Basis")
 
     n = int(r.betere_ziekenhuizen)
-    of = (lambda k: "" if n == 1 else f"{int(k)} van {n} ")
+    of = (lambda k: "" if n == 1 else f"{int(k)}/{n} ")
 
     pills: list[str] = []
     if r.echt_contract:
-        plafond_suffix = (
-            f" ({int(r.met_plafond)} met plafond)" if getattr(r, "met_plafond", 0) else ""
-        )
+        plafond_suffix = " (plafond)" if getattr(r, "met_plafond", 0) else ""
         pills.append(
             f'<span class="bv-access-pill ok">{ICONS["check"]}'
-            f"<span>{esc(of(r.echt_contract))}Contract: volledig vergoed{esc(plafond_suffix)}</span></span>"
+            f"<span>{esc(of(r.echt_contract))}Contract{esc(plafond_suffix)}</span></span>"
         )
     if r.vergoed_in_gesprek:
         pills.append(
             f'<span class="bv-access-pill soft">{ICONS["check"]}'
-            f"<span>{esc(of(r.vergoed_in_gesprek))}Wel vergoed (nog in gesprek)</span></span>"
+            f"<span>{esc(of(r.vergoed_in_gesprek))}Wel vergoed (in gesprek)</span></span>"
         )
     if r.vrij:
         pills.append(
             f'<span class="bv-access-pill ok">{ICONS["check"]}'
-            f"<span>{esc(of(r.vrij))}Vergoed zonder contract*</span></span>"
+            f"<span>{esc(of(r.vrij))}Zonder contract*</span></span>"
         )
     if r.nog_in_gesprek:
         pills.append(
             f'<span class="bv-access-pill wait">{ICONS["clock"]}'
-            f"<span>{esc(of(r.nog_in_gesprek))}Nog in gesprek voor 2027</span></span>"
+            f"<span>{esc(of(r.nog_in_gesprek))}In gesprek</span></span>"
         )
     if r.echt_geen_contract:
         pct_txt = f" (max. {int(pct)}%)" if pd.notna(pct) else ""
         pills.append(
             f'<span class="bv-access-pill no">{ICONS["alert"]}'
-            f"<span>{esc(of(r.echt_geen_contract))}Geen contract: deels zelf betalen{esc(pct_txt)}</span></span>"
+            f"<span>{esc(of(r.echt_geen_contract))}Geen contract{esc(pct_txt)}</span></span>"
         )
     if r.onbekend:
         lbl_unk = (
-            f"{of(r.onbekend)}Budgetnetwerk nog niet bekend"
+            f"{of(r.onbekend)}Check budgetnetwerk"
             if ptype_raw == "budget"
-            else f"{of(r.onbekend)}Contract 2027 nog niet bekend"
+            else f"{of(r.onbekend)}Nog onbekend"
         )
         pills.append(
             f'<span class="bv-access-pill unknown">{ICONS["info"]}<span>{esc(lbl_unk)}</span></span>'
@@ -831,13 +737,7 @@ def _policy_row_html(r: Any, highlight: bool = False) -> str:
     collective_html = (
         f'<span class="bv-collective-tag">{esc(collective_tag)}</span>' if collective_tag else ""
     )
-    src_link = _external_link(getattr(r, "source_url", None), "Premiebron")
-    conf = getattr(r, "confirmed", None)
-    unconf_txt = (
-        "<span>Premie nog niet op eigen site bevestigd</span>"
-        if conf is not None and not pd.isna(conf) and not conf
-        else ""
-    )
+    src_link = _external_link(getattr(r, "source_url", None), "Bron")
 
     row_cls = "bv-policy-row mine" if highlight else "bv-policy-row"
     return (
@@ -845,7 +745,7 @@ def _policy_row_html(r: Any, highlight: bool = False) -> str:
         '<div class="bv-policy-ident">'
         f'<div class="bv-policy-name">{esc(str(r.label))} – {esc(str(r.polis))}</div>'
         f'<div class="bv-policy-meta"><span class="bv-ptype-tag">{esc(ptype_label)}</span>'
-        f"{collective_html}{src_link}{unconf_txt}</div>"
+        f"{collective_html}{src_link}</div>"
         "</div>"
         f'<div class="bv-policy-access">{"".join(pills)}</div>'
         '<div class="bv-policy-price">'
@@ -862,8 +762,7 @@ def _build_policy_callout(
     n_better: int,
     chosen: str,
 ) -> str:
-    """Compute honest primary summary callout from `table` (selected insurer when chosen != ALL_INSURERS,
-    excluding closed employer collectives from the general public winner)."""
+    """Compute concise 1-line summary callout."""
     what = "het betere ziekenhuis" if n_better == 1 else f"de {n_better} betere ziekenhuizen"
     pool = table if chosen != ALL_INSURERS else table[~table["is_closed_collective"]]
     if pool.empty:
@@ -883,7 +782,7 @@ def _build_policy_callout(
         chosen_covers_all = True
         prefix = f"Voordeligste polis van {esc(chosen)}" if chosen != ALL_INSURERS else "Voordeligste open polis"
         primary = (
-            f"<strong>{prefix} met vastgelegd contract voor {what}:</strong> "
+            f"<strong>{prefix} met contract voor {what}:</strong> "
             f"{esc(str(b.label))} – {esc(str(b.polis))} ({fmt_eur(float(b.premie))} /mnd)."
         )
     elif not contract_or_reimb.empty:
@@ -892,9 +791,8 @@ def _build_policy_callout(
         chosen_covers_all = True
         prefix = f"Voordeligste polis van {esc(chosen)}" if chosen != ALL_INSURERS else "Voordeligste open polis"
         primary = (
-            f"<strong>{prefix} die {what} volledig vergoedt:</strong> "
-            f"{esc(str(b.label))} – {esc(str(b.polis))} ({fmt_eur(float(b.premie))} /mnd; "
-            "gesprekken voor 2027 lopen deels nog, maar vergoeding is toegezegd)."
+            f"<strong>{prefix} die {what} vergoedt:</strong> "
+            f"{esc(str(b.label))} – {esc(str(b.polis))} ({fmt_eur(float(b.premie))} /mnd)."
         )
     elif not any_full.empty:
         b = any_full.iloc[0]
@@ -903,21 +801,18 @@ def _build_policy_callout(
         prefix = f"Voordeligste polis van {esc(chosen)}" if chosen != ALL_INSURERS else "Voordeligste open polis"
         primary = (
             f"<strong>{prefix} waarmee je bij {what} terechtkunt:</strong> "
-            f"{esc(str(b.label))} – {esc(str(b.polis))} ({fmt_eur(float(b.premie))} /mnd, "
-            "via vrije ziekenhuiskeuze tot het marktconforme tarief*)."
+            f"{esc(str(b.label))} – {esc(str(b.polis))} ({fmt_eur(float(b.premie))} /mnd, vrije keuze*)."
         )
     elif chosen != ALL_INSURERS and not pool.empty:
         b = pool.sort_values(["vergoed", "nog_in_gesprek", "premie"], ascending=[False, False, True]).iloc[0]
         if int(b.nog_in_gesprek) > 0 and int(b.echt_geen_contract) == 0:
             primary = (
                 f"<strong>Status bij {esc(chosen)}:</strong> met <em>{esc(str(b.polis))}</em> "
-                f"({fmt_eur(float(b.premie))} /mnd) zijn voor {int(b.nog_in_gesprek)} van {n_better} "
-                "betere ziekenhuizen de contractgesprekken voor 2027 nog bezig."
+                f"({fmt_eur(float(b.premie))} /mnd) lopen de gesprekken nog voor {int(b.nog_in_gesprek)} van {n_better} locaties."
             )
         else:
             primary = (
-                f"<strong>Status bij {esc(chosen)}:</strong> geen enkele basispolis van {esc(chosen)} "
-                f"vergoedt op dit moment alle {n_better} betere ziekenhuizen volledig."
+                f"<strong>Status bij {esc(chosen)}:</strong> geen enkele basispolis vergoedt momenteel alle {n_better} betere locaties volledig."
             )
 
     secondary = ""
@@ -926,15 +821,10 @@ def _build_policy_callout(
         other_full = open_other[open_other["vergoed"] == n_better].sort_values("premie")
         if not other_full.empty:
             ob = other_full.iloc[0]
-            if not chosen_covers_all:
+            if not chosen_covers_all or (chosen_best_premie is not None and float(ob.premie) + 0.50 < chosen_best_premie):
                 secondary = (
-                    f" Wil je zeker bij {what} terechtkunnen? Dan biedt bijvoorbeeld "
-                    f"<strong>{esc(str(ob.label))} – {esc(str(ob.polis))}</strong> ({fmt_eur(float(ob.premie))} /mnd) wel volledige dekking."
-                )
-            elif chosen_best_premie is not None and float(ob.premie) + 0.50 < chosen_best_premie:
-                secondary = (
-                    f" Ter vergelijking: bij andere verzekeraars is volledige dekking voor {what} beschikbaar vanaf "
-                    f"{fmt_eur(float(ob.premie))} /mnd ({esc(str(ob.label))} – {esc(str(ob.polis))})."
+                    f" Alternatief met volledige dekking: <strong>{esc(str(ob.label))} – {esc(str(ob.polis))}</strong> "
+                    f"({fmt_eur(float(ob.premie))} /mnd)."
                 )
 
     if not primary:
@@ -953,7 +843,7 @@ def render_policy_section(
     procedure_id: str,
     nearest_better: dict[str, Any] | None,
 ) -> None:
-    """Render honest zero-better-hospital insurance guidance OR balanced quality-first policy comparison."""
+    """Render concise zero-better guidance OR top-4 balanced policy comparison."""
     better = near[near["quality_verdict"] == "boven_gemiddeld"]
     n_better = len(better)
 
@@ -962,32 +852,25 @@ def render_policy_section(
             nb_dist = max(1, round(float(nearest_better["distance_km"])))
             nb_sug = nearest_better.get("suggested_radius")
             sug_txt = (
-                f" — kies hierboven <strong>tot {nb_sug} km</strong> om dit ziekenhuis mee te nemen."
+                f" — kies <strong>tot {nb_sug} km</strong> om deze mee te nemen."
                 if nb_sug and nb_sug > radius
                 else "."
             )
             nearest_better_txt = (
-                f"Het dichtstbijzijnde ziekenhuis dat landelijk wél aantoonbaar beter scoort voor deze operatie is "
-                f"<strong>{esc(nearest_better['display_name'])}</strong> op circa "
-                f"<strong class=\"bv-num\">{nb_dist} km</strong>{sug_txt}"
+                f"Dichtstbijzijnde ziekenhuis dat wél aantoonbaar beter scoort: "
+                f"<strong>{esc(nearest_better['display_name'])}</strong> (± <strong class=\"bv-num\">{nb_dist} km</strong>){sug_txt}"
             )
         else:
-            nearest_better_txt = (
-                "Kies een grotere reisafstand om te bekijken of verderop een ziekenhuis aantoonbaar beter scoort."
-            )
+            nearest_better_txt = "Kies een grotere afstand om verderop te kijken."
 
         st.markdown(
             compact_html(
                 f"""
                 <section class="bv-guidance-card">
                   <p class="bv-guidance-title">{ICONS["info"]} <span>Wat betekent dit voor je zorgverzekering?</span></p>
-                  <p style="margin:0 0 8px 0;">
-                    Binnen <strong class="bv-num">{int(radius)} km</strong> scoort geen enkel ziekenhuis aantoonbaar
-                    beter dan het landelijk gemiddelde voor deze operatie. Een duurdere polis met vrije ziekenhuiskeuze
-                    is binnen deze afstand dus niet nodig voor aantoonbaar betere gemeten behandelresultaten.
-                  </p>
                   <p style="margin:0;">
-                    Controleer op de ziekenhuiskaarten hieronder of jouw voorkeursziekenhuis een contract voor 2027 heeft.
+                    Binnen <strong class="bv-num">{int(radius)} km</strong> presteert geen ziekenhuis aantoonbaar beter dan gemiddeld —
+                    een duurdere vrije-keuzepolis levert binnen deze straal dus geen aantoonbaar betere uitkomsten op.
                     {nearest_better_txt}
                   </p>
                 </section>
@@ -1007,10 +890,8 @@ def render_policy_section(
                     <section class="bv-policy-section">
                       <h2 class="bv-policy-title">Kun je met {esc(chosen)} naar de betere ziekenhuizen?</h2>
                       <p class="bv-policy-lead" style="margin-bottom:0;">
-                        De afzonderlijke 2027-premies van <strong>{esc(chosen)}</strong> zijn nog niet rechtstreeks op de
-                        eigen website van het merk bevestigd. Op de ziekenhuiskaarten hierboven en hieronder zie je de
-                        contracten van hoofdmerk <strong>{esc(main_brand)}</strong>; voor een gewone naturapolis gelden die
-                        doorgaans ook voor {esc(chosen)}. Controleer voor de zekerheid altijd de polisvoorwaarden van {esc(chosen)}.
+                        De 2027-premie van <strong>{esc(chosen)}</strong> is nog niet op de eigen site bevestigd.
+                        Op de kaarten zie je het contract van hoofdmerk <strong>{esc(main_brand)}</strong> (geldt meestal ook voor een naturapolis van {esc(chosen)}).
                       </p>
                     </section>
                     """
@@ -1023,52 +904,27 @@ def render_policy_section(
 
     what = "het betere ziekenhuis" if n_better == 1 else f"de {n_better} betere ziekenhuizen"
     whose = "" if chosen == ALL_INSURERS else f" van {esc(chosen)}"
-    lead_note = (
-        "Hieronder zie je zowel reguliere naturapolissen als combinatiepolissen met vrije keuze, "
-        "gesorteerd op dekking van de betere ziekenhuizen en maandpremie."
-        if chosen == ALL_INSURERS
-        else f"Overzicht van alle gecontroleerde 2027-basispolissen van {esc(chosen)}."
-    )
     callout_html = _build_policy_callout(table, all_table, n_better=n_better, chosen=chosen)
 
-    initial_df, rest_df = select_balanced_policies(table, chosen=chosen, max_initial=8)
+    initial_df, rest_df = select_balanced_policies(table, chosen=chosen, max_initial=4)
     rows_html = "".join(
         _policy_row_html(r, highlight=(chosen != ALL_INSURERS)) for r in initial_df.itertuples()
     )
 
-    caveats: list[str] = [
-        "Verplicht eigen risico: voor ziekenhuiszorg betaal je altijd eerst je eigen risico (€ 385 in 2027), ook bij een volledig gecontracteerd ziekenhuis."
-    ]
-    has_better_zbc = (better["provider_kind"] == "Zelfstandige kliniek").any()
-    if all_table["vrij"].sum() > 0:
-        zbc_extra = (
-            " Let extra op bij een zelfstandige kliniek zonder contract: vraag vooraf of het tarief binnen dat marktconforme bedrag valt."
-            if has_better_zbc
-            else ""
-        )
-        caveats.append(
-            "* Combinatiepolis zonder contract: vergoedt niet-gecontracteerde ziekenhuiszorg tot het gebruikelijke (marktconforme) tarief."
-            + zbc_extra
-        )
-    if (all_table["polis_type"].astype(str) == "budget").any():
-        caveats.append(
-            "Budgetpolis (selectief netwerk): verzekeraars sluiten voor budgetpolissen vaak met minder ziekenhuizen een contract dan hun algemene zorgzoeker toont. Controleer dit altijd vóór het afsluiten."
-        )
-    if all_table["nog_in_gesprek"].sum() > 0:
-        caveats.append(
-            "Nog in gesprek voor 2027: tussen november en januari ronden verzekeraars en ziekenhuizen veel jaarcontracten nog af. Dit overzicht wordt twee keer per week bijgewerkt."
-        )
-    caveats_html = '<ul class="bv-caveat-list">' + "".join(f"<li>{esc(c)}</li>" for c in caveats) + "</ul>"
+    footnote = (
+        "Let op: € 385 verplicht eigen risico (2027) geldt altijd. "
+        "*Combinatiepolis zonder contract vergoedt tot het marktconforme tarief (vraag bij een zelfstandige kliniek vooraf de prijs); "
+        "bij een budgetpolis zijn vaak minder locaties gecontracteerd."
+    )
 
     st.markdown(
         compact_html(
             f"""
             <section class="bv-policy-section">
               <h2 class="bv-policy-title">Welke polis{whose} vergoedt {esc(what)}?</h2>
-              <p class="bv-policy-lead">{esc(lead_note)}</p>
               {callout_html}
               <div class="bv-policy-list">{rows_html}</div>
-              {caveats_html}
+              <p class="bv-policy-footnote bv-num">{esc(footnote)}</p>
             </section>
             """
         ),
@@ -1076,7 +932,7 @@ def render_policy_section(
     )
 
     if not rest_df.empty:
-        with st.expander(f"Toon alle {len(table)} gecontroleerde polissen (inclusief budget- en werkgeverspolissen)"):
+        with st.expander(f"Alle {len(table)} polissen bekijken"):
             st.markdown(
                 compact_html(
                     '<div class="bv-policy-list">'
@@ -1090,7 +946,7 @@ def render_policy_section(
         other_open, _ = select_balanced_policies(
             all_table[all_table["label"] != chosen].reset_index(drop=True),
             chosen=ALL_INSURERS,
-            max_initial=8,
+            max_initial=4,
         )
         if not other_open.empty:
             with st.expander("Vergelijk met polissen van andere verzekeraars"):
@@ -1123,7 +979,7 @@ def render_checklist_and_colophon(
     near: pd.DataFrame | None,
     contracts: pd.DataFrame,
 ) -> None:
-    """Render 3-step patient preparation checklist + 3-column official sources/methodology/trust colophon."""
+    """Single compact footer bar with expandable methodology & patient-mix details (zero repetition)."""
     qual_year = "2025"
     wait_peil = "recentste opgave"
     if near is not None and not near.empty:
@@ -1141,68 +997,31 @@ def render_checklist_and_colophon(
     st.markdown(
         compact_html(
             f"""
-            <section class="bv-checklist" aria-label="Checklist voor je gesprek">
-              <h2 class="bv-colophon-title" style="font-size:1.3rem !important;">Goed voorbereid naar arts en verzekeraar</h2>
-              <div class="bv-checklist-grid">
-                <div class="bv-step-item">
-                  <div class="bv-step-num">Stap 1 · Medische keuze</div>
-                  <div class="bv-step-title">Bespreek met je (huis)arts wat bij je past</div>
-                  <div class="bv-step-body">
-                    Vraag of een zelfstandige kliniek past bij jouw algehele gezondheid, of dat een algemeen of
-                    academisch ziekenhuis verstandiger is voor de verwijzing.
-                  </div>
-                </div>
-                <div class="bv-step-item">
-                  <div class="bv-step-num">Stap 2 · Vergoeding checken</div>
-                  <div class="bv-step-title">Controleer polis en eventueel plafond</div>
-                  <div class="bv-step-body">
-                    Check vóór je eerste afspraak bij je verzekeraar of jouw polis (zeker bij een budgetpolis)
-                    deze locatie in 2027 vergoedt en of er geen patiëntenstop geldt.
-                  </div>
-                </div>
-                <div class="bv-step-item">
-                  <div class="bv-step-num">Stap 3 · Eigen kosten</div>
-                  <div class="bv-step-title">Houd rekening met het eigen risico</div>
-                  <div class="bv-step-body bv-num">
-                    Voor een operatie of polikliniekbezoek betaal je altijd eerst je verplichte eigen risico
-                    (€ 385 in 2027), ook als het ziekenhuis volledig gecontracteerd is.
-                  </div>
-                </div>
-              </div>
-            </section>
-
             <footer class="bv-colophon" aria-label="Bronnen, methode en verantwoording">
-              <div class="bv-colophon-grid">
-                <div>
-                  <h3 class="bv-colophon-title">Directe officiële bronnen</h3>
-                  <ul class="bv-colophon-list bv-num">
-                    <li><strong>Behandelresultaten:</strong> Zorginstituut Nederland (Zorginzicht openbare data, verslagjaar {esc(qual_year)}).</li>
-                    <li><strong>Wachttijden:</strong> Nederlandse Zorgautoriteit (NZa open data, peildatum {esc(wait_peil)}; ziekenhuisopgave).</li>
-                    <li><strong>Contracten &amp; premies 2027:</strong> Eigen zorgzoekers en polisvoorwaarden van Zilveren Kruis, VGZ, CZ en Menzis (peildatum {esc(contract_peil)}).</li>
-                    <li><strong>Locaties &amp; registratie:</strong> PDOK Locatieserver en AGB-register (bron: Vektis). Wij gebruiken geen commerciële vergelijkers of reviewplatforms.</li>
-                  </ul>
+              <p class="bv-colophon-bar bv-num">
+                <strong>Directe bronnen:</strong> Zorginstituut ({esc(qual_year)}) · NZa wachttijden ({esc(wait_peil)}) ·
+                Zorgzoekers 2027 ({esc(contract_peil)}) · PDOK &amp; AGB (bron: Vektis) · Geen medisch of financieel advies.
+              </p>
+              <details class="bv-footer-details">
+                <summary><span>Hoe wij kwaliteit beoordelen &amp; patiëntenmix</span>{ICONS["chevron"]}</summary>
+                <div class="bv-colophon-grid">
+                  <div>
+                    <h3 class="bv-colophon-title">Statistische drempels (geen ranglijst)</h3>
+                    <p class="bv-colophon-text bv-num">
+                      <strong>Beter dan gemiddeld</strong> vereist minstens 80%-zekerheid op ten minste één uitkomst en nergens slechter;
+                      <strong>Slechter dan gemiddeld</strong> geldt pas bij een streng 95%-verschil na correctie voor spreiding.
+                    </p>
+                  </div>
+                  <div>
+                    <h3 class="bv-colophon-title">Patiëntenmix &amp; voorbereiding</h3>
+                    <p class="bv-colophon-text">
+                      Heroperaties en vragenlijsten (heup/knie) zijn gecorrigeerd voor leeftijd en gezondheid; infecties en staar niet.
+                      Academische ziekenhuizen behandelen vaker complexe patiënten dan zelfstandige klinieken.
+                      Bespreek met je arts wat bij je past en check vóór een afspraak de vergoeding bij je verzekeraar.
+                    </p>
+                  </div>
                 </div>
-                <div>
-                  <h3 class="bv-colophon-title">Hoe wij kwaliteit beoordelen</h3>
-                  <p class="bv-colophon-text bv-num">
-                    Wij tonen geen misleidende ranglijst, maar statistische bandbreedtes per grootteklasse:
-                    <strong>Beter dan gemiddeld</strong> vereist minstens 80%-zekerheid op ten minste één uitkomst en nergens slechter;
-                    <strong>Slechter dan gemiddeld</strong> geldt pas bij een streng 95%-verschil na correctie voor gewone spreiding.
-                  </p>
-                  <p class="bv-colophon-text" style="margin-bottom:0 !important;">
-                    <strong>Patiëntenmix:</strong> bij heup- en knieprothesen zijn heroperaties en vragenlijsten gecorrigeerd voor leeftijd en gezondheid, maar wondinfecties en staar niet. Academische ziekenhuizen behandelen vaker complexe patiënten dan zelfstandige klinieken.
-                  </p>
-                </div>
-                <div>
-                  <h3 class="bv-colophon-title">Onafhankelijk &amp; geen advies</h3>
-                  <p class="bv-colophon-text">
-                    <strong>100% onafhankelijk — geen provisie:</strong> Beterverzekerd ontvangt geen vergoeding van verzekeraars of klinieken en slaat je ingevulde postcode niet op.
-                  </p>
-                  <p class="bv-colophon-text" style="margin-bottom:0 !important;">
-                    <strong>Disclaimer:</strong> dit overzicht biedt feitelijke brondata en is geen medisch of financieel advies. Bespreek je behandelkeuze met je arts en controleer vóór een afspraak altijd bij je zorgverzekeraar of de zorg volledig wordt vergoed.
-                  </p>
-                </div>
-              </div>
+              </details>
             </footer>
             """
         ),
