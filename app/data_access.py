@@ -630,14 +630,17 @@ def enrich_policy_overview(
         else pd.Series([None] * len(better), index=better.index)
     )
     pairs = [(contract_key(a, k), k) for a, k in zip(better["organisatie_agb"], loc_keys)]
+    names = (better["display_name"].astype(str).tolist() if "display_name" in better.columns
+             else [str(k) for k in loc_keys])
 
     rows: list[dict[str, Any]] = []
     for pol in policies.to_dict("records"):
         pct = pd.to_numeric(pol.get("vergoeding_niet_gecontracteerd_pct"), errors="coerce")
         ptype = str(pol.get("polis_type") or "")
         echt = plafond = vergoed_gesprek = free = nog_gesprek = geen = unknown = 0
+        per_hospital: list[tuple[str, str]] = []  # (hospital, betaald/vrij/gesprek/deels/onbekend), for plain text
 
-        for agb, lk in pairs:
+        for (agb, lk), hospital in zip(pairs, names):
             c_row = (
                 fast_contract_for(
                     idx,
@@ -659,21 +662,27 @@ def enrich_policy_overview(
 
             if status in ("gecontracteerd", "gecontracteerd_met_plafond"):
                 echt += 1
+                per_hospital.append((hospital, "betaald"))
                 if has_plafond(c_row):
                     plafond += 1
             elif status == "vergoed_als_contract":
                 vergoed_gesprek += 1
+                per_hospital.append((hospital, "betaald"))
             elif pd.notna(pct) and pct >= 100 and status != "plafond_bereikt":
                 free += 1
+                per_hospital.append((hospital, "vrij"))
             elif status in ("geen_contract", "in_onderhandeling", "plafond_bereikt") and (
                 pd.notna(pct) or (c_row.get("origin") == "verzekeraar" and ptype == "natura")
             ):
                 if status == "in_onderhandeling":
                     nog_gesprek += 1
+                    per_hospital.append((hospital, "gesprek"))
                 else:
                     geen += 1
+                    per_hospital.append((hospital, "deels"))
             else:
                 unknown += 1
+                per_hospital.append((hospital, "onbekend"))
 
         full = echt + vergoed_gesprek
         part = nog_gesprek + geen
@@ -696,6 +705,7 @@ def enrich_policy_overview(
                 "echt_geen_contract": geen,
                 "collective_tag": tag,
                 "is_closed_collective": bool(tag),
+                "per_ziekenhuis": per_hospital,
             }
         )
 

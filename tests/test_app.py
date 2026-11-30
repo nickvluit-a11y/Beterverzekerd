@@ -218,7 +218,7 @@ def test_selected_insurer_callout_and_closed_collectives_and_subbrand_fallback(m
     at = _app(monkeypatch)
     initial_md = "\n".join(m.value for m in at.markdown)
     # Initial all-insurer view balances Naturapolis + Combinatiepolis and tags closed collectives
-    assert "Naturapolis" in initial_md and "Combinatiepolis" in initial_md
+    assert "Naturapolis" in initial_md and "Vrije keuze" in initial_md
     assert "Alleen via werkgever" in initial_md  # IZA tag
     assert "Alleen voor medewerkers van een UMC" in initial_md  # UMC tag
     assert "Alleen voor medewerkers in de zorg" in initial_md  # IZZ tag
@@ -236,7 +236,7 @@ def test_selected_insurer_callout_and_closed_collectives_and_subbrand_fallback(m
     assert not at.exception
     vgz_md = "\n".join(m.value for m in at.markdown)
     assert "Welke polis van VGZ vergoedt" in vgz_md
-    assert "Voordeligste polis van VGZ" in vgz_md or "Status bij VGZ:" in vgz_md
+    assert "Alles betaald:" in vgz_md or "Status bij VGZ:" in vgz_md
 
     # Selecting a verified sub-brand without own confirmed policies hits clean fallback
     insurer = next(s for s in at.selectbox if s.label == "Bij wie ben je verzekerd?")
@@ -399,3 +399,13 @@ def test_show_worse_false_and_app_password_gate(monkeypatch):
     unlocked_md = "\n".join(m.value for m in at_pw.markdown)
     assert "Betere ziekenhuizen" in unlocked_md
 
+
+
+def test_hospital_list_reads_naturally():
+    import sys
+    from pathlib import Path
+    sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "app"))
+    from components import _hospital_list
+    assert _hospital_list(["Rivas Zorggroep, Beatrixziekenhuis, Gorinchem", "Park Medisch Centrum, Rotterdam"]) == \
+        "Rivas Zorggroep, Beatrixziekenhuis (Gorinchem) en Park Medisch Centrum (Rotterdam)"
+    assert _hospital_list(["UMC Utrecht"]) == "UMC Utrecht"

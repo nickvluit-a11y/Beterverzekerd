@@ -1146,6 +1146,19 @@ div:has(> [data-testid="stDeckGlJsonChart"]) {
   color: var(--bv-ink-muted) !important;
 }
 
+.bv-policy-explain {
+  margin: 10px 0 0 0;
+  padding: 10px 14px;
+  background: var(--bv-surface);
+  border: 1px solid var(--bv-border);
+  border-radius: var(--bv-radius-md);
+  font-size: 0.9rem;
+  line-height: 1.55;
+  color: var(--bv-ink-secondary);
+}
+.bv-policy-explain summary { cursor: pointer; color: var(--bv-ink); }
+.bv-policy-explain p { margin: 8px 0 0 0 !important; }
+
 .bv-colophon {
   background: var(--bv-surface-subtle);
   border: 1px solid var(--bv-border);
