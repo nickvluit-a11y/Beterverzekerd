@@ -2,7 +2,7 @@
 <title>Beterverzekerd ontwerprichtingen</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&family=Gabarito:wght@500;600;700;800&family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&family=Urbanist:wght@600;700;800&family=Gabarito:wght@500;600;700;800&family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@500;700&display=swap">
 <style>
 /* Three skins over one flow: ask -> rings map + numbered hospital cards -> policy dot strips.
    Numbers tie the three together: hospital 2 on the map is card 2 and dot 2 on every policy. */
@@ -219,6 +219,41 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 :root[data-skin="c"] .label { border-radius: 3px; }
 :root[data-skin="c"] .pol-sec h2::before { content: "→ "; }
 
+/* ---- Skin D: Hemel (sky hero with an illustrated Dutch landscape, white rounded cards, pill buttons) ---- */
+:root[data-skin="d"] {
+  --skin-bg: #F3F9FF; --skin-ink: #0B2A55; --skin-soft: #46607F; --skin-line: #D3E6F7;
+  --skin-panel: #FFFFFF; --skin-accent: #0B6FD6; --skin-accent-ink: #FFFFFF; --skin-glow: rgba(11,111,214,.18);
+  --sky-top: #B9E0FF; --sky-bottom: #EAF6FF; --hill-1: #BFE5B5; --hill-2: #8FD08F; --hill-3: #4FAE6E; --trunk: #8A6A4A; --cloud: #FFFFFF; --building: #FFFFFF; --roof: #0B6FD6;
+  --font-display: "Urbanist", "Segoe UI", system-ui, sans-serif; --font-body: "Figtree", "Segoe UI", system-ui, sans-serif;
+  --font-num: "Urbanist", "Segoe UI", system-ui, sans-serif; --radius: 20px; --radius-lg: 28px;
+  --ease: cubic-bezier(.22,1,.36,1);
+}
+@media (prefers-color-scheme: dark) { :root[data-skin="d"]:not([data-theme="light"]) {
+  --skin-bg: #081830; --skin-ink: #EAF3FF; --skin-soft: #9DB4D3; --skin-line: #1E3657; --skin-panel: #0F2443;
+  --skin-accent: #5AA9FF; --skin-accent-ink: #081830; --skin-glow: rgba(90,169,255,.25);
+  --sky-top: #050F24; --sky-bottom: #0D2246; --hill-1: #1D4A4A; --hill-2: #17403D; --hill-3: #113330; --trunk: #3A3226; --cloud: #2A4370; --building: #1B355C; --roof: #5AA9FF; } }
+:root[data-skin="d"][data-theme="dark"] {
+  --skin-bg: #081830; --skin-ink: #EAF3FF; --skin-soft: #9DB4D3; --skin-line: #1E3657; --skin-panel: #0F2443;
+  --skin-accent: #5AA9FF; --skin-accent-ink: #081830; --skin-glow: rgba(90,169,255,.25);
+  --sky-top: #050F24; --sky-bottom: #0D2246; --hill-1: #1D4A4A; --hill-2: #17403D; --hill-3: #113330; --trunk: #3A3226; --cloud: #2A4370; --building: #1B355C; --roof: #5AA9FF; }
+.scene { display: none; }
+:root[data-skin="d"] .scene { display: block; position: absolute; left: 0; right: 0; bottom: 0; width: 100%; height: 190px; pointer-events: none; }
+:root[data-skin="d"] .ask { position: relative; overflow: hidden; border-radius: var(--radius-lg); margin-top: .5rem;
+  background: linear-gradient(180deg, var(--sky-top), var(--sky-bottom)); padding: clamp(2rem, 6vw, 4.5rem) clamp(1.1rem, 4vw, 3rem) 210px; }
+:root[data-skin="d"] .ask > :not(.scene) { position: relative; z-index: 1; }
+:root[data-skin="d"] .ask h1 { font-weight: 800; letter-spacing: -.03em; max-width: 17ch; }
+:root[data-skin="d"] .chip { background: var(--skin-panel); border-color: transparent; box-shadow: 0 4px 14px -8px rgba(11,42,85,.45); padding: .65rem 1.15rem; font-weight: 600; }
+:root[data-skin="d"] .chip[aria-pressed="true"] { background: var(--skin-accent); color: var(--skin-accent-ink); }
+:root[data-skin="d"] .tile, :root[data-skin="d"] .card, :root[data-skin="d"] .pol, :root[data-skin="d"] .map-box { border-color: transparent; box-shadow: 0 10px 30px -18px rgba(11,42,85,.45); }
+:root[data-skin="d"] .tile[aria-pressed="true"] { box-shadow: 0 0 0 3px var(--skin-accent), 0 14px 30px -16px rgba(11,42,85,.5); }
+:root[data-skin="d"] .answer { border-top: 0; padding-top: 2.5rem; }
+:root[data-skin="d"] .show-all { background: var(--skin-accent); color: var(--skin-accent-ink); border-color: transparent; padding: .75rem 1.5rem; }
+:root[data-skin="d"] .pol-sec { background: var(--skin-panel); border-radius: var(--radius-lg); padding: clamp(1.25rem, 4vw, 2.5rem); box-shadow: 0 10px 30px -22px rgba(11,42,85,.4); }
+:root[data-skin="d"] .pol-sec .pol { box-shadow: none; border: 1px solid var(--skin-line); }
+:root[data-skin="d"] .cloud { animation: drift 38s linear infinite alternate; }
+:root[data-skin="d"] .cloud.c2 { animation-duration: 52s; animation-direction: alternate-reverse; }
+@keyframes drift { from { transform: translateX(-40px) } to { transform: translateX(60px) } }
+
 @media (max-width: 820px) {
   .ask-row, .stage { grid-template-columns: minmax(0, 1fr); }
   .map-box { position: relative; top: 0; }
@@ -242,6 +277,7 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
     <button type="button" data-skin="a" aria-pressed="true">A · Helder</button>
     <button type="button" data-skin="b" aria-pressed="false">B · Vriendelijk</button>
     <button type="button" data-skin="c" aria-pressed="false">C · Wegwijzer</button>
+    <button type="button" data-skin="d" aria-pressed="false">D · Hemel</button>
   </div>
 </div>
 
@@ -263,6 +299,17 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
         <div class="tiles" id="procs" role="group" aria-labelledby="lbl-proc"></div>
       </div>
     </div>
+    <svg class="scene" viewBox="0 0 1200 190" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+      <g class="cloud" fill="var(--cloud)" opacity=".9"><ellipse cx="180" cy="40" rx="60" ry="18"/><ellipse cx="215" cy="28" rx="34" ry="20"/></g>
+      <g class="cloud c2" fill="var(--cloud)" opacity=".8"><ellipse cx="880" cy="30" rx="70" ry="16"/><ellipse cx="850" cy="20" rx="32" ry="16"/></g>
+      <path d="M0 120 C 200 80, 380 95, 560 110 S 900 70, 1200 100 V190 H0Z" fill="var(--hill-1)"/>
+      <g transform="translate(760 58)"><rect x="0" y="22" width="120" height="50" rx="4" fill="var(--building)"/><rect x="38" y="0" width="44" height="72" rx="4" fill="var(--building)"/><path d="M55 12h10v8h8v10h-8v8H55v-8h-8V20h8z" fill="var(--roof)"/><g fill="var(--sky-top)"><rect x="10" y="34" width="14" height="10" rx="2"/><rect x="96" y="34" width="14" height="10" rx="2"/><rect x="10" y="52" width="14" height="10" rx="2"/><rect x="96" y="52" width="14" height="10" rx="2"/></g></g>
+      <path d="M0 150 C 180 118, 340 128, 520 142 S 860 120, 1200 138 V190 H0Z" fill="var(--hill-2)"/>
+      <g fill="var(--hill-3)"><circle cx="120" cy="132" r="22"/><circle cx="150" cy="138" r="16"/><circle cx="1040" cy="126" r="24"/><circle cx="1072" cy="134" r="15"/><circle cx="420" cy="138" r="14"/></g>
+      <g fill="var(--trunk)"><rect x="117" y="148" width="6" height="16"/><rect x="1037" y="145" width="6" height="18"/><rect x="418" y="148" width="4" height="12"/></g>
+      <path d="M0 172 C 260 156, 520 166, 760 170 S 1050 160, 1200 168 V190 H0Z" fill="var(--hill-3)"/>
+      <path d="M300 190 C 420 168, 560 160, 790 128" fill="none" stroke="var(--sky-bottom)" stroke-width="5" stroke-dasharray="2 12" stroke-linecap="round" opacity=".9"/>
+    </svg>
   </section>
 
   <section class="answer" aria-live="polite">
@@ -319,7 +366,7 @@ function setSkin(s) {
 }
 document.querySelectorAll(".switch button").forEach(b => b.addEventListener("click", () => setSkin(b.dataset.skin)));
 try { const s = localStorage.getItem("bv-skin"); if (s) setSkin(s); } catch (e) {}
-if (location.hash && ["#a", "#b", "#c"].includes(location.hash)) setSkin(location.hash.slice(1));
+if (location.hash && ["#a", "#b", "#c", "#d"].includes(location.hash)) setSkin(location.hash.slice(1));
 
 function current() { return DATA.results[`${state.place}|${state.proc}`]; }
 function better(r) { return r.hospitals.filter(h => h.verdict === "boven_gemiddeld"); }
