@@ -91,7 +91,17 @@ def get_database() -> duckdb.DuckDBPyConnection:
 
 @st.cache_data(show_spinner=False)
 def get_procedures_df() -> pd.DataFrame:
-    return procedures()
+    """Only procedures with judged quality figures: a new procedure appears once its indicator rules
+    are set and the data run has filled it, never as an empty choice."""
+    procs = procedures()
+    try:
+        judged = {r[0] for r in get_database().execute(
+            "SELECT DISTINCT procedure_id FROM quality_indicator WHERE verdict IN ('beter', 'slechter', 'gemiddeld')"
+        ).fetchall()}
+    except Exception:  # no database yet: show what is configured
+        return procs
+    shown = procs[procs["procedure_id"].isin(judged)]
+    return shown if not shown.empty else procs
 
 
 @st.cache_data(show_spinner=False)
@@ -271,13 +281,8 @@ def has_plafond(row: dict | None) -> bool:
 def _apply_specialty(row: dict, procedure_id: str | None) -> dict:
     if not procedure_id:
         return dict(row)
-    spec_col = (
-        "status_orthopedie"
-        if procedure_id in ("heup", "knie")
-        else "status_oogheelkunde"
-        if procedure_id == "staar"
-        else None
-    )
+    from pipeline.reference import specialty_column
+    spec_col = specialty_column(procedure_id)
     out = dict(row)
     spec_val = out.get(spec_col) if spec_col else None
     if isinstance(spec_val, str) and spec_val.strip() and spec_val != "onbekend":

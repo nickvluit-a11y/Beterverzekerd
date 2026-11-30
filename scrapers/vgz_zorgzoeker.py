@@ -35,7 +35,8 @@ STATUSES = {  # VGZ contract status -> (our status, revenue cap)
     "NietGecontracteerd": ("geen_contract", False),
     "Uitsluiting": ("geen_contract", False),
 }
-SPECIALISMS = {"Orthopedie": "orthopedie", "Oogheelkunde": "oogheelkunde"}  # kept for later, per procedure
+# VGZ also publishes a status per specialty; procedures.csv says which specialty performs each procedure
+SPECIALISMS = {"Orthopedie": "orthopedie", "Oogheelkunde": "oogheelkunde", "Chirurgie": "chirurgie"}
 
 
 def parse(result: dict) -> dict | None:

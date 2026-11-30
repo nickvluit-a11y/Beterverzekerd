@@ -426,6 +426,8 @@ DOMAINS = [  # (domain, indicator pattern, sentence when better, sentence when w
     ("herstel", r"verbetering volgens patiënt", "Patiënten voelen zich na afloop beter", "Patiënten voelen zich na afloop minder goed"),
     ("zien", r"beter zien", "Vaker beter zicht na de operatie", "Minder vaak beter zicht na de operatie"),
     ("sterkte", r"refractie", "Vaker precies de bedoelde brilsterkte", "Minder vaak precies de bedoelde brilsterkte"),
+    ("heropname", r"heropname|heropgenomen", "Minder vaak terug in het ziekenhuis door een complicatie",
+     "Vaker terug in het ziekenhuis door een complicatie"),
 ]
 
 
