@@ -32,11 +32,14 @@ Status: launch-ready web application covering 132 Dutch hospital and independent
 ```bash
 pip install -r requirements.txt
 python -m pytest
-streamlit run app/app.py
+python -m pipeline.build_db && python -m pipeline.export_web   # data for the website (web/data)
+cd web && npm install && npm run build && cd ..               # the website itself (web/dist)
+uvicorn web.server:app --port 8000                            # open http://localhost:8000
 ```
+While working on the website: `uvicorn web.server:app --port 8000` in one terminal and `cd web && npm run dev` in another.
+The old Streamlit app (`app/`) still runs with `streamlit run app/app.py`; the website reuses its data functions.
 
 ## Online (Railway)
-Railway deploys `main` automatically using `Dockerfile` (`railway.json`: `DOCKERFILE` builder, pre-built DuckDB database, `/_stcore/health` check).
+Railway deploys `main` automatically using `Dockerfile`: a Node stage builds the Svelte site, the Python stage builds the database and the site's JSON, and `web/server.py` serves both (`/health` check).
 Environment variables in Railway:
 - `APP_PASSWORD` — optional password gate (`hmac.compare_digest`); set for private preview, leave unset/empty for public launch
-- `SHOW_WORSE` — `true` (default) shows `'Slechter dan gemiddeld'`; `false` collapses non-better tiers into `'Niet aantoonbaar beter'`

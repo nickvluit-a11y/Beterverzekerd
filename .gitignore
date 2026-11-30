@@ -9,3 +9,6 @@ data/*.duckdb.wal
 PROJECT.md
 TEST_INFRA.md
 TEST_READY.md
+web/node_modules/
+web/dist/
+web/data/

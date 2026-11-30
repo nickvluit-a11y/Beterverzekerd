@@ -15,3 +15,4 @@ staar,INID023587,,higher_better,Refractie binnen 0.5 dioptrie van doel,true,outc
 staar,INID004969,,none,Volledigheid kwaliteitsregistratie,true,"registry completeness; reliability, not an outcome"
 staar,INID004971,,none,Beide ogen binnen 12 maanden,true,practice variation; no 'right' value
 staar,INID023504,,none,Beide ogen op dezelfde dag (ISBCS),true,practice variation; no 'right' value
+galblaas,INID000128,,none,Heropname binnen 30 dagen door een complicatie,true,"ratio; readmission for a complication (bleeding, pain, infection, bile leak, bile duct injury) within 30 days; no case-mix correction; counted by hand and only readmissions the hospital itself sees (indicatorengids galblaasverwijdering 2024). Lower is better per the guide, but not judged pending owner decision: 0 readmissions at 100-340 operations vs 2.8% nationally suggests under-counting"

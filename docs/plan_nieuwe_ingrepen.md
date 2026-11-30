@@ -1,6 +1,6 @@
 # Plan: drie nieuwe ingrepen (galblaas, amandelen, rughernia)
 
-Status: voorstel, 30-11-2026. Nog niets gebouwd.
+Status: galblaas voorbereid maar geparkeerd (zie `docs/backlog.md`); amandelen en hernia nog niet gestart.
 
 ## Waarom deze drie
 Veelvoorkomende, planbare operaties waarbij patiënten zelf een ziekenhuis kiezen, met genoeg patiënten per
