@@ -40,25 +40,25 @@ Geriatrie
 Gynaecologie
 45
 Hart- en longrevalidatie
-18
+16
 Interne Geneeskunde
-55
+56
 Keel-, Neus- Oorheelkunde
-22
+21
 Kindergeneeskunde
 33
 Longziekten (combinatieafspraak)
 26
 Mondziekten, Kaak- en Aangezichtschirurgie
-13
+12
 Neurochirurgie
-50
+70
 Neurologie
-50
+70
 Oogheelkunde
-40
+52
 Orthopedie
-27
+16
 Orthoptie
 90
 Pijnbestrijding / anesthesiologie
@@ -68,47 +68,47 @@ Plastische chirurgie
 Psychiatrie
 45
 Reumatologie
-90
+120
 Urologie
-20
+25
 Behandelingen
 Wachttijd in dagen
 Chirurgie
 Behandeling spataderen – endovasculair
-70
+46
 Galblaasverwijdering
-43
+49
 Operatie goedaardige aandoening van/rondom anus
 47
 Operatie liesbreuk (TEPP hernia inguinalis scopisch)
-64
+98
 Operatie navelbreuk (volwassenen)
-43
+55
 Operatie open liesbreuk (hernia inguinalis/hernia femoralis)
-43
+45
 Dermatologie
 2
 Behandeling spataderen – endovasculair
 78
 Mohs chirurgie
-53
+52
 Dialysecentrum
 Dialyse
 0
 Gynaecologie
 Baarmoederverwijdering
-38
+42
 Operatie stressincontinentie vrouw
 71
 Sterilisatie vrouw
-56
+24
 Keel-, Neus- en Oorheelkunde (KNO)
 Amandelen verwijderen (kinderen)
 120
 Amandelen verwijderen (volwassenen)
 120
 Neustussenschot operatie
-80
+84
 Plaatsen middenoorbeluchtingsbuisjes (kinderen)
 56
 Mondziekten, Kaak- en Aangezichtschirurgie
@@ -116,91 +116,91 @@ Mondziekten, Kaak- en Aangezichtschirurgie
 Apexresectie(s) / wortelpuntbehandeling op de OK
 120
 Apexresectie(s) / wortelpuntbehandeling op de poli
-8
+9
 Extractie gebitselement(en) op de OK
-56
+120
 Extractie gebitselement(en) op de poli
 9
 Neurochirurgie
 Carpaal tunnel syndroom – zenuwbehandeling
-35
+37
 Operatie hernia / kanaalstenose
-35
+26
 Oogheelkunde
 Ooglidcorrectie
 45
 Staaroperatie
-16
+14
 Orthopedie
 Heupvervanging / totale heupprothese
-49
+56
 Kijkoperatie knie
-31
+15
 Knievervanging / totale knieprothese
-48
+49
 Meniscus operatie /kniebanden
-13
+10
 Plastische chirurgie
 Carpaal tunnel syndroom – operatie
 8
 Ooglidcorrectie
 19
 Operatie Dupuytren
-18
+66
 Operatieve borstreconstructie
 18
 Triggerfingerrelease
-12
+22
 Urologie
 Besnijdenis als zelfstandige verrichting
-79
+120
 Operatie vergrote prostaat (gewone OK)
-63
+68
 Operatie vergrote prostaat (grote laser)
 120
 Operatie vergrote prostaat (kleine laser)
 120
 Sterilisatie man
-48
+58
 Vergruizing niersteen
-35
+33
 Diagnostiek
 Wachttijd in dagen
 Gastro-enterologie
 Colonoscopie
-21
+16
 Gastroscopie
-22
+21
 Gynaecologie
 Baarmoederhalsafwijkingen uitstrijkje
 30
 KCHL
 Bloedafname
-17
+13
 Radiologie
 Botdichtheidsmeting DEXA meting
-Onbekend
+14
 CT-Scan
-8
+16
 Echografie
-7
+4
 Mammografie
-8
+7
 MRI hersenen
-6
+7
 MRI heup/onderste extremiteiten
-8
+10
 MRI nek
 7
 MRI rug
 7
 MRI schouders/bovenste extremiteiten
-8
+4
 Röntgen
 0
 Afhankelijk van uw klachten of aandoening kan de wachttijd per patiënt verschillen. Meer over wachttijden .
 Update:
-03-11-2026
+30-11-2026
 In het wachttijdenoverzicht gaat het om de wachttijd in dagen. De gegevens worden elke maand bijgewerkt.
 Wachttijdbemiddeling
 Wanneer u de wachttijd te lang vindt, kunt u contact met ons opnemen, of uw zorgverzekeraar vragen om wachtlijstbemiddeling.

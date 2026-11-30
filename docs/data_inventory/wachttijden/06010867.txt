@@ -347,7 +347,7 @@ Eerste afspraak polikliniek urologie
 Locatie
 Wachttijd
 Gasthuis
-1 dagen
+99 dagen
 Vlietland
 49 dagen
 Berkel

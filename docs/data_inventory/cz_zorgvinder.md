@@ -67,8 +67,8 @@ Per plaats (25 km) de ziekenhuizen; de zoeker toont er 30 per lijst. Daarna elke
 | ziekenhuis | dokkum | 2 | 2 | 1  |
 | ziekenhuis | emmeloord | 4 | 4 | 1  |
 
-- tijdslimiet bereikt na 15 gevonden locaties; de rest volgt bij de volgende run
-- gericht op naam gezocht: 83 locaties, 15 met resultaat
-- uit een eerdere run bewaard (met hun eigen datum): 184 locaties
+- tijdslimiet bereikt na 11 gevonden locaties; de rest volgt bij de volgende run
+- gericht op naam gezocht: 80 locaties, 11 met resultaat
+- uit een eerdere run bewaard (met hun eigen datum): 189 locaties
 
 Totaal: 503 unieke locaties; status: vergoed_als_contract 202, gecontracteerd 169, in_onderhandeling 132.

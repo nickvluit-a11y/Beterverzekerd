@@ -2,7 +2,7 @@
 
 ## cz_zorgvinder
 
-503 locaties in de zorgzoeker, 213 gekoppeld aan onze locaties, 154 organisaties met een status.
+503 locaties in de zorgzoeker, 214 gekoppeld aan onze locaties, 154 organisaties met een status.
 
 Status per organisatie: gecontracteerd 64, vergoed_als_contract 48, in_onderhandeling 42
 
