@@ -455,45 +455,43 @@ html, body, [data-testid="stAppViewContainer"], [data-testid="stApp"], [data-tes
   color: var(--bv-ink);
 }
 
-/* Component 2: Answer-First Verdict Banner & Guidance Cards */
+/* Component 2: Answer-First Compact Verdict Strip & Guidance Cards */
 .bv-verdict-banner {
   background: var(--bv-brand-soft);
   border: 1px solid var(--bv-brand-border);
-  border-radius: var(--bv-radius-lg);
-  padding: 18px 22px;
-  margin: 10px 0 16px 0;
+  border-radius: var(--bv-radius-md);
+  padding: 12px 18px;
+  margin: 8px 0 14px 0;
   color: var(--bv-brand-ink);
-}
-.bv-verdict-grid {
-  display: grid;
-  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
-  gap: 14px 24px;
-  align-items: start;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 18px;
 }
 .bv-verdict-lead {
-  font-size: 1.12rem;
+  font-size: 1.02rem;
   font-weight: 600;
-  line-height: 1.42;
+  line-height: 1.4;
   color: var(--bv-ink);
-  margin: 0 0 6px 0;
-}
-.bv-verdict-sub {
-  font-size: 0.95rem;
-  line-height: 1.5;
-  color: var(--bv-brand-ink);
   margin: 0;
 }
-.bv-verdict-insurer {
+.bv-verdict-pill {
   background: var(--bv-surface);
   border: 1px solid var(--bv-brand-border);
-  border-radius: var(--bv-radius-md);
-  padding: 12px 14px;
-  font-size: 0.94rem;
-  line-height: 1.5;
+  border-radius: var(--bv-radius-sm);
+  padding: 4px 10px;
+  font-size: 0.875rem;
+  font-weight: 500;
   color: var(--bv-ink);
 }
-.bv-verdict-insurer strong {
-  color: var(--bv-ink);
+
+.bv-lookup-box {
+  background: var(--bv-surface);
+  border: 1px solid var(--bv-border);
+  border-radius: var(--bv-radius-lg);
+  padding: 16px 20px 6px 20px;
+  margin: 18px 0 10px 0;
 }
 
 .bv-guidance-card {
@@ -731,24 +729,11 @@ div:has(> [data-testid="stDeckGlJsonChart"]) {
   font-size: 0.875rem;
 }
 
-.bv-casemix-note {
-  margin-top: 8px;
-  font-size: 0.875rem;
-  line-height: 1.48;
-  color: var(--bv-ink-muted);
-}
-
 /* Spelled-Out Contract Strip Inside Hospital Card */
 .bv-contracts-strip {
   margin-top: 13px;
   padding-top: 12px;
   border-top: 1px solid var(--bv-border-subtle);
-}
-.bv-contracts-label {
-  font-size: 0.875rem;
-  font-weight: 600;
-  color: var(--bv-ink-secondary);
-  margin-bottom: 8px;
 }
 .bv-contract-grid {
   display: grid;
@@ -1154,42 +1139,64 @@ div:has(> [data-testid="stDeckGlJsonChart"]) {
   color: var(--bv-ink-secondary);
 }
 
+.bv-policy-footnote {
+  margin: 12px 0 0 0 !important;
+  font-size: 0.875rem !important;
+  line-height: 1.5 !important;
+  color: var(--bv-ink-muted) !important;
+}
+
 .bv-colophon {
   background: var(--bv-surface-subtle);
   border: 1px solid var(--bv-border);
   border-radius: var(--bv-radius-lg);
-  padding: 24px;
-  margin-top: 18px;
+  padding: 14px 20px;
+  margin-top: 22px;
+}
+.bv-colophon-bar {
+  font-size: 0.875rem;
+  line-height: 1.5;
+  color: var(--bv-ink-secondary);
+  margin: 0;
+}
+.bv-footer-details {
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px solid var(--bv-border);
+}
+.bv-footer-details summary {
+  list-style: none;
+  cursor: pointer;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--bv-brand);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.bv-footer-details summary::-webkit-details-marker {
+  display: none;
+}
+.bv-footer-details[open] .bv-chevron-svg {
+  transform: rotate(180deg);
 }
 .bv-colophon-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 20px 24px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px 24px;
+  margin-top: 10px;
 }
 .bv-colophon-title {
-  font-size: 1.12rem !important;
+  font-size: 1.0rem !important;
   font-weight: 600 !important;
   line-height: 1.3 !important;
-  margin: 0 0 8px 0 !important;
+  margin: 0 0 4px 0 !important;
 }
 .bv-colophon-text {
   font-size: 0.875rem !important;
-  line-height: 1.55 !important;
-  color: var(--bv-ink-secondary) !important;
-  margin: 0 0 8px 0 !important;
-}
-.bv-colophon-list {
-  list-style: none !important;
-  padding: 0 !important;
-  margin: 0 !important;
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-}
-.bv-colophon-list li {
-  font-size: 0.875rem !important;
   line-height: 1.5 !important;
   color: var(--bv-ink-secondary) !important;
+  margin: 0 !important;
 }
 
 /* Responsive Breakpoints (Tablet & Mobile 390x844) */
