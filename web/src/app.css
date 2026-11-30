@@ -14,10 +14,11 @@
 }
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #020F2E; --ink: #EAF3FF; --soft: #A3B7D6; --line: #1C3566; --panel: #0A1F4D; --panel-2: #0D2758;
-    --accent: #4C9BFF; --accent-ink: #020F2E; --accent-soft: #12306B; --glow: rgba(76,155,255,.25);
-    --ok: #5BD69A; --ok-bg: #0F2E22; --warn: #F2B35E; --warn-bg: #33240F; --unk: #A9B4C8; --unk-bg: #1A2747;
-    --band: linear-gradient(180deg, #0A2A6B, #020F2E);
+    /* a notch lighter than midnight: easier to scan on a phone */
+    --bg: #0E2147; --ink: #F0F5FF; --soft: #B4C4DE; --line: #2A4578; --panel: #17305F; --panel-2: #1C386C;
+    --accent: #5AA6FF; --accent-ink: #0E2147; --accent-soft: #23447F; --glow: rgba(90,166,255,.25);
+    --ok: #6BDDA6; --ok-bg: #143A2C; --warn: #F5BC6C; --warn-bg: #3D2C14; --unk: #B6C0D2; --unk-bg: #253A63;
+    --band: linear-gradient(180deg, #1A3D86, #0E2147);
     --lift: 0 16px 40px -14px rgba(6,106,254,.45);
     color-scheme: dark;
   }
