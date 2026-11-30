@@ -1,5 +1,5 @@
 source: https://www.spijkenissemc.nl/patienten/wachttijden/
-fetched: 2026-11-26
+fetched: 2026-11-30
 
 Wachttijden - Spijkenisse Medisch Centrum
 oEmbed (JSON) oEmbed (XML)
@@ -11,69 +11,69 @@ De wachttijden worden elke twee weken bijgewerkt, op dinsdag in de even weken. D
 Wachttijden polikliniek
 Hieronder vindt u de wachttijd voor een eerste afspraak op de polikliniek. De wachttijd kan verschillen per persoon en per reden van verwijzing. Als u de wachttijd te lang vindt, kunt u contact met ons opnemen of uw zorgverzekeraar vragen om wachtlijstbemiddeling.
 Cardiologie
-29 dagen
+35 dagen
 Chirurgie
 8 dagen
 Dermatologie
 80 dagen
 Geriatrie
-4 dagen
-Geriatrie Geheugenpoli
-4 dagen
-Gynaecologie
-58 dagen
-Interne Geneeskunde
-17 dagen
-Kaakchirurgie
-11 dagen
-Keel-, Neus-, Oorheelkunde
 7 dagen
-Longgeneeskunde
+Geriatrie Geheugenpoli
+7 dagen
+Gynaecologie
+51 dagen
+Interne Geneeskunde
+11 dagen
+Kaakchirurgie
 14 dagen
+Keel-, Neus-, Oorheelkunde
+16 dagen
+Longgeneeskunde
+15 dagen
 Maag-, Darm-, Leverziekten
 50 dagen
 Neurologie
-74 dagen
+72 dagen
 Neurologie Geheugenpoli
-31 dagen
+38 dagen
 Oncologie
 6 dagen
 Oogheelkunde
-17 dagen
+29 dagen
 Oogheelkunde CBR keuring
 36 dagen
 Orthopedie
-11 dagen
+9 dagen
 Pijncentrum
 120 dagen
 Plastische Chirurgie
-8 dagen
+2 dagen
 Traumachirurgie
-8 dagen
+7 dagen
 Urologie
-63 dagen
+57 dagen
 Wachttijden diagnostiek
 Hieronder vindt u de wachttijd voor de meest voorkomende onderzoeken. De wachttijd hangt af van het soort onderzoek.
 Botdichtheidsmeting DEXA
-24 dagen
+36 dagen
 Colonscopie met sedatie
-18 dagen
+11 dagen
 CT- scan
 37 dagen
 Echografie
 18 dagen
 Gastroscopie
-9 dagen
+2 dagen
 Mammografie
-19 dagen
+7 dagen
 MRI hersenen
 45 dagen
 MRI heup(en)/ onderste extremiteiten
 51 dagen
 MRI nek
-45 dagen
+44 dagen
 MRI rug
-45 dagen
+44 dagen
 MRI schouder(s)/ bovenste extremiteiten
 51 dagen
 Wachttijden behandelingen

@@ -1,6 +1,6 @@
 # Contractpagina's ophalen
 
-Laatste run: 2026-11-26.
+Laatste run: 2026-11-30.
 
 | AGB | resultaat | URL |
 |---|---|---|
@@ -28,7 +28,7 @@ Laatste run: 2026-11-26.
 | 06020502 | ok (html, 6 tabellen) | https://www.radboudumc.nl/patientenzorg/uw-afspraak/zorgverzekering/kosten-van-zorg/wordt-mijn-behandeling-vergoed/heeft-uw-zorgverzekeraar-een-contract-met-het-radboudumc-voor-2026 |
 | 06010509 | ok (html, 0 tabellen) | https://www.slingeland.nl/contracten-met-zorgverzekeraars-voor-2026 |
 | 06010518 | ok (html, 0 tabellen) | https://www.cwz.nl/naar-het-ziekenhuis/ziektekosten-en-rekeningen/wordt-mijn-zorg-vergoed |
-| 06010419 | ok (html, 1 tabellen) | https://www.mst.nl/zorgkosten/zorgverzekering-2027 |
+| 06010419 | ok (html, 2 tabellen) | https://www.mst.nl/zorgkosten/zorgverzekering-2027 |
 | 06010421 | ok (html, 0 tabellen) | https://www.zgt.nl/praktische-informatie/tarieven-en-zorgverzekeringen/zorgverzekeraars-en-overeenkomsten/ |
 | 06010417 | ok (html, 0 tabellen) | https://www.dz.nl/patient/tarieven-en-vergoeding |
 | 06010418 | ok (html, 1 tabellen) | https://www.saxenburgh.nl/praktische-informatie/kosten-en-vergoedingen |

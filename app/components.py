@@ -697,6 +697,28 @@ def _hospital_list(names: list[str]) -> str:
     return shown[0] if len(shown) == 1 else ", ".join(shown[:-1]) + " en " + shown[-1]
 
 
+_OUTCOME_ICON = {"betaald": ("ok", "check"), "vrij": ("ok", "check"), "gesprek": ("wait", "alert"),
+                 "deels": ("wait", "alert"), "onbekend": ("unknown", "info")}
+
+
+def _per_hospital_html(items: list[tuple]) -> str:
+    """Fold-out with every better hospital and in plain words what this policy does there (problems first)."""
+    rows = [tuple(i) + ("",) * (3 - len(i)) for i in items]
+    if not rows:
+        return ""
+    order = {"deels": 0, "gesprek": 0, "onbekend": 1}
+    rows.sort(key=lambda x: order.get(x[1], 2))
+    lines = []
+    for hospital, outcome, reason in rows:
+        cls, icon = _OUTCOME_ICON.get(outcome, ("unknown", "info"))
+        lines.append(f'<li class="{cls}">{ICONS[icon]}<span><strong>{esc(_hospital_list([hospital]))}</strong>'
+                     f'{"<br>" + esc(reason) if reason else ""}</span></li>')
+    n = len(rows)
+    title = "Bekijk het ziekenhuis" if n == 1 else f"Bekijk de {n} ziekenhuizen"
+    return (f'<details class="bv-policy-zoom"><summary>{title}</summary>'
+            f'<ul>{"".join(lines)}</ul></details>')
+
+
 def _policy_row_html(r: Any, highlight: bool = False) -> str:
     premie_amount = fmt_eur(float(r.premie)) if pd.notna(r.premie) else "Premie onbekend"
     premie_unit = " /mnd" if pd.notna(r.premie) else ""
@@ -712,7 +734,7 @@ def _policy_row_html(r: Any, highlight: bool = False) -> str:
     n = int(r.betere_ziekenhuizen)
     counts: dict[str, int] = {}
     names: dict[str, list[str]] = {}
-    for hospital, outcome in getattr(r, "per_ziekenhuis", None) or []:
+    for hospital, outcome, *_ in getattr(r, "per_ziekenhuis", None) or []:
         counts[outcome] = counts.get(outcome, 0) + 1
         names.setdefault(outcome, []).append(hospital)
     # one short line naming the hospitals where something is up (only those; 'betaald' needs no names)
@@ -723,6 +745,7 @@ def _policy_row_html(r: Any, highlight: bool = False) -> str:
     if names.get("onbekend"):
         which.append(f"<strong>Onbekend:</strong> {esc(_hospital_list(names['onbekend']))}")
     which_html = f'<div class="bv-policy-which">{" · ".join(which)}</div>' if which else ""
+    which_html += _per_hospital_html(getattr(r, "per_ziekenhuis", None) or [])
     paid = counts.get("betaald", 0) + counts.get("vrij", 0)
     extra = counts.get("gesprek", 0) + counts.get("deels", 0)
     unknown = counts.get("onbekend", 0)
@@ -810,7 +833,7 @@ def _build_policy_callout(
         if not cheaper.empty:
             c = cheaper.iloc[-1]  # the cheaper policy closest in price: the real choice a visitor weighs
             groups: dict[str, list[str]] = {}
-            for h, o in (getattr(c, "per_ziekenhuis", None) or []):
+            for h, o, *_ in (getattr(c, "per_ziekenhuis", None) or []):
                 groups.setdefault(o, []).append(h)
             extra = len(groups.get("gesprek", [])) + len(groups.get("deels", []))
             unknown = len(groups.get("onbekend", []))

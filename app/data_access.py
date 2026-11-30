@@ -638,7 +638,9 @@ def enrich_policy_overview(
         pct = pd.to_numeric(pol.get("vergoeding_niet_gecontracteerd_pct"), errors="coerce")
         ptype = str(pol.get("polis_type") or "")
         echt = plafond = vergoed_gesprek = free = nog_gesprek = geen = unknown = 0
-        per_hospital: list[tuple[str, str]] = []  # (hospital, betaald/vrij/gesprek/deels/onbekend), for plain text
+        # (hospital, betaald/vrij/gesprek/deels/onbekend, short reason in plain words), for the policy rows
+        per_hospital: list[tuple[str, str, str]] = []
+        part_pay = f"je krijgt maar {int(pct)}% van het gewone tarief terug" if pd.notna(pct) else "je krijgt misschien maar een deel terug"
 
         for (agb, lk), hospital in zip(pairs, names):
             c_row = (
@@ -662,27 +664,30 @@ def enrich_policy_overview(
 
             if status in ("gecontracteerd", "gecontracteerd_met_plafond"):
                 echt += 1
-                per_hospital.append((hospital, "betaald"))
-                if has_plafond(c_row):
+                capped = has_plafond(c_row)
+                per_hospital.append((hospital, "betaald", "Contract, let op: er is een maximum (omzetplafond)"
+                                     if capped else "Contract"))
+                if capped:
                     plafond += 1
             elif status == "vergoed_als_contract":
                 vergoed_gesprek += 1
-                per_hospital.append((hospital, "betaald"))
+                per_hospital.append((hospital, "betaald", "Nog in gesprek, maar wordt helemaal betaald"))
             elif pd.notna(pct) and pct >= 100 and status != "plafond_bereikt":
                 free += 1
-                per_hospital.append((hospital, "vrij"))
+                per_hospital.append((hospital, "vrij", "Geen contract nodig: je krijgt alles terug"))
             elif status in ("geen_contract", "in_onderhandeling", "plafond_bereikt") and (
                 pd.notna(pct) or (c_row.get("origin") == "verzekeraar" and ptype == "natura")
             ):
                 if status == "in_onderhandeling":
                     nog_gesprek += 1
-                    per_hospital.append((hospital, "gesprek"))
+                    per_hospital.append((hospital, "gesprek", f"Nog geen contract, ze praten nog. {part_pay[0].upper() + part_pay[1:]}"))
                 else:
                     geen += 1
-                    per_hospital.append((hospital, "deels"))
+                    per_hospital.append((hospital, "deels", "Contract is vol (omzetplafond bereikt). " + part_pay[0].upper() + part_pay[1:]
+                                         if status == "plafond_bereikt" else f"Geen contract. {part_pay[0].upper() + part_pay[1:]}"))
             else:
                 unknown += 1
-                per_hospital.append((hospital, "onbekend"))
+                per_hospital.append((hospital, "onbekend", "Nog niet bekend bij ons"))
 
         full = echt + vergoed_gesprek
         part = nog_gesprek + geen

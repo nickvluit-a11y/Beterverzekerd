@@ -1,5 +1,5 @@
 source: https://www.bernhoven.nl/wachttijden/
-fetched: 2026-11-26
+fetched: 2026-11-30
 
 Wachttijden - Bernhoven
 Skip to Content
@@ -77,11 +77,11 @@ Behandeling spataderen | behandeling
 Sterilisatie man | behandeling
 51 dagen
 Liesbreukoperatie (open) | operatie
-6 - 16 weken
+4 - 12 weken
 Liesbreukoperatie via kijkoperatie | operatie
-6 - 16 weken
+4 - 12 weken
 Galblaasoperatie | operatie
-6 - 10 weken
+10 - 16 weken
 Algemene chirurgische operatie | operatie
 4 - 12 weken
 Goedaardige operaties van/rondom de anus | operatie
@@ -109,7 +109,7 @@ Gynaecologische ingrepen overig | operatie
 Gynaecologische ingrepen onder sedatie | operatie
 4 - 6 weken
 Baarmoederverzakking | operatie
-2 - 3 maanden
+1 -2 maanden
 Baarmoederoperatie via kijkoperatie | operatie
 2 - 4 maanden
 I
@@ -205,19 +205,19 @@ Voet- en/of enkelklachten | polikliniekbezoek
 Heupklachten | polikliniekbezoek
 20 dagen
 Heupprothese | operatie
-12 - 24 weken
+12 - 26 weken
 Knieprothese | operatie
 14 - 26 weken
 Kijkoperatie van de knie | operatie
-4 - 10 weken
+4 - 6 weken
 Schouderoperatie | operatie
-10 - 24 weken
+16 - 26 weken
 Schouderprothese | operatie
 8 - 24 weken
 Kruisbandoperatie | operatie
-5 - 8 weken
+6 - 8 weken
 Voetoperatie | operatie
-4 - 14 weken
+8 - 16 weken
 P
 Pijngeneeskunde
 Wachttijd
@@ -248,12 +248,12 @@ Sterilisatie man | behandeling
 Niersteenoperatie | operatie
 4 -6 weken
 TURT (blaas) | operatie
-3 - 5 weken
+2 - 4 weken
 TURP (prostaat) | operatie
 4 - 6 weken
 Besnijdenis | operatie
-4 - 6 weken
+3 - 5 weken
 Sterilisatie man | operatie
-4 - 6 weken
+3 - 5 weken
 Helaas, deze zoekopdracht geeft geen resultaten
 1182

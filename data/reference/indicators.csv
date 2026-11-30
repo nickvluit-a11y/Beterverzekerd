@@ -1,4 +1,5 @@
 indicator_code,indicatorset_code,indicatorset_naam,indicator_nummer,thema,indicator_naam,eenheid,indicator_type,procedure_id,years,rows_with_denominator
+INID000128,ISID000009,Galsteenlijden,1,Heropname,Percentage patiënten dat binnen 30 dagen na de galblaasverwijdering heropgenomen is geweest vanwege een complicatie,Percentage,Uitkomst,galblaas,"2022,2024,2025",214
 INID000526,ISID000036,Heupprothese,5b,Volledigheid registratie LROI,Percentage primaire THP ingrepen waarbij de informatie in de LROI volledig is,Percentage,Proces,heup,"2022,2023,2024,2025",349
 INID000589,ISID000042,Knieprothese,5b,Volledigheid registratie LROI,Percentage primaire TKP ingrepen waarbij de informatie in de LROI volledig is.,Percentage,Proces,knie,"2022,2023,2024,2025",349
 INID001646,ISID000036,Heupprothese,1,Volume THP,Aantal totale heupprothesen (THP) per ziekenhuislocatie,Aantal,Structuur,heup,"2022,2023,2024,2025",0
