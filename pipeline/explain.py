@@ -34,21 +34,25 @@ def _short_name(indicator: str) -> str:
                   text)
 
 
-def verdict_text(verdict: str | None, rate: float, national: float) -> tuple[str, str]:
-    """(css class, plain verdict) — 'gemiddeld' explains why a big gap is still not a verdict."""
+def verdict_text(verdict: str | None, rate: float, national: float, n: float | None = None) -> tuple[str, str]:
+    """(css class, plain verdict) — 'gemiddeld' explains why a visible gap is still not a verdict."""
     if verdict == "beter":
         return "beter", "✓ beter dan gemiddeld"
     if verdict == "slechter":
         return "slechter", "✗ slechter dan gemiddeld"
     if pd.notna(rate) and pd.notna(national) and national and abs(rate - national) / abs(national) > 0.3:
+        if n is not None and pd.notna(n) and float(n) >= 150:
+            return "avg", "niet duidelijk anders: verschil valt binnen normale schommeling"
         return "avg", "niet duidelijk anders: te weinig patiënten om zeker te zijn"
     return "avg", "rond het gemiddelde"
 
 
-def explain(row: dict) -> tuple[str, str, str]:
+def explain(row: dict) -> tuple[str, str, tuple[str, str]]:
     """(plain name, what was measured, (css, verdict text)) for one judged indicator row."""
     name = str(row.get("indicator") or "")
     rate, national, method = row.get("rate"), row.get("national_rate"), row.get("method")
+    n_raw = row.get("denominator") if row.get("denominator") is not None else row.get("n_waarnemingen")
+    n = pd.to_numeric(n_raw, errors="coerce") if n_raw is not None else None
     short = _short_name(name)
     if method == "ratio":  # fraction of patients
         rate, national = rate * 100, national * 100
@@ -61,7 +65,7 @@ def explain(row: dict) -> tuple[str, str, str]:
     else:
         measured = f"{nl(rate)} op de 100 patiënten (landelijk {nl(national)})"
         title = short
-    return title, measured, verdict_text(row.get("verdict"), rate, national)
+    return title, measured, verdict_text(row.get("verdict"), rate, national, n=n)
 
 
 def trend_sentences(trend: pd.DataFrame, min_years: int = 3) -> list[str]:

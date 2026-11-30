@@ -66,10 +66,57 @@ def page_text(resp) -> str:
     return html_to_text(resp.text)
 
 
+def _short_policy_variants(policies: list[str]) -> dict[str, list[str]]:
+    """Policy name and distinctive suffix without shared brand prefix ('IZA Ruime Keuze' -> ['iza ruime keuze', 'ruime keuze'])."""
+    words_list = [p.lower().split() for p in policies]
+    common = []
+    if len(words_list) > 1:
+        for group in zip(*words_list):
+            if len(set(group)) == 1:
+                common.append(group[0])
+            else:
+                break
+    out = {}
+    for p in policies:
+        low = p.lower()
+        variants = [low]
+        if common:
+            rest = " ".join(low.split()[len(common):]).strip()
+            if len(rest) >= 4:
+                variants.append(rest)
+        out[p] = variants
+    return out
+
+
 def find_amounts(text: str, amounts: dict[str, str]) -> set[str]:
-    """Keys of `amounts` whose Dutch-formatted value appears in the text (also as '€ 159,45')."""
+    """Keys of `amounts` whose Dutch-formatted value appears in the text (also as '€ 159,45').
+
+    When multiple policies are checked on a page that names more than one of them, each amount must
+    appear closest after its own policy name (preventing swapped premiums from both confirming)."""
     flat = re.sub(r"\s+", " ", text)
-    return {key for key, a in amounts.items() if re.search(rf"(?<![\d,.]){re.escape(a)}(?!\d)", flat)}
+    flat_low = flat.lower()
+    variants = _short_policy_variants(list(amounts))
+    named_policies = {p for p, vs in variants.items() if any(v in flat_low for v in vs)}
+    enforce_proximity = len(amounts) > 1 and len(named_policies) >= 2
+
+    found: set[str] = set()
+    for key, a in amounts.items():
+        for match in re.finditer(rf"(?<![\d,.]){re.escape(a)}(?!\d)", flat):
+            if not enforce_proximity:
+                found.add(key)
+                break
+            window_before = flat_low[max(0, match.start() - 220):match.start()]
+            best_pol, best_pos = None, -1
+            for pol in named_policies:
+                for v in variants[pol]:
+                    pos = window_before.rfind(v)
+                    if pos >= 0 and pos + len(v) > best_pos:
+                        best_pos = pos + len(v)
+                        best_pol = pol
+            if best_pol == key or (best_pol is None and any(v in flat_low[match.start():match.end() + 80] for v in variants[key])):
+                found.add(key)
+                break
+    return found
 
 
 def check_label(http: PoliteSession, label: str, rows: pd.DataFrame) -> list[dict]:
@@ -161,7 +208,13 @@ def main(argv: list[str]) -> int:
         rows += check_label(http, label, policies[policies["label"] == label])
         print(f"{label}: {sum(r['confirmed'] for r in rows if r['label'] == label)} confirmed")
     df = pd.DataFrame(rows)
-    df.to_csv(PROCESSED / "premium_check.csv", index=False)
+    out_csv = PROCESSED / "premium_check.csv"
+    if argv and out_csv.exists():
+        # Partial check (e.g. CI smoke check): update only the checked labels instead of wiping others
+        prev = pd.read_csv(out_csv)
+        prev = prev[~prev["label"].isin(set(labels))]
+        df = pd.concat([prev, df], ignore_index=True)
+    df.to_csv(out_csv, index=False)
     lines = ["# Controle premies 2027 op de eigen site van de verzekeraar", "", f"Run: {today()}. "
              f"{int(df['confirmed'].sum())} van {len(df)} polissen bevestigd.", "",
              "| label | polis | premie | bevestigd op |", "|---|---|---|---|"]

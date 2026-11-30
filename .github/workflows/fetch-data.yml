@@ -13,7 +13,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: fetch-data
+  group: data-repo-write
   cancel-in-progress: false
 
 jobs:
@@ -124,8 +124,13 @@ jobs:
           retention-days: 90
           if-no-files-found: ignore
 
-      - name: Commit processed data
+      - name: Verify data integrity before commit
         if: always()
+        id: verify
+        run: pytest -q
+
+      - name: Commit processed data
+        if: steps.verify.outcome == 'success'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"

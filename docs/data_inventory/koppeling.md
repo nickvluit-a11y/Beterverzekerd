@@ -4,8 +4,8 @@ Automatisch gemaakt door `pipeline/linkage_report.py` bij elke run. Sleutels: `l
 
 ## Locaties (Zorginzicht)
 
-- 371 locaties van 195 organisaties
-- met coördinaten: 353/371 (95%)
+- 359 locaties van 195 organisaties
+- met coördinaten: 359/359 (100%)
 
 ## Kwaliteit (metingen)
 
@@ -17,14 +17,14 @@ Aantal locaties met metingen per ingreep en verslagjaar:
 |---|---|---|---|---|
 | heup | 85 | 88 | 88 | 89 |
 | knie | 86 | 87 | 87 | 89 |
-| staar | 100 | 102 | 88 | 110 |
+| staar | 100 | 102 | 88 | 100 |
 
 ## Contracten
 
+- zorgzoekers verzekeraars (directe hoofdbron): 569 organisatie-rijen, 786 locatie-rijen
 - ziekenhuizen in `hospitals.csv` met AGB die ook in Zorginzicht staat: 9/9 (100%)
-- organisaties in Zorginzicht zonder contractbron in `hospitals.csv`: 186
-- contractkandidaten (nog te controleren): 612
-- gecontroleerde contracten: 0
+- contractkandidaten uit ziekenhuispagina's (alleen ter controle, niet live): 612
+- handmatig gecontroleerde contracten (`contracts.csv`): 0
 
 ## Wachttijden (NZa)
 
@@ -36,7 +36,7 @@ Aantal locaties met metingen per ingreep en verslagjaar:
 |---|---|
 | measurement without location | ✅ 0 |
 | measurement without indicator | ✅ 0 |
-| location without coordinates | ⚠️ 18 |
+| location without coordinates | ✅ 0 |
 | duplicate location_key | ✅ 0 |
 | manual hospital AGB not in Zorginzicht | ✅ 0 |
 

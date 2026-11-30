@@ -14,9 +14,9 @@ VGZ,VGZ Basis Keuze,167.4,True,https://www.vgz.nl/zorgverzekering/premie-overzic
 VGZ,VGZ Ruime Keuze,170.75,True,https://www.vgz.nl/zorgverzekering/premie-overzicht,1,,2026-11-26
 VGZ,VGZ Eigen Keuze,188.15,True,https://www.vgz.nl/zorgverzekering/premie-overzicht,1,,2026-11-26
 Bewuzt,VGZbewuzt Basis (Bewuste Keuze),165.4,False,,1,,2026-11-26
-IZA,IZA Basis Keuze,166.4,True,https://www.iza.nl/collectieve-zorgverzekering,23,https://www.iza.nl/404?item=web%3a%7b8B1B22BC-D208-4C43-83A0-568AFA6FEAF3%7d%40nl-NL: HTTPError,2026-11-26
-IZA,IZA Ruime Keuze,177.45,True,https://www.iza.nl/collectieve-zorgverzekering/premie-overzicht,23,https://www.iza.nl/404?item=web%3a%7b8B1B22BC-D208-4C43-83A0-568AFA6FEAF3%7d%40nl-NL: HTTPError,2026-11-26
-IZA,IZA Eigen Keuze,170.15,True,https://www.iza.nl/collectieve-zorgverzekering/premie-overzicht,23,https://www.iza.nl/404?item=web%3a%7b8B1B22BC-D208-4C43-83A0-568AFA6FEAF3%7d%40nl-NL: HTTPError,2026-11-26
+IZA,IZA Basis Keuze,166.4,True,https://www.iza.nl/collectieve-zorgverzekering/premie-overzicht,2,,2026-11-29
+IZA,IZA Ruime Keuze,170.15,True,https://www.iza.nl/collectieve-zorgverzekering/premie-overzicht,2,,2026-11-29
+IZA,IZA Eigen Keuze,177.45,True,https://www.iza.nl/collectieve-zorgverzekering/combinatie,2,,2026-11-29
 IZZ,IZZ door VGZ Variant Bewuzt,165.4,True,https://izz.nl/zorgverzekering/zorgpremie-2027,8,,2026-11-26
 IZZ,IZZ door VGZ Variant Basis,167.4,False,,8,,2026-11-26
 IZZ,IZZ door CZ Zorgbewustpolis,,False,,8,,2026-11-26
@@ -33,7 +33,7 @@ CZ,Zorgvariatiepolis,202.5,True,https://www.cz.nl/en/zorgverzekering,5,,2026-11-
 OHRA,OHRA Zorgverzekering (basis),177.35,True,https://www.ohra.nl/zorgverzekering/premie,1,,2026-11-26
 Nationale-Nederlanden,Zorg Voordelig,164.45,True,https://www.nn.nl/Particulier/Zorgverzekering.htm,1,,2026-11-26
 Nationale-Nederlanden,Zorg Vrij,178.85,True,https://www.nn.nl/Particulier/Zorgverzekering.htm,1,,2026-11-26
-CZdirect,CZdirect Basis,165.15,False,,1,,2026-11-26
+CZdirect,CZdirect Basis,165.15,True,https://czdirect.cz.nl/-/media/files/cz/actueel/voorwaarden/restitutietarievenlijst-compleet.pdf,1,,2026-11-29
 Just,Just Basic,168.5,True,https://www.just.nl/zorgverzekering/zorgverzekering-2027,1,,2026-11-26
 Menzis,Menzis Basis Voordelig,160.75,True,https://www.menzis.nl/zorgverzekering,4,,2026-11-26
 Menzis,Menzis Basis,165.75,True,https://www.menzis.nl/over-menzis/nieuws-en-blogs/over-de-cooperatie/premie-2027,4,,2026-11-26

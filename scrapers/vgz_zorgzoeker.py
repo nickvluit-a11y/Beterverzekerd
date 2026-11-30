@@ -28,7 +28,7 @@ CENTRE, RADIUS, TAKE = "3584 CX", 300, 25  # 300 km around Utrecht covers the Ne
 STATUSES = {  # VGZ contract status -> (our status, revenue cap)
     "Gecontracteerd": ("gecontracteerd", False),
     "GecontracteerdZonderDLP": ("gecontracteerd", True),  # VGZ: 'Contract: vergoed. Let op: hier is een omzetplafond'
-    "GecontracteerdZKPBereikt": ("gecontracteerd", True),  # revenue cap reached
+    "GecontracteerdZKPBereikt": ("plafond_bereikt", True),  # revenue cap reached (patient stop)
     "InOnderhandelingAltijdVergoed": ("vergoed_als_contract", False),
     "InOnderhandelingTijdensOnderhandelingVergoed": ("vergoed_als_contract", False),
     "InOnderhandeling": ("in_onderhandeling", False),
