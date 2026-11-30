@@ -1,11 +1,11 @@
 # Zorgzoekers van verzekeraars (verkenning)
 
-Run: 2026-11-25. Alleen kijken, niets massaal ophalen.
+Run: 2026-11-30. Alleen kijken, niets massaal ophalen.
 
 ## CZ
 
 - URL: https://zorgvinder.cz.nl/resultaten/ziekenhuis/utrecht?afstand=10&jaar=2027
-- status: 200, eind-URL: https://zorgvinder.cz.nl/resultaten/ziekenhuis/utrecht?afstand=10&jaar=2027&naam=&patientervaring=0&sortering=2&vergoedbv=ja%2Cinclafsp%2Cnogniet, 233,246 tekens HTML
+- status: 200, eind-URL: https://zorgvinder.cz.nl/resultaten/ziekenhuis/utrecht?afstand=10&jaar=2027&naam=&patientervaring=0&sortering=2&vergoedbv=ja%2Cinclafsp%2Cnogniet, 233,063 tekens HTML
 - zichtbare tekst (begin): Ziekenhuis - Utrecht - Vind de beste zorg voor jou - CZ Ga naar de inhoud Ga naar het einde Menu Mijn CZ Zoeken Consument Zakelijk ZZP Zorgaanbieder Over CZ Mijn CZ Consument Zorgverzekering Alle verzekeringen Basisverzekeringen Aanvullende verzekeringen Tandartsverzekeringen Mijn verzekering Zorgverzekering kiezen Collectieve verzekering CZdirect verzekeringen Zorg in het buitenland Zorgverzekeri
 
 Mogelijke data-endpoints:
@@ -39,7 +39,7 @@ Scripts:
 ## VGZ
 
 - URL: https://www.vgz.nl/zorg-regelen/zorgzoeker
-- status: 200, eind-URL: https://www.vgz.nl/zorg-regelen/zorgzoeker, 194,840 tekens HTML
+- status: 200, eind-URL: https://www.vgz.nl/zorg-regelen/zorgzoeker, 194,824 tekens HTML
 - zichtbare tekst (begin): Zorgzoeker VGZ | Vind een zorgverlener bij jou in de buurt - VGZ Werkgevers Zorgaanbieders Bewindvoerders English Zorgverzekering Verzekerd bij VGZ Zorgverzekeringen Zorgverzekeringen Informatie over Alle zorgverzekeringen Basisverzekeringen Aanvullende verzekeringen Tandartsverzekeringen Collectieve verzekeringen Direct regelen Mijn zorgverzekering Zorgverzekering aanvragen Verzekering aanpassen 
 
 Mogelijke data-endpoints:
@@ -73,8 +73,8 @@ Scripts:
 - //cdn.evgnet.com/beacon/vgzzorgverzekeraarnv/prod/scripts/evergage.min.js
 - //cdn.vgz.nl/sc/-/media/themes/websites/shared/scripts/element-creator.js
 - /ruxitagentjs_ICA15789NPRTUVXfqrux_10349261020121938.js
-- https://cdn.vgz.nl/chatbot-sc/20261028-1/browser/main.js
-- https://cdn.vgz.nl/chatbot-sc/20261028-1/browser/polyfills.js
+- https://cdn.vgz.nl/chatbot-sc/20261123-1/browser/main.js
+- https://cdn.vgz.nl/chatbot-sc/20261123-1/browser/polyfills.js
 - https://cdn.vgz.nl/clf-orienteren-zoeken/main.js
 - https://cdn.vgz.nl/clf-service-gebruikersmenu/main.js
 - https://cdn.vgz.nl/iml-platform-assets/cvgz-iml-loader.js
@@ -131,7 +131,7 @@ Scripts:
 ## ONVZ
 
 - URL: https://www.onvz.nl/zorgzoeker
-- status: 200, eind-URL: https://www.onvz.nl/zorgverzekering/snel-regelen/vind-een-zorgverlener, 250,122 tekens HTML
+- status: 200, eind-URL: https://www.onvz.nl/zorgverzekering/snel-regelen/vind-een-zorgverlener, 250,132 tekens HTML
 - zichtbare tekst (begin): Zorgverlener of ziekenhuis vinden met de Zorgzoeker | ONVZ Overslaan en naar inhoud gaan Particulier Zakelijk kies een taal kies een taal: English Homepage ONVZ Zorgverzekering Klantenservice Voorwaarden en downloads Inloggen Mijn ONVZ (opent in nieuw venster) Zoekterm Mensen zoeken vaak op: Eigen risico Zorgzoeker Contact Werkfit Declareren Zorgverzekering Vergoedingen Zorgadvies Betalen Snel reg
 
 Mogelijke data-endpoints:

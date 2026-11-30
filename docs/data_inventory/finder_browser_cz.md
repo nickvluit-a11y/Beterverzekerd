@@ -1,4 +1,4 @@
-# Zorgzoeker cz (browser-verkenning 2026-11-25)
+# Zorgzoeker cz (browser-verkenning 2026-11-30)
 
 - start: https://zorgvinder.cz.nl/resultaten/ziekenhuis/utrecht?afstand=999&jaar=2027
 - zoekpagina: https://zorgvinder.cz.nl/resultaten/ziekenhuis/utrecht?afstand=999&jaar=2027&naam=&patientervaring=0&sortering=2&vergoedbv=ja%2Cinclafsp%2Cnogniet
@@ -11,7 +11,7 @@
 - geklikt op 'meer (resultaten|laden|tonen)|toon meer|laad meer': URL https://zorgvinder.cz.nl/resultaten/ziekenhuis/utrecht?afstand=999&jaar=2027&naam=&patientervaring=0&sortering=2&vergoedbv=ja%2Cinclafsp%2Cnogniet -> https://zorgvinder.cz.nl/resultaten/ziekenhuis/utrecht?afstand=999&jaar=2027&naam=&patientervaring=0&sortering=2&vergoedbv=ja%2Cinclafsp%2Cnogniet
 
 - na zoeken: https://zorgvinder.cz.nl/resultaten/ziekenhuis/utrecht?afstand=999&jaar=2027&naam=&patientervaring=0&sortering=2&vergoedbv=ja%2Cinclafsp%2Cnogniet
-- zichtbare tekst: 7,937 tekens
+- zichtbare tekst: 7,914 tekens
 - JSON-antwoorden voor/na zoeken: 5/0
 
 ## JSON-antwoorden na het zoeken (grootste eerst)

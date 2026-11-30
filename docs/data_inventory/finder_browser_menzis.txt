@@ -128,7 +128,7 @@ Ziekenhuis
 Adres
 Utrecht, Bosboomstraat 1
 Afstand
-3 km
+2.9 km
 Gecontracteerd
 2027 (Nog) geen contract: wel vergoed 
 6,9
@@ -138,7 +138,7 @@ DIANET LOCATIE GEZONDHEIDSHUIS
 Adres
 Utrecht, Bosboomstraat 1g
 Afstand
-3 km
+2.9 km
 Gecontracteerd
 2027 Nog geen contract: een deel niet vergoed 
 Bekijk details

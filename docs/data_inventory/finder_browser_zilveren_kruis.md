@@ -1,4 +1,4 @@
-# Zorgzoeker zilveren_kruis (browser-verkenning 2026-11-25)
+# Zorgzoeker zilveren_kruis (browser-verkenning 2026-11-30)
 
 - start: https://www.zilverenkruis.nl/consumenten/zorgzoeker
 - zoekpagina: https://www.zilverenkruis.nl/consumenten/zorgzoeker
