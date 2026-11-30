@@ -72,3 +72,12 @@ def test_frequencies_read_like_people_talk():
     assert _freq(0.013, None) == "1 op de 75"
     assert _freq(0, 430) == "0 van de 430"
     assert _freq(0.9897, 777) == "99 van de 100"
+
+
+def test_server_accepts_several_passwords_and_withdraws_one(monkeypatch):
+    client = _client(monkeypatch, password="nick-1, christiaan-2")
+    assert client.post("/login", data={"password": "christiaan-2"}, follow_redirects=False).status_code == 303
+    assert client.get("/api/locate", params={"postcode": "3584CX"}).status_code == 200
+    # removing Christiaan's password ends his access, Nick's keeps working
+    monkeypatch.setenv("APP_PASSWORD", "nick-1")
+    assert client.get("/api/locate", params={"postcode": "3584CX"}).status_code == 401
