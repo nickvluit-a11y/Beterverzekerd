@@ -5,3 +5,7 @@ __pycache__/
 .env
 data/*.duckdb
 data/*.duckdb.wal
+.agents/
+PROJECT.md
+TEST_INFRA.md
+TEST_READY.md

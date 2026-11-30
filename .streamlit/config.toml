@@ -1,9 +1,14 @@
 [theme]
-primaryColor = "#0f766e"
-backgroundColor = "#ffffff"
-secondaryBackgroundColor = "#f4f7f6"
-textColor = "#0f172a"
-font = "sans serif"
+base = "light"
+primaryColor = "#0E5A53"
+backgroundColor = "#FAF8F4"
+secondaryBackgroundColor = "#F3EFE7"
+textColor = "#142321"
+borderColor = "#DDD8CE"
+showWidgetBorder = true
+baseRadius = "8px"
+buttonRadius = "8px"
+baseFontSize = 16
 
 [client]
 toolbarMode = "minimal"
