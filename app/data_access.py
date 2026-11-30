@@ -91,7 +91,17 @@ def get_database() -> duckdb.DuckDBPyConnection:
 
 @st.cache_data(show_spinner=False)
 def get_procedures_df() -> pd.DataFrame:
-    return procedures()
+    """Only procedures with judged quality figures: a new procedure appears once its indicator rules
+    are set and the data run has filled it, never as an empty choice."""
+    procs = procedures()
+    try:
+        judged = {r[0] for r in get_database().execute(
+            "SELECT DISTINCT procedure_id FROM quality_indicator WHERE verdict IN ('beter', 'slechter', 'gemiddeld')"
+        ).fetchall()}
+    except Exception:  # no database yet: show what is configured
+        return procs
+    shown = procs[procs["procedure_id"].isin(judged)]
+    return shown if not shown.empty else procs
 
 
 @st.cache_data(show_spinner=False)
@@ -271,13 +281,8 @@ def has_plafond(row: dict | None) -> bool:
 def _apply_specialty(row: dict, procedure_id: str | None) -> dict:
     if not procedure_id:
         return dict(row)
-    spec_col = (
-        "status_orthopedie"
-        if procedure_id in ("heup", "knie")
-        else "status_oogheelkunde"
-        if procedure_id == "staar"
-        else None
-    )
+    from pipeline.reference import specialty_column
+    spec_col = specialty_column(procedure_id)
     out = dict(row)
     spec_val = out.get(spec_col) if spec_col else None
     if isinstance(spec_val, str) and spec_val.strip() and spec_val != "onbekend":
@@ -625,14 +630,17 @@ def enrich_policy_overview(
         else pd.Series([None] * len(better), index=better.index)
     )
     pairs = [(contract_key(a, k), k) for a, k in zip(better["organisatie_agb"], loc_keys)]
+    names = (better["display_name"].astype(str).tolist() if "display_name" in better.columns
+             else [str(k) for k in loc_keys])
 
     rows: list[dict[str, Any]] = []
     for pol in policies.to_dict("records"):
         pct = pd.to_numeric(pol.get("vergoeding_niet_gecontracteerd_pct"), errors="coerce")
         ptype = str(pol.get("polis_type") or "")
         echt = plafond = vergoed_gesprek = free = nog_gesprek = geen = unknown = 0
+        per_hospital: list[tuple[str, str]] = []  # (hospital, betaald/vrij/gesprek/deels/onbekend), for plain text
 
-        for agb, lk in pairs:
+        for (agb, lk), hospital in zip(pairs, names):
             c_row = (
                 fast_contract_for(
                     idx,
@@ -654,21 +662,27 @@ def enrich_policy_overview(
 
             if status in ("gecontracteerd", "gecontracteerd_met_plafond"):
                 echt += 1
+                per_hospital.append((hospital, "betaald"))
                 if has_plafond(c_row):
                     plafond += 1
             elif status == "vergoed_als_contract":
                 vergoed_gesprek += 1
+                per_hospital.append((hospital, "betaald"))
             elif pd.notna(pct) and pct >= 100 and status != "plafond_bereikt":
                 free += 1
+                per_hospital.append((hospital, "vrij"))
             elif status in ("geen_contract", "in_onderhandeling", "plafond_bereikt") and (
                 pd.notna(pct) or (c_row.get("origin") == "verzekeraar" and ptype == "natura")
             ):
                 if status == "in_onderhandeling":
                     nog_gesprek += 1
+                    per_hospital.append((hospital, "gesprek"))
                 else:
                     geen += 1
+                    per_hospital.append((hospital, "deels"))
             else:
                 unknown += 1
+                per_hospital.append((hospital, "onbekend"))
 
         full = echt + vergoed_gesprek
         part = nog_gesprek + geen
@@ -691,6 +705,7 @@ def enrich_policy_overview(
                 "echt_geen_contract": geen,
                 "collective_tag": tag,
                 "is_closed_collective": bool(tag),
+                "per_ziekenhuis": per_hospital,
             }
         )
 

@@ -207,7 +207,8 @@ def contract_key(organisatie_agb: object, location_key: object = None) -> str:
 def _apply_specialty_status(row: dict, procedure_id: str | None) -> dict:
     if not procedure_id:
         return row
-    spec_col = "status_orthopedie" if procedure_id in ("heup", "knie") else "status_oogheelkunde" if procedure_id == "staar" else None
+    from pipeline.reference import specialty_column
+    spec_col = specialty_column(procedure_id)
     spec_val = row.get(spec_col) if spec_col else None
     if isinstance(spec_val, str) and spec_val.strip() and spec_val != "onbekend":
         out = dict(row)

@@ -70,6 +70,23 @@ def procedures() -> pd.DataFrame:
     return pd.read_csv(MANUAL / "procedures.csv")
 
 
+def specialty_column(procedure_id: str | None) -> str | None:
+    """'status_orthopedie' for heup: the column holding an insurer's contract status for the specialty
+    that performs the procedure (only VGZ publishes it per specialty), from procedures.csv."""
+    if not procedure_id:
+        return None
+    rows = procedures()
+    if "specialisme" not in rows:
+        return None
+    hit = rows.loc[rows["procedure_id"] == procedure_id, "specialisme"]
+    return f"status_{hit.iloc[0]}" if not hit.empty and isinstance(hit.iloc[0], str) and hit.iloc[0] else None
+
+
+def specialties() -> list[str]:
+    rows = procedures()
+    return sorted(rows["specialisme"].dropna().unique()) if "specialisme" in rows else []
+
+
 @lru_cache
 def _alias_index() -> tuple[tuple[str, str], ...]:
     """(normalised alias, location_id) pairs for every name a location is known by."""

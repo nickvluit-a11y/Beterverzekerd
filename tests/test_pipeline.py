@@ -1251,3 +1251,27 @@ def test_nza_exact_postcode_wins_over_satellite_clinic():
     ])
     out = latest_waits("staar", waits).set_index("location_key")
     assert out.loc["06010702-1815JD", "weeks"] == 11.0
+
+
+def test_vgz_establishment_agb_links_first():
+    from pipeline.insurer_contracts import match_by_agb
+    from scrapers.vgz_zorgzoeker import parse
+    row = parse({"basisInfo": {"naam": "Gender Clinic, loc. Bosch en Duin", "agbCode": "71128888",
+                               "agbCodeOnderneming": "22220841", "postcode": "3735ME", "straat": "X", "huisnummer": "1",
+                               "plaatsnaam": "BOSCH EN DUIN", "contractStatus": "InOnderhandeling"}})
+    assert row["agb"] == "22220841" and row["agb_vestiging"] == "71128888"
+    locations = pd.DataFrame([
+        {"location_key": "22220841-3735ME", "organisatie_agb": "22220841", "locatie_agb": "71128888",
+         "organisatie_naam": "Anders genoemd", "locatie_naam": "Totaal andere naam", "postcode": "9999ZZ", "plaats": "Elders"},
+    ])
+    matched = match_by_agb(pd.DataFrame([row]), locations)
+    assert matched["location_key"].iloc[0] == "22220841-3735ME" and matched["match_level"].iloc[0] == "locatie"
+
+
+def test_nza_file_with_extra_columns_is_read(tmp_path):
+    from pipeline.nza_ingest import read_nza
+    path = tmp_path / "w.csv"
+    path.write_text("PEILDATUM;AGBCODE;POSTCODE;TYPE_WACHTTIJD;OMS_WACHTTIJD;WACHTTIJD;KVK_INSTELLING;NIEUWE_KOLOM\n"
+                    "2026-11-24;06010862;2545AA;Behandeling;Galblaasverwijdering (heelkunde);44;27268552;x\n", encoding="cp1252")
+    df = read_nza(path)
+    assert df["WACHTTIJD"].iloc[0] == "44" and "KVK_INSTELLING" in df

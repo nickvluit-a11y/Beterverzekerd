@@ -28,7 +28,7 @@ MIN_SIMILARITY_SAME_ADDRESS = 0.5
 COLUMNS = ["year", "organisatie_agb", "concern", "label", "status", "omzetplafond", "peildatum", "source",
            "source_url", "fetched_on", "matched_locations"]
 LOCATION_COLUMNS = ["year", "location_key", "organisatie_agb", "concern", "label", "status", "omzetplafond",
-                    "status_orthopedie", "status_oogheelkunde", "peildatum", "source", "source_url",
+                    "status_orthopedie", "status_oogheelkunde", "status_chirurgie", "peildatum", "source", "source_url",
                     "fetched_on", "matched_locations"]
 
 # Verified register-AGB aliases where the same clinic/hospital merged or changed AGB between Zorginzicht and finders:
@@ -179,6 +179,12 @@ def match_by_agb(entries: pd.DataFrame, locations: pd.DataFrame) -> pd.DataFrame
     compatible location at the same postcode (placeholder 00000000 or verified register alias) with
     a similar name; else the organisation (location unknown)."""
     known = set(locations["location_key"])
+    # the establishment's own AGB code is the most reliable key (Zorginzicht: locatie_agb; VGZ: agbCode)
+    by_vestiging = {}
+    if "locatie_agb" in locations:
+        for vk, lk in zip(locations["locatie_agb"], locations["location_key"]):
+            if isinstance(vk, str) and valid_agb(vk):
+                by_vestiging.setdefault(vk.zfill(8), set()).add(lk)
     by_postcode = locations.groupby("postcode")
     orgs = {a for a in locations["organisatie_agb"].dropna() if valid_agb(a)}
     keys, agbs, levels = [], [], []
@@ -189,7 +195,13 @@ def match_by_agb(entries: pd.DataFrame, locations: pd.DataFrame) -> pd.DataFrame
         pc = str(e.postcode).replace(" ", "").upper() if e.postcode is not None and not pd.isna(e.postcode) else ""
         city = str(e.city) if has_city and e.city is not None and not pd.isna(e.city) else ""
         key, level = f"{agb}-{pc}", None
-        if valid_agb(agb) and key in known:
+        vest = getattr(e, "agb_vestiging", None)
+        vest = str(vest).zfill(8) if isinstance(vest, str) and vest.strip() else ""
+        vest_hits = by_vestiging.get(vest, set()) if valid_agb(vest) else set()
+        if len(vest_hits) == 1:
+            key, level = next(iter(vest_hits)), "locatie"
+            agb = locations.loc[locations["location_key"] == key, "organisatie_agb"].iloc[0]
+        elif valid_agb(agb) and key in known:
             level = "locatie"
         elif pc in by_postcode.groups:
             here = by_postcode.get_group(pc)
@@ -271,8 +283,8 @@ def per_location(matched: pd.DataFrame) -> pd.DataFrame:
         status_rows = g[g["status"] == status]
         peil = status_rows["fetched_on"].max() if not status_rows.empty else g["fetched_on"].max()
         agb = g["organisatie_agb"].iloc[0]
-        ortho = _normalise_vgz_specialty(g["status_orthopedie"]) if "status_orthopedie" in g else None
-        oog = _normalise_vgz_specialty(g["status_oogheelkunde"]) if "status_oogheelkunde" in g else None
+        specialty = {c: (_normalise_vgz_specialty(g[c]) if c in g else None)
+                     for c in LOCATION_COLUMNS if c.startswith("status_")}
         rows.append({
             "year": int(g["year"].iloc[0]),
             "location_key": loc_key,
@@ -281,8 +293,7 @@ def per_location(matched: pd.DataFrame) -> pd.DataFrame:
             "label": label,
             "status": status,
             "omzetplafond": bool(g["omzetplafond"].astype(str).str.lower().eq("true").any()),
-            "status_orthopedie": ortho,
-            "status_oogheelkunde": oog,
+            **specialty,
             "peildatum": peil,
             "source": g["source"].iloc[0],
             "source_url": g["source_url"].iloc[0],

@@ -681,6 +681,22 @@ def render_hospital_card(
     )
 
 
+def _policy_name(label: object, polis: object) -> str:
+    """'VGZ Eigen Keuze' rather than 'VGZ Eigen Keuze (VGZ)'; 'Zorgbewustpolis (CZ)' when the brand is missing."""
+    label, polis = str(label), str(polis)
+    return polis if label.lower() in polis.lower() else f"{polis} ({label})"
+
+
+def _hospital_list(names: list[str]) -> str:
+    """'Rivas Zorggroep, Beatrixziekenhuis, Gorinchem' + 'Park Medisch Centrum, Rotterdam' ->
+    'Rivas Zorggroep, Beatrixziekenhuis (Gorinchem) en Park Medisch Centrum (Rotterdam)'."""
+    shown = []
+    for n in names:
+        head, sep, place = str(n).rpartition(", ")
+        shown.append(f"{head} ({place})" if sep and head else str(n))
+    return shown[0] if len(shown) == 1 else ", ".join(shown[:-1]) + " en " + shown[-1]
+
+
 def _policy_row_html(r: Any, highlight: bool = False) -> str:
     premie_amount = fmt_eur(float(r.premie)) if pd.notna(r.premie) else "Premie onbekend"
     premie_unit = " /mnd" if pd.notna(r.premie) else ""
@@ -688,50 +704,32 @@ def _policy_row_html(r: Any, highlight: bool = False) -> str:
     ptype_raw = str(getattr(r, "polis_type", "") or "")
     ptype_label = {
         "natura": "Naturapolis",
-        "combinatie": "Combinatiepolis*",
+        "combinatie": "Vrije keuze",
         "budget": "Budgetpolis",
     }.get(ptype_raw, ptype_raw.capitalize() if ptype_raw else "Basis")
 
+    # short plain labels (Kees en Annie read no long sentences); each hospital card shows its own status
     n = int(r.betere_ziekenhuizen)
-    of = (lambda k: "" if n == 1 else f"{int(k)}/{n} ")
+    counts: dict[str, int] = {}
+    for _hospital, outcome in getattr(r, "per_ziekenhuis", None) or []:
+        counts[outcome] = counts.get(outcome, 0) + 1
+    paid = counts.get("betaald", 0) + counts.get("vrij", 0)
+    extra = counts.get("gesprek", 0) + counts.get("deels", 0)
+    unknown = counts.get("onbekend", 0)
+
+    def count_text(k: int, words: str) -> str:
+        if n == 1:
+            return words[0].upper() + words[1:]
+        return f"Alle {k} {words}" if k == n and k > 1 else f"{k} {words}"
 
     pills: list[str] = []
-    if r.echt_contract:
-        plafond_suffix = " (plafond)" if getattr(r, "met_plafond", 0) else ""
-        pills.append(
-            f'<span class="bv-access-pill ok">{ICONS["check"]}'
-            f"<span>{esc(of(r.echt_contract))}Contract{esc(plafond_suffix)}</span></span>"
-        )
-    if r.vergoed_in_gesprek:
-        pills.append(
-            f'<span class="bv-access-pill soft">{ICONS["check"]}'
-            f"<span>{esc(of(r.vergoed_in_gesprek))}Wel vergoed (in gesprek)</span></span>"
-        )
-    if r.vrij:
-        pills.append(
-            f'<span class="bv-access-pill ok">{ICONS["check"]}'
-            f"<span>{esc(of(r.vrij))}Zonder contract*</span></span>"
-        )
-    if r.nog_in_gesprek:
-        pills.append(
-            f'<span class="bv-access-pill wait">{ICONS["clock"]}'
-            f"<span>{esc(of(r.nog_in_gesprek))}In gesprek</span></span>"
-        )
-    if r.echt_geen_contract:
-        pct_txt = f" (max. {int(pct)}%)" if pd.notna(pct) else ""
-        pills.append(
-            f'<span class="bv-access-pill no">{ICONS["alert"]}'
-            f"<span>{esc(of(r.echt_geen_contract))}Geen contract{esc(pct_txt)}</span></span>"
-        )
-    if r.onbekend:
-        lbl_unk = (
-            f"{of(r.onbekend)}Check budgetnetwerk"
-            if ptype_raw == "budget"
-            else f"{of(r.onbekend)}Nog onbekend"
-        )
-        pills.append(
-            f'<span class="bv-access-pill unknown">{ICONS["info"]}<span>{esc(lbl_unk)}</span></span>'
-        )
+    if paid:
+        pills.append(f'<span class="bv-access-pill ok">{ICONS["check"]}<span>{esc(count_text(paid, "betaald"))}</span></span>')
+    if extra:
+        pills.append(f'<span class="bv-access-pill wait">{ICONS["alert"]}'
+                     f'<span>{esc(count_text(extra, "misschien bijbetalen"))}</span></span>')
+    if unknown:
+        pills.append(f'<span class="bv-access-pill unknown">{ICONS["info"]}<span>{esc(count_text(unknown, "nog onbekend"))}</span></span>')
 
     collective_tag = str(getattr(r, "collective_tag", "") or "")
     collective_html = (
@@ -776,33 +774,13 @@ def _build_policy_callout(
     chosen_best_premie: float | None = None
     chosen_covers_all = False
 
-    if not signed_all.empty:
-        b = signed_all.iloc[0]
+    best = signed_all if not signed_all.empty else contract_or_reimb if not contract_or_reimb.empty else any_full
+    if not best.empty:
+        b = best.iloc[0]
         chosen_best_premie = float(b.premie)
         chosen_covers_all = True
-        prefix = f"Voordeligste polis van {esc(chosen)}" if chosen != ALL_INSURERS else "Voordeligste open polis"
-        primary = (
-            f"<strong>{prefix} met contract voor {what}:</strong> "
-            f"{esc(str(b.label))} – {esc(str(b.polis))} ({fmt_eur(float(b.premie))} /mnd)."
-        )
-    elif not contract_or_reimb.empty:
-        b = contract_or_reimb.iloc[0]
-        chosen_best_premie = float(b.premie)
-        chosen_covers_all = True
-        prefix = f"Voordeligste polis van {esc(chosen)}" if chosen != ALL_INSURERS else "Voordeligste open polis"
-        primary = (
-            f"<strong>{prefix} die {what} vergoedt:</strong> "
-            f"{esc(str(b.label))} – {esc(str(b.polis))} ({fmt_eur(float(b.premie))} /mnd)."
-        )
-    elif not any_full.empty:
-        b = any_full.iloc[0]
-        chosen_best_premie = float(b.premie)
-        chosen_covers_all = True
-        prefix = f"Voordeligste polis van {esc(chosen)}" if chosen != ALL_INSURERS else "Voordeligste open polis"
-        primary = (
-            f"<strong>{prefix} waarmee je bij {what} terechtkunt:</strong> "
-            f"{esc(str(b.label))} – {esc(str(b.polis))} ({fmt_eur(float(b.premie))} /mnd, vrije keuze*)."
-        )
+        primary = (f"{ICONS['check']} <strong>Alles betaald:</strong> {esc(_policy_name(b.label, b.polis))} · "
+                   f"{fmt_eur(float(b.premie))} per maand")
     elif chosen != ALL_INSURERS and not pool.empty:
         b = pool.sort_values(["vergoed", "nog_in_gesprek", "premie"], ascending=[False, False, True]).iloc[0]
         if int(b.nog_in_gesprek) > 0 and int(b.echt_geen_contract) == 0:
@@ -815,6 +793,23 @@ def _build_policy_callout(
                 f"<strong>Status bij {esc(chosen)}:</strong> geen enkele basispolis vergoedt momenteel alle {n_better} betere locaties volledig."
             )
 
+    # a cheaper policy that does not pay everything: say plainly what you give up ('maar die 170 is toch goedkoper?')
+    tradeoff = ""
+    if chosen_best_premie is not None:
+        cheaper = pool[pool["premie"].notna() & (pool["premie"] < chosen_best_premie - 0.5)].sort_values("premie")
+        if not cheaper.empty:
+            c = cheaper.iloc[-1]  # the cheaper policy closest in price: the real choice a visitor weighs
+            groups: dict[str, list[str]] = {}
+            for h, o in (getattr(c, "per_ziekenhuis", None) or []):
+                groups.setdefault(o, []).append(h)
+            extra = len(groups.get("gesprek", [])) + len(groups.get("deels", []))
+            unknown = len(groups.get("onbekend", []))
+            catch = (f"{extra} ziekenhuis{'' if extra == 1 else 'en'} misschien bijbetalen" if extra
+                     else f"{unknown} ziekenhuis{'' if unknown == 1 else 'en'} nog onbekend" if unknown else "")
+            if catch:
+                tradeoff = (f"<br>{ICONS['alert']} <strong>Goedkoper:</strong> {esc(_policy_name(c.label, c.polis))} · {fmt_eur(float(c.premie))} "
+                            f"per maand, maar {catch}")
+
     secondary = ""
     if chosen != ALL_INSURERS:
         open_other = all_table[(all_table["label"] != chosen) & (~all_table["is_closed_collective"]) & all_table["premie"].notna()]
@@ -823,13 +818,13 @@ def _build_policy_callout(
             ob = other_full.iloc[0]
             if not chosen_covers_all or (chosen_best_premie is not None and float(ob.premie) + 0.50 < chosen_best_premie):
                 secondary = (
-                    f" Alternatief met volledige dekking: <strong>{esc(str(ob.label))} – {esc(str(ob.polis))}</strong> "
-                    f"({fmt_eur(float(ob.premie))} /mnd)."
+                    f"<br>{ICONS['info']} <strong>Andere verzekeraar:</strong> {esc(_policy_name(ob.label, ob.polis))} · "
+                    f"{fmt_eur(float(ob.premie))} per maand, ook alles betaald"
                 )
 
     if not primary:
         return ""
-    return f'<div class="bv-policy-callout bv-num">{primary}{secondary}</div>'
+    return f'<div class="bv-policy-callout bv-num">{primary}{tradeoff}{secondary}</div>'
 
 
 def render_policy_section(
@@ -912,9 +907,13 @@ def render_policy_section(
     )
 
     footnote = (
-        "Let op: € 385 verplicht eigen risico (2027) geldt altijd. "
-        "*Combinatiepolis zonder contract vergoedt tot het marktconforme tarief (vraag bij een zelfstandige kliniek vooraf de prijs); "
-        "bij een budgetpolis zijn vaak minder locaties gecontracteerd."
+        "Eigen risico (€ 385) betaal je altijd zelf."
+    )
+    polis_uitleg = (
+        "<details class=\"bv-policy-explain\"><summary><strong>Wat is het verschil tussen de polissen?</strong></summary>"
+        "<p><strong>Naturapolis:</strong> alles betaald bij ziekenhuizen met contract. Zonder contract betaal je bij.</p>"
+        "<p><strong>Vrije keuze:</strong> overal alles betaald. Wel duurder.</p>"
+        "<p><strong>Budgetpolis:</strong> goedkoopst. Maar minder ziekenhuizen.</p></details>"
     )
 
     st.markdown(
@@ -925,6 +924,7 @@ def render_policy_section(
               {callout_html}
               <div class="bv-policy-list">{rows_html}</div>
               <p class="bv-policy-footnote bv-num">{esc(footnote)}</p>
+              {polis_uitleg}
             </section>
             """
         ),
