@@ -20,4 +20,4 @@ RUN python -m pipeline.build_db && python -m pipeline.export_web
 COPY --from=web /web/dist /app/web/dist
 
 EXPOSE 8000
-CMD uvicorn web.server:app --host 0.0.0.0 --port ${PORT:-8000} --proxy-headers --forwarded-allow-ips="*"
+CMD uvicorn web.server:app --host 0.0.0.0 --port ${PORT:-8000} --proxy-headers --forwarded-allow-ips="*" --no-access-log

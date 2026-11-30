@@ -1,0 +1,119 @@
+<title>Beterverzekerd architectuur</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Urbanist:wght@500;600&display=swap">
+<style>
+/* Layout: one wide flow diagram (five columns, left to right), then the source table and what we leave out. */
+:root {
+  --bg: #EAF5FE; --ink: #08285C; --soft: #3E5677; --line: #CFE4F8; --panel: #FFFFFF;
+  --accent: #066AFE; --hand: #B45309; --muted: #8A97AD; --src: #E3EEFF; --site: #DDF7F3; --live: #0A8F9E;
+  --display: "Urbanist", "Segoe UI", system-ui, sans-serif; --body: "Figtree", "Segoe UI", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #020F2E; --ink: #EAF3FF; --soft: #A3B7D6; --line: #1C3566; --panel: #0A1F4D;
+  --accent: #4C9BFF; --hand: #F2B35E; --muted: #6F7D96; --src: #12306B; --site: #0E3B3F; --live: #3FD3C4; color-scheme: dark; } }
+:root[data-theme="dark"] {
+  --bg: #020F2E; --ink: #EAF3FF; --soft: #A3B7D6; --line: #1C3566; --panel: #0A1F4D;
+  --accent: #4C9BFF; --hand: #F2B35E; --muted: #6F7D96; --src: #12306B; --site: #0E3B3F; --live: #3FD3C4; color-scheme: dark; }
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--ink); font: 400 1rem/1.55 var(--body); }
+main { max-width: 1240px; margin: 0 auto; padding-block: 2.5rem 4rem;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); display: grid; gap: 2rem; }
+h1, h2 { font-family: var(--display); font-weight: 500; letter-spacing: -.02em; margin: 0; text-wrap: balance; }
+h1 { font-size: clamp(2rem, 5vw, 3.2rem); line-height: 1.08; }
+h2 { font-size: clamp(1.4rem, 3vw, 2rem); }
+p { margin: 0; max-width: 72ch; }
+.lede { color: var(--soft); font-size: 1.1rem; margin-top: .6rem; }
+figure { margin: 0; background: var(--panel); border-radius: 24px; padding: 1.25rem; box-shadow: 0 12px 32px -18px rgba(6,106,254,.45); }
+.scroll { overflow-x: auto; }
+svg.arch { display: block; width: 100%; min-width: 900px; height: auto; color: var(--ink); }
+.arch .h { font: 600 14px var(--display); fill: var(--soft); letter-spacing: .02em; }
+.arch rect { fill: var(--panel); stroke: var(--line); stroke-width: 1.5; }
+.arch .src rect { fill: var(--src); stroke: none; }
+.arch .site rect { fill: var(--site); stroke: none; }
+.arch .run rect { stroke: var(--accent); stroke-width: 2; }
+.arch .hand rect { stroke: var(--hand); stroke-width: 2; stroke-dasharray: 6 4; }
+.arch .muted rect { fill: none; stroke: var(--muted); stroke-dasharray: 3 4; }
+.arch .muted text { fill: var(--soft); }
+.arch .you rect { fill: var(--accent); stroke: none; }
+.arch .you .t { fill: #fff; }
+.arch .t { font: 600 13.5px var(--body); fill: currentColor; }
+.arch .s { font: 400 12px var(--body); fill: var(--soft); }
+.arch .e { fill: none; stroke-width: 1.8; }
+.arch .e.auto { stroke: var(--accent); }
+.arch .e.hand { stroke: var(--hand); stroke-dasharray: 6 4; }
+.arch .e.muted { stroke: var(--muted); stroke-dasharray: 3 4; }
+.arch .e.live { stroke: var(--live); stroke-dasharray: 2 4; }
+.arch .mk.auto { fill: var(--accent); } .arch .mk.hand { fill: var(--hand); } .arch .mk.muted { fill: var(--muted); } .arch .mk.live { fill: var(--live); }
+.arch .el { font: 500 11.5px var(--body); fill: var(--soft); }
+figcaption { color: var(--soft); font-size: .92rem; margin-top: .9rem; display: grid; gap: .5rem; }
+.legend { display: flex; flex-wrap: wrap; gap: 1.25rem; }
+.legend span { display: inline-flex; align-items: center; gap: .45rem; }
+.legend i { display: inline-block; width: 28px; border-top: 2.5px solid; }
+.table-wrap { overflow-x: auto; background: var(--panel); border-radius: 24px; box-shadow: 0 12px 32px -18px rgba(6,106,254,.45); }
+table { border-collapse: collapse; width: 100%; min-width: 820px; font-size: .95rem; }
+th, td { text-align: left; padding: .8rem 1rem; border-top: 1px solid var(--line); vertical-align: top; }
+th { font: 600 .8rem var(--body); text-transform: uppercase; letter-spacing: .06em; color: var(--soft); border-top: 0; }
+td:first-child { font-weight: 600; }
+.pill { display: inline-block; font-size: .78rem; font-weight: 700; padding: .1rem .55rem; border-radius: 999px; white-space: nowrap; }
+.auto-p { background: var(--src); color: var(--accent); } .hand-p { background: color-mix(in srgb, var(--hand) 18%, transparent); color: var(--hand); }
+.live-p { background: var(--site); color: var(--live); } .no-p { background: color-mix(in srgb, var(--muted) 20%, transparent); color: var(--soft); }
+.yes { color: var(--accent); font-weight: 600; }
+.cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 1rem; }
+.card { background: var(--panel); border-radius: 20px; padding: 1.25rem 1.4rem; display: grid; gap: .5rem; }
+.card ul { margin: 0; padding-left: 1.1rem; display: grid; gap: .3rem; }
+.card h3 { margin: 0; font: 600 1.05rem var(--display); }
+</style>
+<main>
+  <header>
+    <h1>Waar komt de data van Beterverzekerd vandaan?</h1>
+    <p class="lede">Alles komt rechtstreeks bij de partij die de data maakt of beheert: het Zorginstituut, de NZa, de verzekeraars zelf en het Kadaster. Geen vergelijkingssites of platforms. Stand: 30 november 2026.</p>
+  </header>
+
+  <figure>
+    <div class="scroll"><svg viewBox="0 0 1200 548" role="img" aria-label="Datastroom van Beterverzekerd: bronnen, ophalen, verwerken, opslaan en website" class="arch"><defs><marker id="ah-auto" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10z" class="mk auto"/></marker><marker id="ah-hand" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10z" class="mk hand"/></marker><marker id="ah-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10z" class="mk muted"/></marker><marker id="ah-live" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10z" class="mk live"/></marker></defs><text x="20" y="28" class="h">1 · Bronnen</text><text x="330" y="28" class="h">2 · Ophalen</text><text x="560" y="28" class="h">3 · Verwerken</text><text x="790" y="28" class="h">4 · Opslaan</text><text x="1000" y="28" class="h">5 · Website</text><g class="node src"><rect x="20" y="50" width="240" height="78" rx="12"/><text x="34" y="74" class="t">Zorginstituut (Zorginzicht)</text><text x="34" y="94" class="s">kwaliteit per ziekenhuislocatie</text><text x="34" y="110" class="s">+ indicatorgidsen (definities)</text></g><g class="node src"><rect x="20" y="146" width="240" height="62" rx="12"/><text x="34" y="170" class="t">CZ · VGZ · Menzis</text><text x="34" y="190" class="s">contract per locatie (zorgzoekers)</text></g><g class="node muted"><rect x="20" y="226" width="240" height="62" rx="12"/><text x="34" y="250" class="t">Sites van ziekenhuizen</text><text x="34" y="270" class="s">contractpagina's: alleen controle</text></g><g class="node src"><rect x="20" y="306" width="240" height="62" rx="12"/><text x="34" y="330" class="t">NZa</text><text x="34" y="350" class="s">wachttijden (site weert bots)</text></g><g class="node src"><rect x="20" y="386" width="240" height="62" rx="12"/><text x="34" y="410" class="t">Zilveren Kruis</text><text x="34" y="430" class="s">contractlijst (zoeker weert scripts)</text></g><g class="node src"><rect x="20" y="466" width="240" height="62" rx="12"/><text x="34" y="490" class="t">Sites van de verzekeraars</text><text x="34" y="510" class="s">polissen en premies 2027</text></g><g class="node run"><rect x="330" y="50" width="190" height="238" rx="12"/><text x="344" y="74" class="t">GitHub Actions</text><text x="344" y="94" class="s">fetch-data: ma + do 06:41</text><text x="344" y="110" class="s">één script per bron, een</text><text x="344" y="126" class="s">kapotte bron blokkeert</text><text x="344" y="142" class="s">de rest niet</text><text x="344" y="158" class="s"></text><text x="344" y="174" class="s">check-sources (ma):</text><text x="344" y="190" class="s">werken de bronnen nog?</text></g><g class="node hand"><rect x="330" y="306" width="190" height="222" rx="12"/><text x="344" y="330" class="t">Met de hand (Nick)</text><text x="344" y="350" class="s">NZa-bestand downloaden</text><text x="344" y="366" class="s"></text><text x="344" y="382" class="s">ZK-lijst via de browser</text><text x="344" y="398" class="s"></text><text x="344" y="414" class="s">polissen invullen; premies</text><text x="344" y="430" class="s">daarna automatisch</text><text x="344" y="446" class="s">gecontroleerd op de</text><text x="344" y="462" class="s">site van de verzekeraar</text></g><g class="node"><rect x="560" y="50" width="190" height="78" rx="12"/><text x="574" y="74" class="t">Koppelen</text><text x="574" y="94" class="s">op AGB-code van de</text><text x="574" y="110" class="s">vestiging + postcode</text></g><g class="node"><rect x="560" y="160" width="190" height="78" rx="12"/><text x="574" y="184" class="t">Oordeel per ziekenhuis</text><text x="574" y="204" class="s">beter / geen verschil,</text><text x="574" y="220" class="s">regels uit de gidsen</text></g><g class="node"><rect x="560" y="270" width="190" height="78" rx="12"/><text x="574" y="294" class="t">Wat betaalt elke polis</text><text x="574" y="314" class="s">per ziekenhuis: betaald,</text><text x="574" y="330" class="s">misschien bij, onbekend</text></g><g class="node"><rect x="790" y="50" width="170" height="94" rx="12"/><text x="804" y="74" class="t">GitHub-repo</text><text x="804" y="94" class="s">CSV's met bron +</text><text x="804" y="110" class="s">peildatum, met historie</text><text x="804" y="126" class="s">(data/manual, processed)</text></g><g class="node"><rect x="790" y="176" width="170" height="62" rx="12"/><text x="804" y="200" class="t">DuckDB</text><text x="804" y="220" class="s">gebouwd bij elke deploy</text></g><g class="node"><rect x="790" y="270" width="170" height="78" rx="12"/><text x="804" y="294" class="t">JSON per ingreep</text><text x="804" y="314" class="s">meta.json, heup.json,</text><text x="804" y="330" class="s">knie.json, staar.json</text></g><g class="node site"><rect x="1000" y="50" width="180" height="94" rx="12"/><text x="1014" y="74" class="t">Railway</text><text x="1014" y="94" class="s">web/server.py:</text><text x="1014" y="110" class="s">wachtwoord, bestanden,</text><text x="1014" y="126" class="s">/api/locate</text></g><g class="node site"><rect x="1000" y="176" width="180" height="110" rx="12"/><text x="1014" y="200" class="t">Browser (Svelte)</text><text x="1014" y="220" class="s">laadt de JSON één keer;</text><text x="1014" y="236" class="s">afstand, filters en</text><text x="1014" y="252" class="s">polissen rekent hij zelf</text></g><g class="node src"><rect x="1000" y="386" width="180" height="78" rx="12"/><text x="1014" y="410" class="t">PDOK (Kadaster)</text><text x="1014" y="430" class="s">postcode → locatie</text><text x="1014" y="446" class="s">kaart van Nederland</text></g><g class="node you"><rect x="1000" y="318" width="180" height="44" rx="12"/><text x="1014" y="342" class="t">Bezoeker</text></g><path class="e auto" d="M260,89.0 L328,89.0" marker-end="url(#ah-auto)"/><path class="e auto" d="M260,177.0 L328,177.0" marker-end="url(#ah-auto)"/><path class="e muted" d="M260,257.0 L328,257.0" marker-end="url(#ah-muted)"/><path class="e hand" d="M260,337.0 L328,337.0" marker-end="url(#ah-hand)"/><path class="e hand" d="M260,417.0 L328,417.0" marker-end="url(#ah-hand)"/><path class="e hand" d="M260,497.0 L328,497.0" marker-end="url(#ah-hand)"/><path class="e auto" d="M520,89.0 L558,89.0" marker-end="url(#ah-auto)"/><path class="e hand" d="M520,328.2 H540.0 V112.4 H558" marker-end="url(#ah-hand)"/><path class="e auto" d="M655.0,128 L655.0,158" marker-end="url(#ah-auto)"/><path class="e auto" d="M655.0,238 L655.0,268" marker-end="url(#ah-auto)"/><path class="e auto" d="M750,293.4 H770.0 V129.89999999999998 H788" marker-end="url(#ah-auto)"/><text class="el" x="760" y="305">commit</text><path class="e auto" d="M875.0,144 L875.0,174" marker-end="url(#ah-auto)"/><path class="e auto" d="M875.0,238 L875.0,268" marker-end="url(#ah-auto)"/><text class="el" x="880" y="262">export</text><path class="e auto" d="M960,309.0 H980.0 V258.5 H998" marker-end="url(#ah-auto)"/><text class="el" x="966" y="300">1× laden</text><path class="e auto" d="M1090.0,144 L1090.0,174" marker-end="url(#ah-auto)"/><text class="el" x="1096" y="166">pagina</text><path class="e auto" d="M1090.0,286 L1090.0,316" marker-end="url(#ah-auto)"/><path class="e live" d="M1180,125 H1192 V409 H1182" marker-end="url(#ah-live)"/><path class="e live" d="M1000,268 H986 V445 H998" marker-end="url(#ah-live)"/></svg></div>
+    <figcaption>
+      <span>Van links naar rechts: de bronnen gaan via automatische of handmatige ophaalstappen naar de verwerking, worden als bestanden met bron en peildatum in GitHub bewaard, en komen bij elke deploy als kleine JSON-bestanden in de browser. Alleen de postcode-opzoeking en de kaart lopen live via PDOK.</span>
+      <span class="legend"><span><i style="border-color:var(--accent)"></i>automatisch</span><span><i style="border-color:var(--hand);border-top-style:dashed"></i>met de hand</span><span><i style="border-color:var(--live);border-top-style:dotted"></i>live bij een bezoek</span><span><i style="border-color:var(--muted);border-top-style:dotted"></i>alleen controle, niet in de site</span></span>
+    </figcaption>
+  </figure>
+
+  <section style="display:grid;gap:1rem">
+    <h2>Alle databronnen</h2>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Bron</th><th>Wat we eruit halen</th><th>Hoe</th><th>Hoe vaak</th><th>Stand nu</th><th>In de site</th></tr></thead>
+      <tbody>
+        <tr><td>Zorginstituut · Zorginzicht openbare data</td><td>Uitkomsten en aantallen per ziekenhuislocatie (heup, knie, staar; galblaas klaar maar geparkeerd)</td><td><span class="pill auto-p">automatisch</span> Excel-download</td><td>ma + do (bron: ~1× per jaar)</td><td>Verslagjaren 2022–2025, ± 60.000 metingen</td><td class="yes">Ja, de kern: beter of niet</td></tr>
+        <tr><td>Zorginstituut · indicatorgidsen</td><td>Definities: wat telt mee, is lager beter, gecorrigeerd voor patiëntmix?</td><td><span class="pill auto-p">automatisch</span> PDF</td><td>ma + do</td><td>Heup 2024, knie 2024–25, staar 2024, galblaas 2024 (heup 2025: link kapot)</td><td>Indirect: basis voor de beoordelingsregels</td></tr>
+        <tr><td>NZa · wachttijden</td><td>Wachttijd tot behandeling per locatie en specialisme</td><td><span class="pill hand-p">met de hand</span> site blokkeert bots</td><td>NZa ververst elke 2 weken</td><td>24 november 2026</td><td class="yes">Ja, wachttijd op het kaartje</td></tr>
+        <tr><td>CZ · Zorgvinder</td><td>Contract 2027 per locatie (ook voor OHRA, NN, CZdirect, Just)</td><td><span class="pill auto-p">automatisch</span> eigen zoekservice</td><td>ma + do</td><td>503 regels, 208 locaties gekoppeld</td><td class="yes">Ja</td></tr>
+        <tr><td>VGZ · Zorgzoeker</td><td>Contract 2027 per locatie én per specialisme (ook Univé, IZA, UnitedConsumers …)</td><td><span class="pill auto-p">automatisch</span> eigen API</td><td>ma + do</td><td>876 regels, 329 locaties gekoppeld</td><td class="yes">Ja</td></tr>
+        <tr><td>Menzis · Zorgvinder</td><td>Contract 2027 per locatie (ook VinkVink, Anderzorg)</td><td><span class="pill auto-p">automatisch</span> eigen API</td><td>ma + do</td><td>1.026 regels, 345 locaties gekoppeld</td><td class="yes">Ja</td></tr>
+        <tr><td>Zilveren Kruis · Zorgzoeker</td><td>Contract 2027 per locatie (ook FBTO, Interpolis, De Friesland, ZieZo)</td><td><span class="pill hand-p">met de hand</span> zoeker weigert scripts</td><td>Liefst elke 2 weken</td><td>26 november 2026, 120 locaties</td><td class="yes">Ja</td></tr>
+        <tr><td>Sites van de verzekeraars</td><td>Polissen, soort polis, premie, vergoeding zonder contract</td><td><span class="pill hand-p">met de hand</span> ingevoerd, <span class="pill auto-p">automatisch</span> gecontroleerd</td><td>Jaarlijks (premies vanaf 12 nov)</td><td>35 polissen; 33 premies bevestigd op eigen site</td><td class="yes">Ja, alleen bevestigde premies</td></tr>
+        <tr><td>Sites van ziekenhuizen</td><td>Contractpagina's en wachttijdpagina's</td><td><span class="pill auto-p">automatisch</span> (deels geblokkeerd)</td><td>ma + do</td><td>Kandidaten, niet gecontroleerd</td><td><span class="pill no-p">nee, alleen controle</span></td></tr>
+        <tr><td>PDOK · Locatieserver</td><td>Postcode naar coördinaten</td><td><span class="pill live-p">live</span> bij elke zoekopdracht</td><td>Altijd actueel</td><td>Valt terug op eigen lijst als PDOK onbereikbaar is</td><td class="yes">Ja</td></tr>
+        <tr><td>PDOK · BRT Achtergrondkaart (Kadaster)</td><td>De landkaart</td><td><span class="pill live-p">live</span> in de browser</td><td>Altijd actueel</td><td>Grijze kaart</td><td class="yes">Ja</td></tr>
+        <tr><td>Eigen keuzes (data/manual)</td><td>Scope (4 concerns), merk → concern, ingrepen, beoordelingsregels per indicator, ziekenhuisnamen</td><td><span class="pill hand-p">met de hand</span> in de repo</td><td>Bij elke wijziging</td><td>Vastgelegd met reden en datum</td><td>Indirect: bepaalt wat de site laat zien</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <section class="cols">
+    <div class="card"><h3>Bewust niet gebruikt</h3><ul>
+      <li>ZorgkaartNederland: een reviewplatform, geen kwaliteitsmaat (besluit 25-11-2026).</li>
+      <li>Vergelijkers en doorgeefluiken (Independer, Zorgwijzer, Consumentenbond, Zorgkiezer): hooguit als handmatige controle.</li>
+      <li>Verzekeraars buiten de grote vier (DSW, a.s.r., Zorg en Zekerheid, ONVZ …): buiten scope.</li>
+    </ul></div>
+    <div class="card"><h3>Waar draait wat</h3><ul>
+      <li><strong>GitHub Actions</strong>: ophalen en verwerken (fetch-data ma + do, check-sources ma). Het resultaat wordt teruggezet in de repo.</li>
+      <li><strong>GitHub-repo</strong>: alle data als CSV met bron en peildatum, plus historie.</li>
+      <li><strong>Railway</strong>: bouwt bij elke wijziging in main de database en de JSON, en serveert de site met wachtwoord.</li>
+      <li><strong>Browser</strong>: alle zoek- en rekenwerk; de server ziet alleen de postcode-opzoeking en bewaart die niet.</li>
+    </ul></div>
+    <div class="card"><h3>Zwakke plekken</h3><ul>
+      <li>NZa en Zilveren Kruis gaan met de hand; die lopen dus achter als niemand ze ververst.</li>
+      <li>Zorginzicht is per jaar: kwaliteit is 1–2 jaar oud op het moment dat je kiest.</li>
+      <li>Contracten verschuiven in november en december; de site toont de stand van de laatste run.</li>
+    </ul></div>
+  </section>
+</main>
