@@ -42,4 +42,4 @@ The old Streamlit app (`app/`) still runs with `streamlit run app/app.py`; the w
 ## Online (Railway)
 Railway deploys `main` automatically using `Dockerfile`: a Node stage builds the Svelte site, the Python stage builds the database and the site's JSON, and `web/server.py` serves both (`/health` check).
 Environment variables in Railway:
-- `APP_PASSWORD` — optional password gate (`hmac.compare_digest`); set for private preview, leave unset/empty for public launch
+- `APP_PASSWORD` — optional password gate; several passwords separated by commas (one per person, remove one to withdraw that access). Leave empty for the public launch

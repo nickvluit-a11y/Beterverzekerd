@@ -2,6 +2,7 @@
 
 Everything else is static: the browser loads web/dist and the JSON files from pipeline.export_web.
 Set APP_PASSWORD to show a password page first (private preview); leave it empty for the public site.
+Several passwords are allowed, separated by commas (one per person, so each can be withdrawn on its own).
 
 Usage: uvicorn web.server:app --port 8000
 """
@@ -33,8 +34,17 @@ COOKIE = "bv_access"
 OPEN_PATHS = ("/health", "/login", "/favicon.svg")
 
 
-def _password() -> str:
-    return os.environ.get("APP_PASSWORD", "")
+def _passwords() -> list[str]:
+    return [p.strip() for p in os.environ.get("APP_PASSWORD", "").split(",") if p.strip()]
+
+
+def _matches(given: str, passwords: list[str]) -> str | None:
+    """The password that `given` equals (constant-time per comparison), or None."""
+    hit = None
+    for p in passwords:
+        if hmac.compare_digest(given.encode(), p.encode()):
+            hit = p
+    return hit
 
 
 def _token(password: str) -> str:
@@ -43,10 +53,10 @@ def _token(password: str) -> str:
 
 class PasswordGate(BaseHTTPMiddleware):
     async def dispatch(self, request: Request, call_next):
-        password = _password()
-        if not password or request.url.path in OPEN_PATHS:
+        passwords = _passwords()
+        if not passwords or request.url.path in OPEN_PATHS:
             return await call_next(request)
-        if hmac.compare_digest(request.cookies.get(COOKIE, ""), _token(password)):
+        if _matches(request.cookies.get(COOKIE, ""), [_token(p) for p in passwords]):
             return await call_next(request)
         if request.url.path.startswith(("/api/", "/data/")):
             return JSONResponse({"error": "login"}, status_code=401)
@@ -75,8 +85,8 @@ async def login(request: Request):
     error = ""
     if request.method == "POST":
         form = await request.form()
-        password = _password()
-        if password and hmac.compare_digest(str(form.get("password", "")), password):
+        password = _matches(str(form.get("password", "")), _passwords())
+        if password:
             response = RedirectResponse("/", status_code=303)
             response.set_cookie(COOKIE, _token(password), max_age=60 * 60 * 24 * 30, httponly=True, samesite="lax",
                                 secure=request.url.scheme == "https")
