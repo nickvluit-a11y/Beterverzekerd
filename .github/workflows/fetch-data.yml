@@ -137,7 +137,7 @@ jobs:
           mkdir -p data/processed data/reference docs/data_inventory
           git add data/processed data/reference docs/data_inventory docs/kwaliteitsmonitor.md
           git diff --cached --quiet || git commit -m "Update processed data ($(date -u +%F))"
-          git pull --rebase --autostash && git push
+          git pull --rebase --autostash -X theirs && git push  # on conflicts keep this run's generated files
 
       - name: Summary
         if: always()
