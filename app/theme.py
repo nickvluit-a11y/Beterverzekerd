@@ -1146,6 +1146,13 @@ div:has(> [data-testid="stDeckGlJsonChart"]) {
   color: var(--bv-ink-muted) !important;
 }
 
+.bv-policy-which {
+  flex-basis: 100%;
+  font-size: 0.85rem;
+  line-height: 1.4;
+  color: var(--bv-ink-muted);
+}
+
 .bv-policy-explain {
   margin: 10px 0 0 0;
   padding: 10px 14px;

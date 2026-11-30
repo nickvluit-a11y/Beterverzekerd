@@ -711,8 +711,18 @@ def _policy_row_html(r: Any, highlight: bool = False) -> str:
     # short plain labels (Kees en Annie read no long sentences); each hospital card shows its own status
     n = int(r.betere_ziekenhuizen)
     counts: dict[str, int] = {}
-    for _hospital, outcome in getattr(r, "per_ziekenhuis", None) or []:
+    names: dict[str, list[str]] = {}
+    for hospital, outcome in getattr(r, "per_ziekenhuis", None) or []:
         counts[outcome] = counts.get(outcome, 0) + 1
+        names.setdefault(outcome, []).append(hospital)
+    # one short line naming the hospitals where something is up (only those; 'betaald' needs no names)
+    extra_names = names.get("gesprek", []) + names.get("deels", [])
+    which = []
+    if extra_names:
+        which.append(f"<strong>Bijbetalen bij:</strong> {esc(_hospital_list(extra_names))}")
+    if names.get("onbekend"):
+        which.append(f"<strong>Onbekend:</strong> {esc(_hospital_list(names['onbekend']))}")
+    which_html = f'<div class="bv-policy-which">{" · ".join(which)}</div>' if which else ""
     paid = counts.get("betaald", 0) + counts.get("vrij", 0)
     extra = counts.get("gesprek", 0) + counts.get("deels", 0)
     unknown = counts.get("onbekend", 0)
@@ -745,7 +755,7 @@ def _policy_row_html(r: Any, highlight: bool = False) -> str:
         f'<div class="bv-policy-meta"><span class="bv-ptype-tag">{esc(ptype_label)}</span>'
         f"{collective_html}{src_link}</div>"
         "</div>"
-        f'<div class="bv-policy-access">{"".join(pills)}</div>'
+        f'<div class="bv-policy-access">{"".join(pills)}{which_html}</div>'
         '<div class="bv-policy-price">'
         f'<span class="bv-price-amount">{esc(premie_amount)}</span>'
         f'<span class="bv-price-unit">{esc(premie_unit)}</span>'
