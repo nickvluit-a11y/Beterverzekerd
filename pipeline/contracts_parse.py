@@ -121,8 +121,13 @@ def _row_oriented(rows: list[list[str]]) -> list[dict]:
     other_care = {i for i, c in enumerate(first) if _OTHER_CARE_COL.search(clean(c))} if is_header else set()
     has_hospital_col = is_header and any(_HOSPITAL_COL.search(clean(c)) for c in first)
     skip_cols = other_care if has_hospital_col else set()
+    body = rows[1:] if is_header else rows
+    # When a table uses both V/✓ (yes) and X (no) in its status column (e.g. Bravis), X means 'geen_contract'
+    seen_marks = {clean(c) for r in body for j, c in enumerate(r)
+                  if j not in skip_cols and j not in plafond_cols and clean(c) in MARKS}
+    x_means_no = "x" in seen_marks and bool(seen_marks & {"v", "✓", "✔"})
     out = []
-    for row in rows[1:] if is_header else rows:
+    for row in body:
         hits = [(i, h) for i, c in enumerate(row) if not _is_prose(c) and (h := match_label(c))]
         if not hits:
             continue
@@ -141,7 +146,7 @@ def _row_oriented(rows: list[list[str]]) -> list[dict]:
             plafonds.append(plafond)
             if j in plafond_cols:
                 continue
-            status = status_from_text(cell)
+            status = "geen_contract" if (x_means_no and clean(cell) == "x") else status_from_text(cell)
             statuses.append(status)
             if status == "onbekend" and plafond is None and hit[1] and normalise(hit[1]) in normalise(cell):
                 polis = cell  # e.g. 'VGZ Bewuzt': the row is about one policy, not the whole label

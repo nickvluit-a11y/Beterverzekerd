@@ -1115,3 +1115,139 @@ def test_name_similarity_handles_compounds_abbreviations_and_notes():
     assert _similarity("Haaglanden Medisch Centrum", "HMC, loc. Westeinde") >= 0.8
     # a note in brackets names another hospital: it must not make the names alike
     assert _similarity("Dijklander Ziekenhuis", "Amsterdam UMC, loc. Hoorn (Radiotherapie Dijklander Ziekenhuis)") < 0.5
+    # host-building suffixes and generic clinic words must not produce false matches
+    assert _similarity("Stichting Oogziekenhuis Rotterdam", "Franciscus Gasthuis en Vlietland, loc. Oogziekenhuis Rotterdam") < 0.5
+    assert _similarity("EA Klinieken B.V.", "Mauritsklinieken B.V.") < 0.5
+    assert _similarity("Jeroen Jansen", "het Jeroen Pit Huis Zorg Bv") < 0.75
+    assert _similarity("St. Het Nederlands Kanker instituut - Antoni van Leeuwenhoek", "Heelkunde Instituut Nederland, loc. Amsterdam") < 0.5
+
+
+def test_zero_locations_missing_coordinates_and_autofill_healed():
+    """Automated repo-wide invariant: zero locations lack coordinates and Excel autofill sequences are healed."""
+    from pipeline.reference import REFERENCE
+    from pipeline.zorginzicht_ingest import heal_postcodes
+    locs = pd.read_csv(REFERENCE / "locations.csv", dtype=str)
+    assert int(locs["lat"].isna().sum()) == 0
+    assert int(locs["lon"].isna().sum()) == 0
+    assert "06130401-7607GZ" in set(locs["location_key"])  # Spectrum Oogziekenhuis Almelo healed
+    assert "06130401-7908GZ" not in set(locs["location_key"])
+    assert "22220012-7005BN" in set(locs["location_key"])  # Bergman Clinics Doetinchem healed
+
+    # Unit check on synthetic autofill sequence
+    dirty = pd.DataFrame([
+        {"organisatie_agb": "22221915", "locatie_naam": "Arnhem", "huisnummer": "901", "plaats": "Arnhem",
+         "postcode": f"682{d}MH", "location_key": f"22221915-682{d}MH"} for d in (5, 6, 7, 8)
+    ])
+    healed = heal_postcodes(dirty)
+    assert set(healed["location_key"]) == {"22221915-6825MH"}
+
+
+def test_no_rare_event_coinflip_better_verdicts():
+    """0/94 infections at 0.74% national rate has P(X=0)=50% by chance and must NOT be called 'beter'."""
+    rows = [{"procedure_id": "heup", "indicator": "Diepe wondinfectie complicatie", "location_key": f"h{i}",
+             "verslagjaar": "2024", "numerator": 3, "denominator": 400, "value": None} for i in range(40)]
+    rows.append({"procedure_id": "heup", "indicator": "Diepe wondinfectie complicatie", "location_key": "small_zero",
+                 "verslagjaar": "2024", "numerator": 0, "denominator": 94, "value": None})
+    rows.append({"procedure_id": "heup", "indicator": "Diepe wondinfectie complicatie", "location_key": "large_zero",
+                 "verslagjaar": "2024", "numerator": 0, "denominator": 500, "value": None})
+    out = compare(pd.DataFrame(rows)).set_index("location_key")
+    assert out.loc["small_zero", "verdict"] == "gemiddeld"
+    assert out.loc["large_zero", "verdict"] == "beter"
+
+
+def test_revision_benchmark_is_median_not_downward_biased_by_narrow_zero_cis():
+    rows = []
+    # High-precision near-zero clinic must not drag the national benchmark down to 0.15%
+    rows += _interval_rows("zbc", 0.1, 0.05, 0.15, None, kind="rev")
+    for i, r in enumerate([1.0, 1.1, 1.2, 1.3, 1.4]):
+        rows += _interval_rows(f"h{i}", r, max(0.0, r - 0.8), r + 0.8, None, kind="rev")
+    out = compare(pd.DataFrame(rows))
+    rev = out[out["method"] == "interval"].set_index("location_key")
+    assert rev.loc["h0", "national_rate"] == pytest.approx(1.15)
+
+
+def test_cataract_volume_inferred_from_outcome_denominators():
+    from pipeline.quality import hospital_verdict
+    compared = compare(pd.DataFrame([
+        {"procedure_id": "staar", "location_key": "c1", "verslagjaar": "2025", "indicator_code": "INID004969",
+         "indicator": "Kwaliteitsregistratie", "numerator": 1180, "denominator": 1200, "value": "98.3"},
+        {"procedure_id": "staar", "location_key": "c1", "verslagjaar": "2025", "indicator_code": "INID011518",
+         "indicator": "Minstens 1 regel visuswinst", "numerator": 950, "denominator": 1000, "value": "95.0"},
+        {"procedure_id": "staar", "location_key": "c2", "verslagjaar": "2025", "indicator_code": "INID011518",
+         "indicator": "Minstens 1 regel visuswinst", "numerator": 800, "denominator": 1000, "value": "80.0"},
+    ]))
+    verdicts = hospital_verdict(compared, "staar").set_index("location_key")
+    assert verdicts.loc["c1", "volume"] == 1200
+
+
+def test_colocated_clinics_do_not_corrupt_agb_contracts():
+    from pipeline.insurer_contracts import match_by_agb
+    locations = pd.DataFrame([
+        {"location_key": "22220087-3543AZ", "organisatie_agb": "22220087",
+         "organisatie_naam": "Heelkunde Instituut Nederland", "locatie_naam": "Heelkunde Instituut Nederland, Utrecht",
+         "postcode": "3543AZ", "plaats": "Utrecht"},
+    ])
+    entries = pd.DataFrame([
+        {"name": "St. Antonius Ziekenhuis, loc. Utrecht", "agb": "06010620", "postcode": "3543AZ",
+         "city": "Utrecht", "status": "in_onderhandeling", "omzetplafond": False},
+    ])
+    matched = match_by_agb(entries, locations)
+    assert pd.isna(matched["location_key"].iloc[0])
+    assert pd.isna(matched["organisatie_agb"].iloc[0])
+
+
+def test_subbrand_inherits_main_brand_and_location_specialty_override():
+    from pipeline.score import contract_for, load_policies, policy_overview
+    near = pd.DataFrame([
+        {"organisatie_agb": "22220815", "location_key": "22220815-5384VT", "quality_verdict": "boven_gemiddeld"},
+        {"organisatie_agb": "06010618", "location_key": "06010618-3582KE", "quality_verdict": "boven_gemiddeld"},
+    ])
+    contracts = pd.DataFrame([
+        # Location-specific VGZ row where general clinic is negotiating, but Orthopedie is explicitly NOT contracted
+        {"organisatie_agb": "22220815", "location_key": "22220815-5384VT", "concern": "VGZ", "label": "VGZ",
+         "status": "in_onderhandeling", "status_orthopedie": "geen_contract", "peildatum": "2026-11-26", "origin": "verzekeraar"},
+        # Main-brand Zilveren Kruis row inherited by FBTO Basis Plus (natura), but NOT by FBTO Basis (budget)
+        {"organisatie_agb": "06010618", "location_key": None, "concern": "Achmea", "label": "Zilveren Kruis",
+         "status": "gecontracteerd", "status_orthopedie": None, "peildatum": "2026-11-26", "origin": "verzekeraar"},
+    ])
+    hit = contract_for(contracts, "22220815", "VGZ", "Univé", location_key="22220815-5384VT", procedure_id="heup")
+    assert hit["status"] == "geen_contract" and hit["inherited_from"] == "VGZ"
+
+    policies = load_policies(2027)
+    # VinkVink must be natura (75%), never combinatie; IZA Eigen Keuze (177.45) > IZA Ruime Keuze (170.15)
+    by_name = policies.set_index("polis")
+    assert by_name.loc["VinkVink Basisverzekering", "polis_type"] == "natura"
+    assert float(by_name.loc["IZA Eigen Keuze", "premie_per_maand"]) > float(by_name.loc["IZA Ruime Keuze", "premie_per_maand"])
+
+    fbto = policies[policies["label"] == "FBTO"]
+    overview = policy_overview(near, contracts, fbto, procedure_id="heup").set_index("polis")
+    assert overview.loc["Basis Plus", "volledig"] == 1  # sub-brand natura inherits Zilveren Kruis contract
+    assert overview.loc["Basis", "volledig"] == 0       # budget policy stays conservative
+
+
+def test_swapped_premiums_rejected_by_proximity_check():
+    from scrapers.verify_premiums import amount_text, find_amounts
+    text = "Premies 2027: IZA Ruime Keuze € 170,15 per maand. IZA Eigen Keuze € 177,45 per maand."
+    swapped = {"IZA Ruime Keuze": amount_text(177.45), "IZA Eigen Keuze": amount_text(170.15)}
+    correct = {"IZA Ruime Keuze": amount_text(170.15), "IZA Eigen Keuze": amount_text(177.45)}
+    assert find_amounts(text, swapped) == set()
+    assert find_amounts(text, correct) == {"IZA Ruime Keuze", "IZA Eigen Keuze"}
+
+
+def test_v_and_x_contrast_table_reads_x_as_no_contract():
+    table = [["Verzekeraar", "Status 2027"], ["VGZ", "V"], ["CZ", "X"]]
+    got = {r["concern"]: r["status"] for r in contracts_parse.parse_tables([table])}
+    assert got == {"VGZ": "gecontracteerd", "CZ": "geen_contract"}
+
+
+def test_nza_exact_postcode_wins_over_satellite_clinic():
+    from pipeline.score import latest_waits
+    waits = pd.DataFrame([
+        # Satellite clinic (1813SB) linked to Alkmaar main hospital key (1815JD) has shorter wait, must NOT win
+        {"procedure_id": "staar", "location_key": "06010702-1815JD", "postcode": "1815JD",
+         "weeks": 11.0, "wait_type": "behandeling", "peildatum": "2026-11-10", "insufficient": False},
+        {"procedure_id": "staar", "location_key": "06010702-1815JD", "postcode": "1813SB",
+         "weeks": 2.0, "wait_type": "behandeling", "peildatum": "2026-11-10", "insufficient": False},
+    ])
+    out = latest_waits("staar", waits).set_index("location_key")
+    assert out.loc["06010702-1815JD", "weeks"] == 11.0

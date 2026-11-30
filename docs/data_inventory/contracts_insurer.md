@@ -2,9 +2,9 @@
 
 ## cz_zorgvinder
 
-496 locaties in de zorgzoeker, 208 gekoppeld aan onze locaties, 153 organisaties met een status.
+496 locaties in de zorgzoeker, 210 gekoppeld aan onze locaties, 154 organisaties met een status.
 
-Status per organisatie: gecontracteerd 65, vergoed_als_contract 48, in_onderhandeling 40
+Status per organisatie: gecontracteerd 64, vergoed_als_contract 48, in_onderhandeling 42
 
 Niet gekoppeld (eerste 40):
 
@@ -31,12 +31,14 @@ Niet gekoppeld (eerste 40):
 - Rivas Locatie Lingepolikliniek, Lingesteynplantsoen 3, Leerdam (gecontracteerd)
 - Meander Medisch Centrum Locatie Bunschoten, Chopinstraat 2d, Bunschoten-Spakenburg (vergoed_als_contract)
 - Polikliniek Schoonhoven, Oranjeplaats 21g, Schoonhoven (vergoed_als_contract)
+- het Jeroen Pit Huis Zorg Bv, Meibergdreef 91, Amsterdam (gecontracteerd)
 - OLVG, locatie Spuistraat, Spuistraat 239, Amsterdam (gecontracteerd)
-- Medisch Centrum Jan van Goyen (OLVG), loc. de Lairessestraat, De Lairessestraat 99, Amsterdam (gecontracteerd)
+- Esthetisch Centrum Jan van Goyen (OLVG), loc. Concertgebouwplein, Concertgebouwplein 11, Amsterdam (gecontracteerd)
 - Medisch Centrum Jan van Goyen (OLVG), loc. Emmastraat, Emmastraat 42, Amsterdam (gecontracteerd)
 - Obesitas Centrum Amsterdam, loc. OLVG West, Jan Tooropstraat 164, Amsterdam (gecontracteerd)
 - OLVG, locatie West, Jan Tooropstraat 164, Amsterdam (gecontracteerd)
 - Medisch Centrum Jan van Goyen (OLVG), loc. Het Slotervaart, Louwesweg 6, Amsterdam (gecontracteerd)
+- OLVG, locatie IJburg, IJburglaan 727, Amsterdam (gecontracteerd)
 - Tergooi, buitenpolikliniek Weesp, Korte Muiderweg 2A, Weesp (vergoed_als_contract)
 - Ziekenhuis Amstelland, loc. Gezondheidscentrum de Waterlinie, Koningin Máximalaan 30, Uithoorn (vergoed_als_contract)
 - Waterland Ziekenhuis, Waterlandlaan 250, Purmerend (vergoed_als_contract)
@@ -46,14 +48,12 @@ Niet gekoppeld (eerste 40):
 - Spaarne Gasthuis (Hoofddorp), Spaarnepoort 1, Hoofddorp (gecontracteerd)
 - Spaarne Gasthuis Locatie Noord, Vondelweg 999, Haarlem (gecontracteerd)
 - Spaarne Gasthuis, dialysecentrum Velsen-Noord, Wijkerstraatweg 160, Velsen-Noord (gecontracteerd)
-- Spaarne Gasthuis (Nieuw-Vennep), Lucas Bolsstraat 10, Nieuw-Vennep (gecontracteerd)
-- Ikazia Ziekenhuis, loc. Haringvliet, Haringvliet 72, Rotterdam (vergoed_als_contract)
 
 ## vgz_zorgzoeker
 
-876 locaties in de zorgzoeker, 329 gekoppeld aan onze locaties, 171 organisaties met een status.
+876 locaties in de zorgzoeker, 277 gekoppeld aan onze locaties, 170 organisaties met een status.
 
-Status per organisatie: in_onderhandeling 145, gecontracteerd 26
+Status per organisatie: in_onderhandeling 140, gecontracteerd 30
 
 Niet gekoppeld (eerste 40):
 
@@ -73,9 +73,11 @@ Niet gekoppeld (eerste 40):
 - Stichting Oogkliniek Heuvelrug, Huis Ter Heideweg 42, Zeist (in_onderhandeling)
 - Ceulen Klinieken, loc. Utrecht, Grauwaartsingel 476, Utrecht (in_onderhandeling)
 - Het Expertisecentrum - Dr. Brinkmann Kliniek, loc. Nieuwegein, Edisonbaan 22, Nieuwegein (gecontracteerd)
+- St. Antonius Ziekenhuis, loc. Utrecht, Soestwetering 1, Utrecht (in_onderhandeling)
 - Bergman Clinics, loc. Bilthoven, Professor Bronkhorstlaan 10, Bilthoven (in_onderhandeling)
 - Nederlands Astmacentrum Davos, Transferteam, Professor Bronkhorstlaan 10, Bilthoven (in_onderhandeling)
 - Proctos Kliniek, loc. Bilthoven, Professor Bronkhorstlaan 10, Bilthoven (in_onderhandeling)
+- UMC Utrecht, loc. Alexander Monro Ziekenhuis, Professor Bronkhorstlaan 10, Bilthoven (in_onderhandeling)
 - Nederlandse Obesitas Kliniek, loc. Nieuwegein, Zoomstede 17, Nieuwegein (in_onderhandeling)
 - TopzorgGroep Nieuwegein, Lierseschans 10, Nieuwegein (in_onderhandeling)
 - St. Antonius Ziekenhuis, spatadercentrum De Meern, Van Lawick van Pabstlaan 12, De Meern (in_onderhandeling)
@@ -83,6 +85,7 @@ Niet gekoppeld (eerste 40):
 - MKA Kliniek, loc. Utrecht, Nieuwe Vaart 1, Vleuten (in_onderhandeling)
 - Militair Revalidatiecentrum Aardenburg, Korte Molenweg 3, Doorn (gecontracteerd)
 - Diakonessenhuis, loc. Doorn, Bergweg 2, Doorn (in_onderhandeling)
+- Velthuis kliniek, loc. Hilversum, Marathon 6, Hilversum (in_onderhandeling)
 - Xpert Clinics | Oogzorg, loc. Hilversum, Marathon 2, Hilversum (in_onderhandeling)
 - Ziekenhuis Rivierenland, loc. Barbara polikliniek, Elisabethdreef 4, Culemborg (in_onderhandeling)
 - Meander Medisch Centrum, loc. Baarn, Molenweg 2, Baarn (in_onderhandeling)
@@ -94,15 +97,12 @@ Niet gekoppeld (eerste 40):
 - St. Antonius Ziekenhuis, loc. spatadercentrum Woerden, Polanerbaan 2, Woerden (in_onderhandeling)
 - St. Antonius Ziekenhuis, loc. Woerden, Polanerbaan 2, Woerden (in_onderhandeling)
 - Meander Medisch Centrum, loc. Leusden, De Mulderij 2, Leusden (in_onderhandeling)
-- Xpert Clinics, loc. Amersfoort, De Brand 20, Amersfoort (in_onderhandeling)
-- Tergooi, loc. buitenpolikliniek Blaricum, Rijksstraatweg 3, Blaricum (in_onderhandeling)
-- TopzorgGroep Amersfoort, Disselplein 4, Amersfoort (in_onderhandeling)
 
 ## menzis_zorgvinder
 
-1025 locaties in de zorgzoeker, 345 gekoppeld aan onze locaties, 168 organisaties met een status.
+1025 locaties in de zorgzoeker, 269 gekoppeld aan onze locaties, 168 organisaties met een status.
 
-Status per organisatie: in_onderhandeling 115, vergoed_als_contract 34, gecontracteerd 19
+Status per organisatie: in_onderhandeling 96, vergoed_als_contract 38, gecontracteerd 34
 
 Niet gekoppeld (eerste 40):
 
@@ -130,6 +130,7 @@ Niet gekoppeld (eerste 40):
 - Ceulen Klinieken, loc. Utrecht, Grauwaartsingel 476, Utrecht (gecontracteerd)
 - Het Expertisecentrum - Chirurgisch Expertisecentrum, loc. Nieuwegein, Edisonbaan 22, Nieuwegein (in_onderhandeling)
 - Het Expertisecentrum - Dr. Brinkmann Kliniek, loc. Nieuwegein, Edisonbaan 22, Nieuwegein (in_onderhandeling)
+- St. Antonius Ziekenhuis, loc. Utrecht, Soestwetering 1, Utrecht (in_onderhandeling)
 - Nederlandse Obesitas Kliniek, loc. Nieuwegein, Zoomstede 17, Nieuwegein (in_onderhandeling)
 - PoliDirect, loc. Nieuwegein, Weverstedehof 6, Nieuwegein (in_onderhandeling)
 - OCA Zorg (TopzorgGroep), loc. Nieuwegein, Nevelgaarde 58, Nieuwegein (in_onderhandeling)
@@ -137,6 +138,7 @@ Niet gekoppeld (eerste 40):
 - MKA Kliniek, loc. Utrecht, Nieuwe Vaart 1, Vleuten (gecontracteerd)
 - Stichting Telezorg/ Hartis, Herenweg 43, Breukeleveen (vergoed_als_contract)
 - Diakonessenhuis, loc. Doorn, Zonnehuis 2, Doorn (vergoed_als_contract)
+- Velthuis kliniek, loc. Hilversum, Marathon 6, Hilversum (in_onderhandeling)
 - Xpert Clinics | Oogzorg, loc. Hilversum, Marathon 2, Hilversum (in_onderhandeling)
 - Merem behandelcentra, Soestdijkerstraatweg 129, Hilversum (in_onderhandeling)
 - Merem, loc. Hilversum, Soestdijkerstraatweg 129, Hilversum (in_onderhandeling)
@@ -144,17 +146,17 @@ Niet gekoppeld (eerste 40):
 - Specialistisch Behandelcentrum Zandheuvelweg (SBZ), Nieuwenoordlaan 12, Baarn (in_onderhandeling)
 - Eurocept Clinics, loc. Amersfoort, Maatweg 3, Amersfoort (in_onderhandeling)
 - Andros Blaascentrum (onderdeel van Xpert Clinics), loc. Baarn, Hermesweg 15, Baarn (in_onderhandeling)
-- Andros Clinics (onderdeel van Xpert Clinics), loc. Baarn, Hermesweg 15, Baarn (in_onderhandeling)
-- Meander Medisch Centrum, loc. Baarn, Baarnsche dijk 8, Baarn (vergoed_als_contract)
 
 ## zk_zorgzoeker
 
-297 locaties in de zorgzoeker, 120 gekoppeld aan onze locaties, 84 organisaties met een status.
+297 locaties in de zorgzoeker, 109 gekoppeld aan onze locaties, 77 organisaties met een status.
 
-Status per organisatie: in_onderhandeling 67, gecontracteerd 17
+Status per organisatie: in_onderhandeling 61, gecontracteerd 16
 
 Niet gekoppeld (eerste 40):
 
+- Universitair Medisch Centrum Groningen (UMCG), HANZEPLN 1, Groningen (gecontracteerd)
+- Universitair Medisch Centrum Groningen (UMCG), loc. Beatrix Kinderziekenhuis, HANZEPLN 1, Groningen (gecontracteerd)
 - UMCG Protonentherapiecentrum (GPTC), VRYDEMALN 15, Groningen (gecontracteerd)
 - Universitair Medisch Centrum Groningen (UMCG), loc. Beatrixoord, DILGTWG 5, Haren Gn (gecontracteerd)
 - Ommelander Ziekenhuis Groningen, loc. servicepunt Delfzijl, SCHOOLSTR 7, Delfzijl (gecontracteerd)
@@ -172,6 +174,7 @@ Niet gekoppeld (eerste 40):
 - Frisius MC, loc. Lemmer, V RYGERSMAPK 1, Lemmer (in_onderhandeling)
 - Frisius MC, loc. Harlingen, ACHLUMERDK 2, Harlingen (in_onderhandeling)
 - Saxenburgh, loc. polikliniek Ommen, CHEVALLERAUSTR 4, Ommen (in_onderhandeling)
+- Antonius Ziekenhuis, loc. Emmeloord, URKERWG 4, Emmeloord (in_onderhandeling)
 - Saxenburgh, loc. polikliniek Westerhaar, HOOFDWG 132C, Westerhaar-Vriezenveense (in_onderhandeling)
 - Isala, loc. polikliniek Kampen, ENGELENBERGPLNTS 7, Kampen (in_onderhandeling)
 - Deventer Ziekenhuis, loc. polikliniek Raalte, VRIESWYK 6, Raalte (in_onderhandeling)
@@ -185,14 +188,11 @@ Niet gekoppeld (eerste 40):
 - STICHTING ZIEKENHUISGROEP TWENTE, GEERDINKSWG 141, Hengelo Ov (in_onderhandeling)
 - Ziekenhuis Groep Twente (ZGT), loc. buitenpolikliniek Nocepta, GEERDINKSWG 141, Hengelo Ov (in_onderhandeling)
 - Ziekenhuis Groep Twente (ZGT), loc. Hengelo, GEERDINKSWG 141, Hengelo Ov (in_onderhandeling)
+- St Jansdal, loc. Lelystad (voorheen MC Zuiderzee), ZIEKENHUISWG 100, Lelystad (in_onderhandeling)
 - Salland kliniek, N BOLKESTEINLN 75, Deventer (in_onderhandeling)
 - Noordwest Ziekenhuisgroep, loc. Dialysecentrum Texel, T HOF 20, Oosterend Nh (in_onderhandeling)
 - Medisch Spectrum Twente (MST), loc. Haaksbergen, WIEDENBROEKSNGL 4, Haaksbergen (in_onderhandeling)
 - Gelre ziekenhuizen, loc. polikliniek Lochem, ZWIEPSEWG 105, Lochem (in_onderhandeling)
 - Amsterdam UMC, loc. Hoorn (Radiotherapie Dijklander Ziekenhuis) (voorheen VUmc), MAELSONSTR 3, Hoorn Nh (in_onderhandeling)
 - Noordwest Ziekenhuisgroep, loc. polikliniek Texel, PONTWG 106, Den Burg (in_onderhandeling)
-- Gelre Focuskliniek, DEN ELTERWG 77, Zutphen (in_onderhandeling)
-- Gelre Ziekenhuizen, loc. Zutphen, DEN ELTERWG 77, Zutphen (in_onderhandeling)
-- Streekziekenhuis Koningin Beatrix (SKB), loc. polikliniek Eibergen, J W HAGEMANSTR 46-2, Eibergen (gecontracteerd)
-- Noordwest Ziekenhuisgroep, loc. Den Helder, HUISDUINERWG 3, Den Helder (in_onderhandeling)
 

@@ -63,14 +63,16 @@ def build_report() -> str:
         lines.append("")
 
     lines += ["## Contracten", ""]
+    insurer_orgs = _read(PROCESSED / "contracts_insurer.csv")
+    insurer_locs = _read(PROCESSED / "contracts_insurer_locations.csv")
     manual_agb = set(manual["agb_code"].dropna())
     known_agb = set(locations["organisatie_agb"].dropna()) if not locations.empty else set()
-    lines += [f"- ziekenhuizen in `hospitals.csv` met AGB die ook in Zorginzicht staat: "
+    lines += [f"- zorgzoekers verzekeraars (directe hoofdbron): {len(insurer_orgs):,} organisatie-rijen, "
+              f"{len(insurer_locs):,} locatie-rijen",
+              f"- ziekenhuizen in `hospitals.csv` met AGB die ook in Zorginzicht staat: "
               f"{pct(len(manual_agb & known_agb), len(manual_agb))}"]
-    if known_agb - manual_agb:
-        lines.append(f"- organisaties in Zorginzicht zonder contractbron in `hospitals.csv`: {len(known_agb - manual_agb):,}")
-    lines += [f"- contractkandidaten (nog te controleren): {len(candidates):,}",
-              f"- gecontroleerde contracten: {len(checked):,}", ""]
+    lines += [f"- contractkandidaten uit ziekenhuispagina's (alleen ter controle, niet live): {len(candidates):,}",
+              f"- handmatig gecontroleerde contracten (`contracts.csv`): {len(checked):,}", ""]
 
     lines += ["## Wachttijden (NZa)", ""]
     if waits.empty:

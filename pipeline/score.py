@@ -16,7 +16,10 @@ from pipeline.quality import compare, hospital_verdict, with_catalogue
 from pipeline.reference import MANUAL, PROCESSED, hospitals, indicator_catalogue, labels, locations
 
 # vrije_keuze: restitutie policy, reimbursed up to market rate everywhere, but not a contract
-ACCESS_ORDER = ["gecontracteerd", "gecontracteerd_met_plafond", "vergoed_als_contract", "vrije_keuze", "in_onderhandeling", "geen_contract", "onbekend"]
+ACCESS_ORDER = [
+    "gecontracteerd", "gecontracteerd_met_plafond", "vergoed_als_contract", "vrije_keuze",
+    "plafond_bereikt", "in_onderhandeling", "geen_contract", "onbekend",
+]
 POLICY_KEY = ["concern", "label", "polis"]
 
 _MONTH_NAMES = ["januari", "februari", "maart", "april", "mei", "juni", "juli", "augustus",
@@ -24,6 +27,12 @@ _MONTH_NAMES = ["januari", "februari", "maart", "april", "mei", "juni", "juli", 
 _MONTHS = {m: i for i, m in enumerate(_MONTH_NAMES, start=1)}
 _MONTHS.update({m[:3]: i for m, i in _MONTHS.copy().items()})
 _MONTHS.update({"mrt": 3, "sept": 9})
+
+
+def _main_brands() -> dict[str, str]:
+    from pipeline.reference import scope
+    sc = scope()
+    return dict(zip(sc["concern"], sc["label"])) if not sc.empty else {}
 
 
 def to_date(value: object) -> pd.Timestamp:
@@ -145,53 +154,109 @@ def load_policies(year: int = 2027, in_scope: bool = True) -> pd.DataFrame:
     return policies
 
 
-def load_contracts(year: int = 2027, include_candidates: bool = True) -> pd.DataFrame:
-    """Contracts for `year`: rows checked by hand (data/manual/contracts.csv) first; for other
-    organisation × concern × label combinations, rows read automatically from the hospital's own
-    publication (data/processed/contracts_candidates.csv). Column `checked` tells them apart."""
+def _format_agb(val: object) -> str:
+    text = str(val).strip()
+    return text.zfill(8) if text.isdigit() and len(text) <= 8 else text
+
+
+def load_contracts(year: int = 2027, include_candidates: bool = False, include_insurer: bool = True) -> pd.DataFrame:
+    """Contracts for `year`: hand-checked rows (data/manual/contracts.csv) first, then official
+    insurer care finders (contracts_insurer_locations.csv + contracts_insurer.csv). Unreviewed
+    hospital webpage candidates (contracts_candidates.csv) are excluded by default (`include_candidates=False`)."""
     checked = attach_organisation(_read(MANUAL / "contracts.csv"))
     if not checked.empty:
-        checked = checked[pd.to_numeric(checked["year"], errors="coerce") == year].assign(checked=True)
-    if not include_candidates:
-        return checked
+        checked = checked[pd.to_numeric(checked["year"], errors="coerce") == year].assign(checked=True, origin="handmatig")
+        if "location_key" not in checked:
+            checked["location_key"] = None
     result = checked
-    # the insurer's own care finder first (it decides what it reimburses), then the hospital's publication
-    for name, origin in (("contracts_insurer.csv", "verzekeraar"), ("contracts_candidates.csv", "ziekenhuis")):
+    sources: list[tuple[str, str]] = []
+    if include_insurer:
+        sources += [("contracts_insurer_locations.csv", "verzekeraar"), ("contracts_insurer.csv", "verzekeraar")]
+    if include_candidates:
+        sources.append(("contracts_candidates.csv", "ziekenhuis"))
+    for name, origin in sources:
         auto = _read(PROCESSED / name)
         if auto.empty or "organisatie_agb" not in auto:
             continue
         auto = auto[(pd.to_numeric(auto["year"], errors="coerce") == year) & auto["organisatie_agb"].notna()
                     & (auto["status"] != "onbekend")].assign(checked=False, origin=origin)
-        auto["organisatie_agb"] = auto["organisatie_agb"].astype(str).str.zfill(8)
+        auto["organisatie_agb"] = auto["organisatie_agb"].map(_format_agb)
+        if "location_key" not in auto:
+            auto["location_key"] = None
         if not result.empty:
-            done = set(zip(result["organisatie_agb"], result["concern"], result["label"].fillna("")))
-            auto = auto[[k not in done for k in zip(auto["organisatie_agb"], auto["concern"], auto["label"].fillna(""))]]
+            done = set(zip(result["organisatie_agb"], result["location_key"].fillna(""),
+                           result["concern"], result["label"].fillna("")))
+            keep = [k not in done for k in zip(auto["organisatie_agb"], auto["location_key"].fillna(""),
+                                               auto["concern"], auto["label"].fillna(""))]
+            auto = auto[keep]
         result = pd.concat([result, auto], ignore_index=True) if not result.empty else auto.reset_index(drop=True)
     return result
 
 
-def contract_key(organisatie_agb: object, location_key: object) -> str:
+def contract_key(organisatie_agb: object, location_key: object = None) -> str:
     """Contracts are per organisation AGB; for a placeholder AGB (00000000, shared by unrelated
     clinics) per location instead."""
     from pipeline.insurer_contracts import valid_agb
-    return str(organisatie_agb) if valid_agb(organisatie_agb) else str(location_key)
+    if valid_agb(organisatie_agb):
+        return str(organisatie_agb).zfill(8)
+    if location_key is not None and not pd.isna(location_key) and str(location_key).strip():
+        return str(location_key)
+    return str(organisatie_agb)
 
 
-def contract_for(contracts: pd.DataFrame, organisatie_agb: str, concern: str, label: str) -> dict | None:
-    """Most specific contract row: the label's own rows first, else concern-wide rows (label empty).
+def _apply_specialty_status(row: dict, procedure_id: str | None) -> dict:
+    if not procedure_id:
+        return row
+    spec_col = "status_orthopedie" if procedure_id in ("heup", "knie") else "status_oogheelkunde" if procedure_id == "staar" else None
+    spec_val = row.get(spec_col) if spec_col else None
+    if isinstance(spec_val, str) and spec_val.strip() and spec_val != "onbekend":
+        out = dict(row)
+        out["status"] = spec_val.strip()
+        return out
+    return row
 
-    A label-specific row always wins over a concern-wide one, because labels can have their own
-    contract terms (e.g. budget labels). Within that level the latest peildatum wins (history).
-    """
+
+def contract_for(contracts: pd.DataFrame, organisatie_agb: str, concern: str, label: str,
+                 location_key: str | None = None, procedure_id: str | None = None) -> dict | None:
+    """Most specific contract row:
+      1. Exact `location_key` row (when present) before organisation-wide `organisatie_agb` row;
+      2. Within that scope: the brand's own `label` -> concern-wide (`label` empty) -> the group's
+         main brand from `scope.csv` (marking `inherited_from = main_brand`).
+      3. Within that level: latest `peildatum` wins, and specialty-specific status overrides general clinic status."""
     if contracts.empty:
         return None
-    rows = contracts[(contracts["organisatie_agb"] == organisatie_agb) & (contracts["concern"] == concern)]
-    own = rows[rows["label"] == label]
-    concern_wide = rows[rows["label"].isna() | (rows["label"] == "")]
-    for candidate in (own, concern_wide):
-        if not candidate.empty:
-            order = candidate["peildatum"].map(to_date)
-            return candidate.loc[order.sort_values(na_position="first").index[-1]].to_dict()
+    by_concern = contracts[contracts["concern"] == concern]
+    if by_concern.empty:
+        return None
+    main_brand = _main_brands().get(concern)
+    has_loc_col = "location_key" in by_concern.columns
+
+    scopes = []
+    if location_key and has_loc_col:
+        loc_rows = by_concern[by_concern["location_key"] == location_key]
+        if not loc_rows.empty:
+            scopes.append(loc_rows)
+    org_rows = by_concern[by_concern["organisatie_agb"] == organisatie_agb]
+    if has_loc_col:
+        org_wide = org_rows[org_rows["location_key"].isna() | (org_rows["location_key"] == "")]
+        if not org_wide.empty:
+            scopes.append(org_wide)
+        elif location_key is None and not org_rows.empty:
+            scopes.append(org_rows)
+    elif not org_rows.empty:
+        scopes.append(org_rows)
+
+    for rows in scopes:
+        own = rows[rows["label"] == label]
+        concern_wide = rows[rows["label"].isna() | (rows["label"] == "")]
+        group_main = rows[rows["label"] == main_brand] if main_brand and main_brand != label else pd.DataFrame()
+        for candidate, inherited in ((own, None), (concern_wide, None), (group_main, main_brand)):
+            if not candidate.empty:
+                order = candidate["peildatum"].map(to_date)
+                chosen = candidate.loc[order.sort_values(na_position="first").index[-1]].to_dict()
+                if inherited:
+                    chosen["inherited_from"] = inherited
+                return _apply_specialty_status(chosen, procedure_id)
     return None
 
 
@@ -208,7 +273,8 @@ def access_status(policy: dict, contract: dict | None) -> str:
 
 def latest_waits(procedure_id: str, waits: pd.DataFrame | None = None) -> pd.DataFrame:
     """Waiting time in weeks per location: latest peildatum; per location the treatment wait
-    ('behandeling') is preferred when that location reports one."""
+    ('behandeling') beats outpatient ('polikliniek'), exact postcode match beats PC4/organisation
+    fallback (so satellite clinics never overwrite the main hospital), and remaining ties use median."""
     columns = ["location_key", "weeks", "wait_type", "peildatum"]
     waits = _read(PROCESSED / "waiting_times.csv") if waits is None else waits
     if waits.empty or "location_key" not in waits:
@@ -218,15 +284,40 @@ def latest_waits(procedure_id: str, waits: pd.DataFrame | None = None) -> pd.Dat
         sub = sub[~sub["insufficient"].astype(str).str.lower().isin(["true", "1"])]
     if sub.empty:
         return pd.DataFrame(columns=columns)
-    sub = sub[pd.to_numeric(sub["weeks"], errors="coerce").notna()]
+    sub["weeks"] = pd.to_numeric(sub["weeks"], errors="coerce")
+    sub = sub[sub["weeks"].notna()].copy()
+    if sub.empty:
+        return pd.DataFrame(columns=columns)
     wait_type = sub["wait_type"] if "wait_type" in sub else pd.Series("", index=sub.index)
     sub["is_treatment"] = wait_type.fillna("").astype(str).str.contains("behandel", case=False)
     sub["date"] = sub["peildatum"].map(to_date) if "peildatum" in sub else pd.NaT
-    # latest peildatum per location first, then prefer the treatment wait within it
+    if "peildatum" not in sub:
+        sub["peildatum"] = None
     latest = sub.groupby("location_key")["date"].transform("max")
-    sub = sub[(sub["date"] == latest) | latest.isna()]
-    sub = sub.sort_values(["location_key", "is_treatment"])
-    return sub.groupby("location_key").tail(1)[columns].reset_index(drop=True)
+    sub = sub[(sub["date"] == latest) | latest.isna()].copy()
+
+    loc_pc = sub["location_key"].astype(str).map(lambda k: k.partition("-")[2].upper())
+    nza_pc = (sub["postcode"].fillna("").astype(str).str.replace(" ", "", regex=False).str.upper()
+              if "postcode" in sub else pd.Series("", index=sub.index))
+    sub["exact_pc"] = (nza_pc != "") & (nza_pc == loc_pc)
+    sub["exact_pc4"] = (nza_pc != "") & (nza_pc.str[:4] == loc_pc.str[:4])
+
+    out_rows = []
+    for loc_key, g in sub.groupby("location_key", sort=False):
+        ranked = g.sort_values(["is_treatment", "exact_pc", "exact_pc4"])
+        top = ranked.iloc[-1]
+        ties = ranked[
+            (ranked["is_treatment"] == top["is_treatment"])
+            & (ranked["exact_pc"] == top["exact_pc"])
+            & (ranked["exact_pc4"] == top["exact_pc4"])
+        ]
+        out_rows.append({
+            "location_key": loc_key,
+            "weeks": round(float(ties["weeks"].median()), 1),
+            "wait_type": top["wait_type"],
+            "peildatum": top["peildatum"],
+        })
+    return pd.DataFrame(out_rows, columns=columns)
 
 
 def quality_by_location(procedure_id: str, quality: pd.DataFrame | None = None) -> pd.DataFrame:
@@ -249,7 +340,7 @@ def overview(lat: float, lon: float, procedure_id: str, radius_km: float = 25, y
     """Return (per-policy summary, per-policy × hospital detail). Both carry a unique `naam` column.
 
     Linkage: locations by location_key (organisation AGB + postcode); quality and waiting times
-    per location; contracts per organisation (AGB), because hospitals contract as one organisation."""
+    per location; contracts per location when available, else per organisation (AGB)."""
     precomputed = None
     if con is not None and hospital_table is None and quality is None:
         from pipeline.db_queries import has_quality_data, locations_for_procedure, quality_latest
@@ -270,7 +361,11 @@ def overview(lat: float, lon: float, procedure_id: str, radius_km: float = 25, y
     detail_rows = []
     for policy in policies.to_dict("records"):
         for hosp in near.to_dict("records"):
-            contract = contract_for(contracts, hosp.get("organisatie_agb"), policy["concern"], policy["label"]) or {}
+            ck = contract_key(hosp.get("organisatie_agb"), hosp.get("location_key"))
+            contract = contract_for(
+                contracts, ck, policy["concern"], policy["label"],
+                location_key=hosp.get("location_key"), procedure_id=procedure_id,
+            ) or {}
             detail_rows.append({
                 "naam": policy_name(policy), "concern": policy["concern"], "label": policy["label"], "polis": policy["polis"],
                 "location_key": hosp["location_key"],
@@ -289,7 +384,7 @@ def overview(lat: float, lon: float, procedure_id: str, radius_km: float = 25, y
 
     def summarise(group: pd.DataFrame) -> pd.Series:
         access = group["access"]
-        reachable = access.isin(["gecontracteerd", "gecontracteerd_met_plafond", "vrije_keuze"])
+        reachable = access.isin(["gecontracteerd", "gecontracteerd_met_plafond", "vergoed_als_contract", "vrije_keuze"])
         waits_ok = group.loc[reachable, "wait_weeks"].dropna()
         quality = group.loc[reachable, "quality"]
         return pd.Series({
@@ -321,20 +416,22 @@ INSURER_STATUSES = ["gecontracteerd", "in_onderhandeling", "geen_contract", "onb
 
 
 def insurer_overview(near: pd.DataFrame, contracts: pd.DataFrame, concerns: list[str],
-                     verdict_col: str = "quality_verdict") -> pd.DataFrame:
+                     verdict_col: str = "quality_verdict", procedure_id: str | None = None) -> pd.DataFrame:
     """Per insurer (concern): how many of the better-than-average hospitals in reach it has contracted,
-    is negotiating with, has no contract with, or whose status we do not know (yet).
-
-    `near` has one row per hospital location with organisatie_agb and a verdict column. The status
-    used is the concern's own label (e.g. 'VGZ') or a concern-wide row; a ceiling counts as contracted."""
+    is negotiating with, has no contract with, or whose status we do not know (yet)."""
     better = near[near[verdict_col] == "boven_gemiddeld"]
+    main_brands = _main_brands()
     rows = []
+    loc_keys = better["location_key"] if "location_key" in better else pd.Series([None] * len(better), index=better.index)
+    pairs = [(contract_key(a, k), k) for a, k in zip(better["organisatie_agb"], loc_keys)]
     for concern in concerns:
         counts = dict.fromkeys(INSURER_STATUSES, 0)
-        keys = [contract_key(a, k) for a, k in zip(better["organisatie_agb"], better.get("location_key", better["organisatie_agb"]))]
-        for agb in keys:
-            status = (contract_for(contracts, agb, concern, concern) or {}).get("status", "onbekend") \
+        brand = main_brands.get(concern, concern)
+        for agb, lk in pairs:
+            status = (contract_for(contracts, agb, concern, brand, location_key=lk, procedure_id=procedure_id) or {}).get("status", "onbekend") \
                 if not contracts.empty else "onbekend"
+            if status in ("gecontracteerd_met_plafond", "vergoed_als_contract"):
+                status = "gecontracteerd"
             counts[status if status in counts else "onbekend"] += 1
         rows.append({"concern": concern, "betere_ziekenhuizen": len(better), **counts})
     out = pd.DataFrame(rows)
@@ -343,19 +440,21 @@ def insurer_overview(near: pd.DataFrame, contracts: pd.DataFrame, concerns: list
 
 
 def policy_overview(near: pd.DataFrame, contracts: pd.DataFrame, policies: pd.DataFrame,
-                    verdict_col: str = "quality_verdict") -> pd.DataFrame:
+                    verdict_col: str = "quality_verdict", procedure_id: str | None = None) -> pd.DataFrame:
     """Per policy: of the better-than-average hospitals in reach, how many are reimbursed in full
     because of a contract (or 'reimbursed as contracted' while talks go on), how many only because
     the policy pays non-contracted care in full ('vrij', up to the usual market rate), how many
     partly (known lower percentage) and how many are unknown. Sorted on reimbursed, then premium."""
     better = near[near[verdict_col] == "boven_gemiddeld"]
+    loc_keys = better["location_key"] if "location_key" in better else pd.Series([None] * len(better), index=better.index)
+    pairs = [(contract_key(a, k), k) for a, k in zip(better["organisatie_agb"], loc_keys)]
     rows = []
     for pol in policies.to_dict("records"):
         pct = pd.to_numeric(pol.get("vergoeding_niet_gecontracteerd_pct"), errors="coerce")
         full = free = part = unknown = 0
-        keys = [contract_key(a, k) for a, k in zip(better["organisatie_agb"], better.get("location_key", better["organisatie_agb"]))]
-        for agb in keys:
-            row = (contract_for(contracts, agb, pol["concern"], pol["label"]) or {}) if not contracts.empty else {}
+        for agb, lk in pairs:
+            row = (contract_for(contracts, agb, pol["concern"], pol["label"], location_key=lk, procedure_id=procedure_id) or {}) \
+                if not contracts.empty else {}
             status = row.get("status")
             if status == "in_onderhandeling" and row.get("origin") != "verzekeraar":
                 status = None  # a hospital's 'in talks' does not say what the insurer pays meanwhile
@@ -363,9 +462,9 @@ def policy_overview(near: pd.DataFrame, contracts: pd.DataFrame, policies: pd.Da
                 status = None  # finders show the regular policy; budget policies often contract fewer hospitals
             if status in ("gecontracteerd", "gecontracteerd_met_plafond", "vergoed_als_contract"):
                 full += 1
-            elif pd.notna(pct) and pct >= 100:
+            elif pd.notna(pct) and pct >= 100 and status != "plafond_bereikt":
                 free += 1
-            elif status in ("geen_contract", "in_onderhandeling") and (
+            elif status in ("geen_contract", "in_onderhandeling", "plafond_bereikt") and (
                     pd.notna(pct) or (row.get("origin") == "verzekeraar" and str(pol.get("polis_type")) == "natura")):
                 part += 1  # the insurer itself says 'een deel niet vergoed'; on a natura policy that holds without the %
             else:

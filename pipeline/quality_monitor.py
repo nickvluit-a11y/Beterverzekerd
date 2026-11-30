@@ -102,20 +102,22 @@ def build_report(con: duckdb.DuckDBPyConnection) -> str:
     years = [int(y) for (y,) in con.execute("SELECT DISTINCT verslagjaar FROM quality_location ORDER BY 1").fetchall()]
     lines = ["# Kwaliteitsmonitor", "",
              "Automatisch gemaakt door `pipeline/quality_monitor.py` uit de openbare kwaliteitsdata van Zorginzicht. "
-             "Een ziekenhuis is alleen 'boven' of 'onder' gemiddeld als het verschil groter is dan de gebruikelijke "
-             "spreiding tussen ziekenhuizen (95%-interval met correctie voor overdispersie). Geen ranglijst: kleine "
-             "aantallen en verschillen in patiëntengroepen maken die misleidend.", "",
-             "**Let op patiëntenmix.** Alleen het revisiepercentage is gecorrigeerd voor patiëntkenmerken. "
-             "Academische en topklinische centra behandelen vaker complexe patiënten en kunnen daardoor op "
-             "ongecorrigeerde indicatoren (zoals PROM-verbetering en infecties) lager uitkomen zonder slechtere zorg. "
-             "Zelfstandige klinieken behandelen juist vaker gezondere patiënten.", ""]
+             "Een ziekenhuis heet 'onder gemiddeld' pas bij 95%-zekerheid na correctie voor spreiding tussen "
+             "ziekenhuizen (overdispersie) en toeval bij kleine aantallen; voor 'boven gemiddeld' geldt een "
+             "80%-drempel met dezelfde correcties. Geen ranglijst: kleine aantallen en verschillen in "
+             "patiëntengroepen maken een exacte volgorde misleidend.", "",
+             "**Let op patiëntenmix.** Bij heup- en knieprothesen zijn het revisiepercentage én de 12-maands "
+             "PROM-verschilscores in de LROI gecorrigeerd voor patiëntkenmerken (zoals leeftijd, geslacht, ASA en BMI), "
+             "maar postoperatieve wondinfecties en staarindicatoren zijn ongecorrigeerd. Academische en topklinische "
+             "centra behandelen vaker complexere patiënten of ogen met bijkomende aandoeningen; zelfstandige klinieken "
+             "behandelen vaker patiënten met minder bijkomende risico's.", ""]
     if not years:
         return "\n".join(lines + ["Nog geen kwaliteitsdata.", ""])
     recent = years[-3:]
     for proc, name in PROCEDURE_NAMES.items():
         lines += [f"## {name}", "", "### Landelijk niveau per indicator", "",
-                  "(percentages voor uitkomsten; gemiddelde verbetering in punten voor PROMs; mediaan van ziekenhuizen "
-                  "voor gecorrigeerde en gepubliceerde scores)", ""]
+                  "(landelijk percentage voor tellingen; ziekenhuismediaan voor gecorrigeerde revisies en "
+                  "12-maands PROM-verbetering)", ""]
         lines += _table(national_trend(con, proc))
         lines += ["### Aantal ziekenhuislocaties per oordeel", ""] + _table(verdict_counts(con, proc))
         traj = trajectories(con, proc)

@@ -104,6 +104,43 @@ def postcode(value: object) -> str | None:
     return pc if re.fullmatch(r"\d{4}[A-Z]{2}", pc) else None
 
 
+# Known Zorginzicht submission typos verified against official insurer care finders, NZa & PDOK:
+#   06130401 Spectrum Oogziekenhuis Almelo (Twentheplein 5): 7907GZ -> 7607GZ
+#   22220012 Bergman Clinics Ogen Doetinchem (Vlijtstraat 50): 7006BN -> 7005BN
+#   06010304 Treant Zorggroep Hoogeveen (Dr. G.H. Amshoffweg 1): 9709AA -> 7909AA
+POSTCODE_FIXES: dict[tuple[str, str], str] = {
+    ("06130401", "7907GZ"): "7607GZ",
+    ("22220012", "7006BN"): "7005BN",
+    ("06010304", "9709AA"): "7909AA",
+}
+
+
+def heal_postcodes(df: pd.DataFrame) -> pd.DataFrame:
+    """Repair Excel drag-autofill sequences (e.g. 6825MH..6830MH across indicator rows of one clinic)
+    and known single-digit submission typos, then recompute location_key."""
+    if df.empty or "postcode" not in df:
+        return df
+    out = df.copy()
+    group_cols = [c for c in ("organisatie_agb", "locatie_naam", "huisnummer", "plaats") if c in out.columns]
+    if len(group_cols) == 4:
+        valid = out["postcode"].dropna()
+        if not valid.empty:
+            for _, g in out[out["postcode"].notna()].groupby(group_cols, dropna=False):
+                pcs = sorted(set(g["postcode"]))
+                if len(pcs) < 3:
+                    continue
+                letters = {pc[4:] for pc in pcs if len(pc) == 6}
+                nums = sorted(int(pc[:4]) for pc in pcs if len(pc) == 6 and pc[:4].isdigit())
+                # Consecutive 4-digit numbers with identical 2-letter suffix = Excel drag-autofill bug
+                if len(letters) == 1 and len(nums) == len(pcs) and nums[-1] - nums[0] == len(nums) - 1:
+                    out.loc[g.index, "postcode"] = pcs[0]
+    if "organisatie_agb" in out.columns:
+        fixed = [POSTCODE_FIXES.get((a, p), p) for a, p in zip(out["organisatie_agb"], out["postcode"])]
+        out["postcode"] = pd.Series(fixed, index=out.index)
+        out["location_key"] = out["organisatie_agb"].fillna("?") + "-" + out["postcode"].fillna("")
+    return out
+
+
 def prepare(df: pd.DataFrame, source: str) -> pd.DataFrame:
     df = df.copy()
     for col in ("organisatie_agb", "locatie_agb"):
@@ -149,6 +186,7 @@ def load(source_dir: Path) -> pd.DataFrame:
 
 def build(all_rows: pd.DataFrame) -> tuple[pd.DataFrame, pd.DataFrame, pd.DataFrame]:
     """(locations, indicator catalogue, measurements for our procedures)."""
+    all_rows = heal_postcodes(all_rows)
     locations = (all_rows.sort_values("verslagjaar")
                  .groupby("location_key", dropna=False).agg(
                      {**{f: "last" for f in LOCATION_FIELDS if f != "location_key"},

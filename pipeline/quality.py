@@ -38,8 +38,10 @@ from pipeline.reference import MANUAL
 Z = 1.96  # 95%: confidence intervals shown to users
 # Asymmetric evidence thresholds (owner's choice): a positive signal needs less certainty than
 # calling a named hospital worse, because a wrong 'slechter' does more harm.
-Z_BETTER = 1.2816  # 80% two-sided
-Z_WORSE = 1.96     # 95% two-sided
+Z_BETTER = 1.2816  # 80% two-sided (10% one-sided tail)
+Z_WORSE = 1.96     # 95% two-sided (2.5% one-sided tail)
+ALPHA_BETTER = 0.10
+ALPHA_WORSE = 0.025
 VERDICTS = ["boven_gemiddeld", "gemiddeld", "gemengd", "onder_gemiddeld", "geen_data"]
 MIN_UNITS_FOR_TAU = 10      # hospitals needed to estimate the between-hospital variance
 MIN_PROM_RESPONSE = 50.0    # % pre-operative PROM response needed to judge PROM results
@@ -102,13 +104,44 @@ def wilson(numerator: float, denominator: float, z: float = Z) -> tuple[float, f
     return max(0.0, centre - half), min(1.0, centre + half)
 
 
+def _binom_cdf_le(k: int, n: int, p: float) -> float:
+    """Exact P(X <= k) for X ~ Binomial(n, p), computed in log-space to avoid overflow."""
+    if p <= 0.0:
+        return 1.0
+    if p >= 1.0:
+        return 1.0 if k >= n else 0.0
+    if k < 0:
+        return 0.0
+    if k >= n:
+        return 1.0
+    lp, lq, lg_n = math.log(p), math.log1p(-p), math.lgamma(n + 1)
+    terms = [lg_n - math.lgamma(i + 1) - math.lgamma(n - i + 1) + i * lp + (n - i) * lq for i in range(k + 1)]
+    peak = max(terms)
+    return min(1.0, math.exp(peak) * sum(math.exp(t - peak) for t in terms))
+
+
+def _binom_sf_ge(k: int, n: int, p: float) -> float:
+    """Exact P(X >= k) for X ~ Binomial(n, p)."""
+    return 1.0 if k <= 0 else max(0.0, 1.0 - _binom_cdf_le(k - 1, n, p))
+
+
+def _winsor_variance_factor(winsor: float) -> float:
+    """E[clip(Z, -c, c)^2] under Z ~ N(0, 1) so winsorised z-scores stay unbiased for phi = 1."""
+    if winsor <= 0:
+        return 1.0
+    from statistics import NormalDist
+    c = NormalDist().inv_cdf(1.0 - winsor)
+    return math.erf(c / math.sqrt(2.0)) - math.sqrt(2.0 / math.pi) * c * math.exp(-0.5 * c * c) + 2.0 * c * c * winsor
+
+
 def funnel_verdicts(y: pd.Series, se: pd.Series, reference: float, direction: str | None,
                     winsor: float = 0.1) -> pd.Series:
     """'beter' / 'slechter' / 'gemiddeld' with overdispersion correction (Spiegelhalter 2005).
 
     Hospitals always differ somewhat beyond chance (registration, case mix). That between-hospital
-    variance tau² is estimated from winsorised z-scores (DerSimonian-Laird) and added to each
-    hospital's own sampling variance, so a verdict needs a difference larger than the usual spread.
+    variance tau² is estimated from winsorised z-scores (DerSimonian-Laird, rescaled for the normal
+    truncation moment) and added to each hospital's own sampling variance, so a verdict needs a
+    difference larger than the usual spread.
     """
     out = pd.Series(None, index=y.index, dtype="object")
     ok = y.notna() & se.notna() & (se > 0)
@@ -118,9 +151,9 @@ def funnel_verdicts(y: pd.Series, se: pd.Series, reference: float, direction: st
     z = (y - reference) / se
     n = len(z)
     if n >= MIN_UNITS_FOR_TAU:
-        z = z.clip(z.quantile(winsor), z.quantile(1 - winsor))
+        z_win = z.clip(z.quantile(winsor), z.quantile(1 - winsor))
         w = 1 / se ** 2
-        phi = float((z ** 2).mean())
+        phi = float((z_win ** 2).mean()) / _winsor_variance_factor(winsor)
         tau2 = max(0.0, (n * phi - (n - 1)) / (w.sum() - (w ** 2).sum() / w.sum()))
     else:
         tau2 = 0.0  # the spread between hospitals cannot be estimated from a handful
@@ -161,10 +194,27 @@ def _compare_ratios(df: pd.DataFrame, keys: list[str]) -> pd.DataFrame:
             df.loc[idx, "national_rate"] = np.nan
             continue
         rows = group[ratio[idx]]
-        p0 = rows["national_rate"].iloc[0] if not rows.empty else np.nan
-        y = np.arcsin(np.sqrt(rows["rate"]))
-        se = 1 / (2 * np.sqrt(rows["den"]))
-        df.loc[rows.index, "verdict"] = funnel_verdicts(y, se, np.arcsin(np.sqrt(p0)), rows["direction"].iloc[0])
+        p0 = float(rows["national_rate"].iloc[0]) if not rows.empty else math.nan
+        direction = rows["direction"].iloc[0]
+        # Anscombe (1948) continuity-corrected arcsine transform prevents 0/N rare-event distortion
+        y = np.arcsin(np.sqrt((rows["num"] + 0.375) / (rows["den"] + 0.75)))
+        se = 1 / (2 * np.sqrt(rows["den"] + 0.5))
+        verdicts = funnel_verdicts(y, se, math.asin(math.sqrt(p0)), direction)
+        # Exact binomial tail guard: never call a rare count 'beter' or 'slechter' when pure chance
+        # under p0 exceeds the one-sided tail (e.g. 0/94 infections at 0.74% has P(X=0)=50%).
+        higher_is_better = direction == "higher_better"
+        for row_idx, k_val, n_val in zip(rows.index, rows["num"], rows["den"]):
+            v = verdicts.get(row_idx)
+            if v not in ("beter", "slechter") or pd.isna(p0):
+                continue
+            k_int, n_int = int(round(float(k_val))), int(round(float(n_val)))
+            if (v == "beter" and higher_is_better) or (v == "slechter" and not higher_is_better):
+                tail_p = _binom_sf_ge(k_int, n_int, p0)
+            else:
+                tail_p = _binom_cdf_le(k_int, n_int, p0)
+            if tail_p > (ALPHA_BETTER if v == "beter" else ALPHA_WORSE):
+                verdicts.loc[row_idx] = "gemiddeld"
+        df.loc[rows.index, "verdict"] = verdicts
     return df
 
 
@@ -274,8 +324,7 @@ def _compare_intervals(df: pd.DataFrame) -> pd.DataFrame:
         usable = group[problem.isna()]
         half = (usable["upper"] - usable["lower"]) / (2 * Z)
         if kind == "revision":
-            w = 1 / half[half > 0] ** 2
-            reference = float((usable.loc[w.index, "point"] * w).sum() / w.sum()) if len(w) else np.nan
+            reference = float(usable["point"].median()) if not usable.empty else math.nan
             direction = "lower_better"
         elif kind == "prom12":
             reference = usable["point"].median()
@@ -421,6 +470,9 @@ def domain_highlights(rows: pd.DataFrame) -> list[tuple[str, str]]:
             for d, _, better, worse in DOMAINS if verdicts.get(d) in ("beter", "slechter")]
 
 
+_CATARACT_VOLUME_CODES = {"INID004969", "INID011518", "INID011519", "INID023587"}
+
+
 def hospital_verdict(compared: pd.DataFrame, procedure_id: str) -> pd.DataFrame:
     """Per location (latest verslagjaar in `compared`): domain counts and one summary verdict.
 
@@ -442,6 +494,13 @@ def hospital_verdict(compared: pd.DataFrame, procedure_id: str) -> pd.DataFrame:
                    "onder_gemiddeld" if slechter else "gemiddeld" if gemiddeld else "geen_data")
         volume_rows = group[group["direction"] == "volume"]
         volume = _num(volume_rows["value"]).max() if not volume_rows.empty else math.nan
+        if pd.isna(volume) and "denominator" in group:
+            # Cataract has no separate volume row; INID004969 / outcome denominators give annual operations
+            cat_rows = group[group["indicator_code"].isin(_CATARACT_VOLUME_CODES)] if "indicator_code" in group else pd.DataFrame()
+            if cat_rows.empty and procedure_id == "staar":
+                cat_rows = group[group["direction"].isin(["higher_better", "lower_better"])]
+            if not cat_rows.empty:
+                volume = _num(cat_rows["denominator"]).max()
         rows.append({"location_key": location_key, "quality_verdict": verdict, "n_beter": beter,
                      "n_slechter": slechter, "n_gemiddeld": gemiddeld,
                      "verslagjaar": int(group["year"].max()) if group["year"].notna().any() else None,
