@@ -4,3 +4,8 @@ data/*.duckdb
 data/*.duckdb.wal
 __pycache__
 .pytest_cache
+.agents/
+tests/
+PROJECT.md
+TEST_INFRA.md
+TEST_READY.md
