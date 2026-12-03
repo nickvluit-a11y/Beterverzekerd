@@ -1,5 +1,5 @@
 source: https://www.olvg.nl/uw-bezoek-aan-olvg/wachttijden
-fetched: 2026-11-30
+fetched: 2026-12-03
 
 Wachttijden per specialisatie en locatie | OLVG | OLVG
 Uw bezoek aan OLVG
@@ -17,8 +17,8 @@ Op deze pagina ziet u een overzicht van de actuele wachttijd per specialisme en 
 Voor de polikliniek is de toegangstijd de wachttijd tussen uw verwijzing en afspraak. Het gaat hier om een indicatie voor een normale afspraak. Deze tijd hangt van een paar dingen af, zoals specialisme, ernst van de klacht en beschikbaarheid van de agenda. In veel gevallen bekijkt de specialist uw verwijzing om te bepalen wanneer u een arts moet zien. Dit wordt ook wel de triage genoemd.
 Spoed heeft uiteraard altijd voorrang.
 Op Zorgkaart Nederland vindt u een overzicht van wachttijden voor andere ziekenhuizen of klinieken in Nederland.
-November 2026
-Onderstaande wachttijden zijn op 4 november 2026 bijgewerkt.
+December 2026
+Onderstaande wachttijden zijn op 1 december 2026 bijgewerkt.
 Toegangstijden polikliniek
 Toegangstijden speciale polikliniekafspraken
 Wachttijden ingrepen
@@ -44,19 +44,19 @@ b) Gastro-enterologie
 -
 40 dagen
 Dermatologie
-40 dagen
+45 dagen
 -
-40 dagen
+50 dagen
 Geriatrie
 32 dagen
 -
 30 dagen
 Gynaecologie
-125 dagen
+200 dagen
 -
 100 dagen
 a) fertiliteit
-100 dagen
+150 dagen
 -
 100 dagen
 b) Incontinentie voor de vrouw
@@ -64,41 +64,41 @@ b) Incontinentie voor de vrouw
 -
 100 dagen
 Interne Geneeskunde
-56 dagen
-84 dagen
-56 dagen
+77 dagen
+77 dagen
+49 dagen
 a) Endocrinologie
-84 dagen
+77 dagen
+-
+77 dagen
+b) Nefrologie
+56 dagen
 -
 56 dagen
-b) Nefrologie
-84 dagen
--
-42 dagen
 c) Vasculair
-21 dagen
+28 dagen
 -
-21 dagen
+28 dagen
 Keel, Neus- en Oorheelkunde
 41 dagen
 50 dagen
 50 dagen
 Kindergeneeskunde
-35 dagen
--
-34 dagen
-a) Cardiologie
-60 dagen
+45 dagen
 -
 73 dagen
+a) Cardiologie
+45 dagen
+-
+120 dagen
 b) Reumatologie
-56 dagen
+55 dagen
 -
-28 dagen
+120 dagen
 c) Nefrologie
-35 dagen
+45 dagen
 -
-34 dagen
+73 dagen
 Longgeneeskunde
 21 dagen
 -
@@ -108,29 +108,29 @@ Maag- Darm- Leverziekten
 214 dagen
 214 dagen
 Mondziekten, Kaak- en aangezichtschirurgie
-57 dagen
+56 dagen
 -
-50 dagen
+47 dagen
 Neurologie
 220 dagen
 220 dagen
 220 dagen
 Oogheelkunde
-225 dagen
-225 dagen
-225 dagen
+255 dagen
+255 dagen
+255 dagen
 a) Cataract
-65 dagen
+40 dagen
 225 dagen
-65 dagen
+40 dagen
 Orthopedie
 10 dagen
 -
 40 dagen
 Pijncentrum
-85 dagen
+87 dagen
 -
-86 dagen
+87 dagen
 Plastische Chirurgie
 13 dagen
 -
@@ -140,9 +140,9 @@ Psychiatrie, somatische co-morbiditeit
 -
 85 dagen
 Reumatologie
-98 dagen
+77 dagen
 -
-91 dagen
+77 dagen
 Revalidatie
 20 dagen
 -
@@ -207,11 +207,11 @@ Locatie Oost
 Locatie West
 Dotterbehandeling (PCI)
 Hartcentrum
-22 dagen
+14 dagen
 -
 Hartkatheterisatie (CAG)
 Hartcentrum
-22 dagen
+14 dagen
 -
 Ablatie
 Hartcentrum
@@ -219,7 +219,7 @@ Hartcentrum
 -
 Devices (pacemaker, ICD)
 Hartcentrum
-21 dagen
+14 dagen
 -
 TAVI-behandeling
 Hartcentrum
@@ -268,31 +268,31 @@ Orthopedie
 Hernia
 Orthopedie
 -
-90 dagen
+30 dagen
 Hernia
 Neurochirurgie
 -
-60 dagen
+45 dagen
 Spondylodese operatie
 Orthopedie
 -
-120 dagen
+60 dagen
 Spondylodese operatie
 Neurochirurgie
 -
 90 dagen
 Triggerfingerrelease
 Plastische Chirurgie
-14 dagen
-14 dagen
+9 dagen
+9 dagen
 Operatieve borstreconstructie
 Plastische Chirurgie
 z.s.m.
 z.s.m.
 Dupuytren
 Plastische Chirurgie
-14 dagen
-14 dagen
+25 dagen
+25 dagen
 Sterilisatie vrouw
 Gynaecologie
 -
@@ -303,19 +303,19 @@ Gynaecologie
 180 dagen
 Neus- en/of keelamandelen kind
 Keel-, Neus- en Oorheelkunde
-30 dagen
-30 dagen
+50 dagen
+80 dagen
 Neus- en/of keelamandelen volwassene
 Keel-, Neus- en Oorheelkunde
-240 dagen
-240 dagen
+270 dagen
+270 dagen
 Trommelvliesbuisjes
 Keel-, Neus- en Oorheelkunde
 30 dagen
 30 dagen
 Staaroperatie
 Oogheelkunde
-25 dagen
+35 dagen
 -
 Percutane niersteenverwijdering
 Urologie
@@ -323,11 +323,11 @@ Urologie
 -
 Operatieve behandeling bij vergrote prostaat
 Urologie
-200 dagen
+180 dagen
 -
 Operatieve behandeling prostaatcarcinoom
 Urologie
-30 dagen
+20 dagen
 -
 Wachttijd te lang?
 Wanneer u de wachttijd te lang vindt, kunt u altijd contact met ons opnemen, of uw zorgverzekeraar vragen om wachtlijstbemiddeling. Uw zorgverzekeraar kan u hierin ondersteunen, zodat u mogelijk sneller geholpen kunt worden. De maximaal aanvaardbare wachttijd die door zorgaanbieders en zorgverzekeraars gezamenlijk is overeengekomen (de Treeknorm) bedraagt voor de toegang tot de polikliniek en diagnostiek 4 weken. Voor behandeling is de maximaal aanvaardbare wachttijd 7 weken.

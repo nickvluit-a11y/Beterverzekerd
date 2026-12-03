@@ -1,5 +1,5 @@
 source: https://www.franciscus.nl/wachttijden
-fetched: 2026-11-30
+fetched: 2026-12-03
 
 Wachttijden | Franciscus
 Overslaan en naar de inhoud gaan
@@ -8,7 +8,7 @@ U heeft van uw huisarts of behandelend specialist een verwijzing gekregen voor e
 Wanneer u de wachttijd te lang vindt, kunt u altijd contact met ons opnemen, of uw zorgverzekeraar vragen om wachtlijstbemiddeling. Uw zorgverzekeraar kan u hierin ondersteunen, zodat u mogelijk sneller geholpen kunt worden. Zorgaanbieders en zorgverzekeraars zijn maximaal aanvaardbare wachttijden (Treeknormen) overeengekomen. Voor een intakegesprek is dit 4 weken vanaf uw eerste contact met de zorgaanbieder en voor de start van een behandeling 7 weken vanaf het intakegesprek.
 Spoed
 Wachttijden gelden niet voor spoedpatiënten. Uw huisarts kan bij medische noodzaak contact opnemen met het ziekenhuis voor een kortere wachttijd.
-Laatste wijziging: 23-11-2026
+Laatste wijziging: 30-11-2026
 Poliklinieken
 Borstkliniek
 Eerste afspraak
@@ -21,50 +21,50 @@ Eerste afspraak
 Locatie
 Wachttijd
 Gasthuis
-59 dagen
+63 dagen
 Vlietland
-66 dagen
+63 dagen
 Berkel
 65 dagen
 Maassluis
 63 dagen
 Willemsplein
-59 dagen
+Langer dan 90 dagen
 Chirurgie
 Eerste afspraak
 Locatie
 Wachttijd
 Gasthuis
-10 dagen
+9 dagen
 Vlietland
-Langer dan 90 dagen
+38 dagen
 Dermatologie
 Eerste afspraak
 Locatie
 Wachttijd
 Gasthuis
-3 dagen
+21 dagen
 Berkel
-18 dagen
+22 dagen
 Eerste afspraak verdachte plekjes
 Locatie
 Wachttijd
 Gasthuis
-15 dagen
+21 dagen
 Berkel
-25 dagen
+39 dagen
 Geriatrie
 Eerste afspraak
 Locatie
 Wachttijd
 Gasthuis
-13 dagen
+7 dagen
 Vlietland
-10 dagen
+8 dagen
 Berkel
-30 dagen
+23 dagen
 Maassluis
-49 dagen
+44 dagen
 Gynaecologie
 Eerste afspraak
 Locatie
@@ -72,39 +72,39 @@ Wachttijd
 Gasthuis
 65 dagen
 Vlietland
-67 dagen
+65 dagen
 Berkel
-49 dagen
+50 dagen
 Maassluis
-56 dagen
+55 dagen
 Eerste afspraak Bekkenbodemcentrum
 Locatie
 Wachttijd
 Gasthuis
-20 dagen
+45 dagen
 Vlietland
-15 dagen
+45 dagen
 Interne Geneeskunde
 Eerste afspraak
 Locatie
 Wachttijd
 Gasthuis
-Langer dan 90 dagen
+71 dagen
 Vlietland
-87 dagen
+64 dagen
 Berkel
 59 dagen
 Maassluis
-98 dagen
+91 dagen
 Eerste afspraak Nefrologie
 Locatie
 Wachttijd
 Gasthuis
-77 dagen
+35 dagen
 Vlietland
-70 dagen
+66 dagen
 Berkel
-59 dagen
+Langer dan 90 dagen
 Kaakchirurgie
 Eerste afspraak
 Locatie
@@ -120,23 +120,23 @@ Wachttijd
 Gasthuis
 7 dagen
 Vlietland
-8 dagen
+11 dagen
 Berkel
-7 dagen
+2 dagen
 Maassluis
 7 dagen
 Willemsplein
-7 dagen
+4 dagen
 Kindergeneeskunde
 Eerste afspraak
 Locatie
 Wachttijd
 Gasthuis
-43 dagen
+50 dagen
 Vlietland
-25 dagen
+7 dagen
 Berkel
-49 dagen
+51 dagen
 Maassluis
 Langer dan 90 dagen
 Longgeneeskunde
@@ -144,15 +144,15 @@ Eerste afspraak
 Locatie
 Wachttijd
 Gasthuis
-16 dagen
+7 dagen
 Vlietland
-4 dagen
+18 dagen
 Berkel
 Langer dan 90 dagen
 Maassluis
-15 dagen
+8 dagen
 Willemsplein
-14 dagen
+7 dagen
 Maag-, Darm- & Leverziekten
 Eerste afspraak
 Locatie
@@ -168,9 +168,9 @@ Eerste afspraak
 Locatie
 Wachttijd
 Gasthuis
-9 dagen
+10 dagen
 Vlietland
-65 dagen
+58 dagen
 Neurologie
 Eerste afspraak
 Locatie
@@ -194,21 +194,21 @@ Eerste afspraak Slaapcentrum
 Locatie
 Wachttijd
 Willemsplein
-78 dagen
+81 dagen
 Obesitas Centrum
 Eerste afspraak
 Locatie
 Wachttijd
 Gasthuis
-21 dagen
+7 dagen
 Oogheelkunde
 Eerste afspraak
 Locatie
 Wachttijd
 Gasthuis
-24 dagen
+31 dagen
 Vlietland
-25 dagen
+36 dagen
 Eerste afspraak Kinderen tot 10 jaar
 Locatie
 Wachttijd
@@ -223,78 +223,78 @@ Eerste afspraak Elleboog
 Locatie
 Wachttijd
 Gasthuis
-15 dagen
+36 dagen
 Vlietland
-29 dagen
+28 dagen
 Maassluis
-17 dagen
+38 dagen
 Eerste afspraak Enkel-/voetgewricht
 Locatie
 Wachttijd
 Gasthuis
-51 dagen
+58 dagen
 Vlietland
-22 dagen
+29 dagen
 Berkel
-25 dagen
+39 dagen
 Eerste afspraak Heup-/bekkengewricht
 Locatie
 Wachttijd
 Gasthuis
-25 dagen
+35 dagen
 Vlietland
-17 dagen
+16 dagen
 Berkel
-44 dagen
+37 dagen
 Maassluis
-15 dagen
+36 dagen
 Eerste afspraak Knie < 50 jaar
 Locatie
 Wachttijd
 Gasthuis
-25 dagen
+35 dagen
 Vlietland
-23 dagen
+29 dagen
 Berkel
-25 dagen
+37 dagen
 Maassluis
 Langer dan 90 dagen
 Eerste afspraak Knie > 50 jaar
 Locatie
 Wachttijd
 Gasthuis
-25 dagen
+38 dagen
 Vlietland
-23 dagen
+29 dagen
 Berkel
-25 dagen
+37 dagen
 Maassluis
-15 dagen
+36 dagen
 Eerste afspraak Pols-/handgewricht
 Locatie
 Wachttijd
 Gasthuis
-9 dagen
+16 dagen
 Vlietland
-7 dagen
+14 dagen
 Eerste afspraak Schouder
 Locatie
 Wachttijd
 Gasthuis
-42 dagen
+Langer dan 90 dagen
 Vlietland
-81 dagen
+63 dagen
 Maassluis
-51 dagen
+Langer dan 90 dagen
 Eerste afspraak Voorvoet
 Locatie
 Wachttijd
 Gasthuis
-14 dagen
+35 dagen
 Vlietland
 15 dagen
 Berkel
-25 dagen
+39 dagen
 Pijnbestrijding
 Eerste afspraak
 Locatie
@@ -308,21 +308,21 @@ Eerste afspraak
 Locatie
 Wachttijd
 Gasthuis
-4 dagen
+6 dagen
 Vlietland
-24 dagen
+16 dagen
 Reumatologie
 Eerste afspraak
 Locatie
 Wachttijd
 Gasthuis
-14 dagen
+15 dagen
 Vlietland
-11 dagen
+15 dagen
 Berkel
-18 dagen
+39 dagen
 Maassluis
-45 dagen
+38 dagen
 Rotterdams Duizeligheidscentrum
 Eerste afspraak
 Locatie
@@ -334,24 +334,29 @@ Eerste afspraak
 Locatie
 Wachttijd
 Willemsplein
-17 dagen
+22 dagen
 Urologie
 Eerste afspraak Bekkenbodemcentrum
 Locatie
 Wachttijd
 Gasthuis
-45 dagen
+50 dagen
 Vlietland
 Langer dan 90 dagen
+Eerste afspraak Niertumorcentrum
+Locatie
+Wachttijd
+Vlietland
+20 dagen
 Eerste afspraak polikliniek urologie
 Locatie
 Wachttijd
 Gasthuis
-99 dagen
+55 dagen
 Vlietland
-49 dagen
+55 dagen
 Berkel
-Langer dan 90 dagen
+36 dagen
 Willemsplein
 Langer dan 90 dagen
 Eerste afspraak Prostaatcentrum
@@ -371,9 +376,9 @@ Behandeling spataderen
 Locatie
 Wachttijd
 Gasthuis
-35 dagen
+38 dagen
 Vlietland
-25 dagen
+23 dagen
 Maagverkleining bij overgewicht
 Locatie
 Wachttijd
@@ -383,30 +388,27 @@ Operatie liesbreuk
 Locatie
 Wachttijd
 Gasthuis
-47 dagen
+61 dagen
 Vlietland
-72 dagen
-Operatie navelbreuk
-Locatie
-Wachttijd
-Vlietland
-60 dagen
+75 dagen
 Operatieve behandeling goedaardige aandoeningen van/rondom de anus (heelkunde)
 Locatie
 Wachttijd
 Gasthuis
-Langer dan 90 dagen
+82 dagen
 Verwijderen galblaas
 Locatie
 Wachttijd
+Gasthuis
+49 dagen
 Vlietland
-52 dagen
+45 dagen
 Dermatologie
 Bypass-operatie als zelfstandige verrichting (cardiopulmonale chirurgie)
 Locatie
 Wachttijd
 Gasthuis
-27 dagen
+26 dagen
 Gynaecologie
 Geïsoleerde/ op zichzelf staande baarmoederverwijdering (gynaecologie)
 Locatie
@@ -422,40 +424,35 @@ IVF/ICSI-behandeling
 Locatie
 Wachttijd
 Gasthuis
-45 dagen
-Operatie bij urineverlies en/of verzakking
-Locatie
-Wachttijd
-Vlietland
-Langer dan 90 dagen
+47 dagen
 Keel, Neus en Oorheelkunde (KNO)
 Operatie aan neustussenschot
 Locatie
 Wachttijd
 Vlietland
-81 dagen
+87 dagen
 Plaatsen buisjes in oren
 Locatie
 Wachttijd
 Vlietland
-36 dagen
+42 dagen
 Verwijderen amandelen en/of neuspoliepen
 Locatie
 Wachttijd
 Vlietland
-67 dagen
+64 dagen
 Neurochirurgie
 Operatieve behandeling hernia nuclei pulposi/kanaalstenose (orthopedie, neurochirurgie)
 Locatie
 Wachttijd
 Gasthuis
-61 dagen
+63 dagen
 Oogheelkunde
 Initiële staaroperatie (oogheelkunde)
 Locatie
 Wachttijd
 Gasthuis
-49 dagen
+48 dagen
 Orthopedie
 Heupprothese
 Locatie
@@ -476,7 +473,7 @@ Operatie meniscus en/of kniebanden
 Locatie
 Wachttijd
 Vlietland
-88 dagen
+50 dagen
 Plastische Chirurgie
 Operatie bij triggerfinger
 Locatie
@@ -489,13 +486,13 @@ Operatie carpaal tunnel syndroom
 Locatie
 Wachttijd
 Vlietland
-56 dagen
+53 dagen
 Urologie
 Besnijdenis
 Locatie
 Wachttijd
 Gasthuis
-48 dagen
+43 dagen
 Operatie bij vergrote prostaat
 Locatie
 Wachttijd
@@ -512,41 +509,43 @@ Verwijderen niersteen
 Locatie
 Wachttijd
 Gasthuis
-69 dagen
+66 dagen
 Onderzoeken
 Botdichtheidsmeting (DEXA)
 Locatie
 Wachttijd
 Vlietland
-16 dagen
+9 dagen
 Colonoscopie
 Locatie
 Wachttijd
 Gasthuis
 26 dagen
 Vlietland
-40 dagen
+14 dagen
 CT-scan
 Locatie
 Wachttijd
 Gasthuis
-Langer dan 90 dagen
+51 dagen
 Vlietland
-8 dagen
+13 dagen
 Doppler
 Locatie
 Wachttijd
 Gasthuis
-11 dagen
+14 dagen
 Vlietland
-2 dagen
+3 dagen
 Echografie
 Locatie
 Wachttijd
 Gasthuis
-16 dagen
-Berkel
+20 dagen
+Vlietland
 14 dagen
+Berkel
+13 dagen
 Fundusfoto
 Locatie
 Wachttijd
@@ -556,9 +555,9 @@ Gastroscopie
 Locatie
 Wachttijd
 Gasthuis
-16 dagen
+20 dagen
 Vlietland
-3 dagen
+15 dagen
 Gynaecologische echo
 Locatie
 Wachttijd
@@ -572,30 +571,30 @@ Longfunctie onderzoek
 Locatie
 Wachttijd
 Gasthuis
-14 dagen
+8 dagen
 Vlietland
-21 dagen
+23 dagen
 Mammografie
 Locatie
 Wachttijd
 Gasthuis
 Langer dan 90 dagen
 Vlietland
-28 dagen
+38 dagen
 MRI-scan
 Locatie
 Wachttijd
 Gasthuis
-24 dagen
+21 dagen
 Vlietland
-25 dagen
+38 dagen
 Röntgenfoto
 Locatie
 Wachttijd
 Gasthuis
-3 dagen
+2 dagen
 Vlietland
-3 dagen
+2 dagen
 Berkel
 1 dagen
 Maassluis

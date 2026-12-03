@@ -1,8 +1,8 @@
 source: https://www.ghz.nl/wachttijden/
-fetched: 2026-11-30
+fetched: 2026-12-03
 
 Wachttijden - Het Groene Hart Ziekenhuis
-Lees hier alle actuele informatie over de overstap naar ons nieuwe elektronisch patiëntendossier HiX.
+Vanwege de recente overstap op ons nieuwe elektronisch patiëntendossier (HiX) zijn de wachttijden aan de telefoon en in ons ziekenhuis op dit moment langer dan je van ons gewend bent.
 Sluit de melding
 sluiten
 Wachttijden

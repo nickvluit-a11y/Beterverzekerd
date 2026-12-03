@@ -1,4 +1,4 @@
 source: https://www.spaarnegasthuis.nl/wachttijden
-fetched: 2026-11-30
+fetched: 2026-12-03
 
 Wachttijden | Spaarne Gasthuis

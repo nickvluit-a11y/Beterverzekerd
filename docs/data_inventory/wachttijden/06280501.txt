@@ -1,5 +1,5 @@
 source: https://www.maartenskliniek.nl/orthopedie/wachttijden-orthopedie/
-fetched: 2026-11-30
+fetched: 2026-12-03
 
 Wachttijden orthopedie | Maartenskliniek
 Naar hoofdinhoud
@@ -79,8 +79,8 @@ Beoordeling voor RealHealth pijnmanagementprogramma
 **** Definitieve toegangstijd wordt bepaald door triage en kan afwijken van de getoonde toegangstijd.
 Wachttijd voor operatie
 Hieronder vindt u de gemiddelde wachttijden voor een operatie. U wordt op de wachtlijst geplaatst nadat zowel de behandelend arts als de anesthesioloog (preoperatieve screening) toestemming hebben gegeven.
+U ontvangt binnen 5 werkdagen nadat u op de wachtlijst bent geplaatst een mail van de OK-planning over het verdere proces.
 Operaties vinden plaats op de locaties Nijmegen en Boxmeer. Op basis van het type ingreep en locatie kan een schatting gemaakt worden van de wachttijd tot operatie.
-Ongeveer 4 weken voor de operatie hoort u de exacte operatiedatum.
 Scrollable table
 Boxmeer
 Nijmegen

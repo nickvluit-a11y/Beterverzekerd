@@ -4,6 +4,7 @@ Kosten en verzekering | Amphia Ziekenhuis
 Oh nee, IE...
 We zien dat je Internet Explorer gebruikt, een oude en onveilige browser. Daardoor kunnen we je niet de mooie website voorschotelen die we zouden willen.
 Je bent van harte welkom in elke andere browser zoals bijvoorbeeld Chrome , Firefox of Microsoft Edge . Wij wachten hier wel, tot zo!
+Venster sluiten
 Helpt u mee amphia.nl te verbeteren?
 Hartelijk dank voor uw bezoek. Wij horen graag wat u van onze website vindt, zodat we de website kunnen blijven verbeteren.
 Het invullen van de korte vragenlijst duurt slechts 1 minuut .
@@ -69,6 +70,7 @@ U vind een prijslijst op de pagina van afdeling Sportgeneeskunde .
 Wilt u meer weten over een afspraak bij Amphia?
 Terug naar Uw afspraak
 Terug naar Uw afspraak
+Venster sluiten
 Toegankelijkheidsopties
 Kies hieronder één van de functies om het gebruik van onze website gemakkelijker te maken.
 Tekstgrootte:
@@ -85,7 +87,6 @@ Uit ✓
 Uit ✓
 Vertaal website:
 Selecteer een taal
-Selecteer een taal
 Nederlands
 English
 العربية
@@ -93,6 +94,7 @@ Türkçe
 Polski
 Overige
 Deze teksten worden op uw verzoek door Google Translate Services automatisch vertaald en kunnen fouten bevatten. Amphia is niet verantwoordelijk voor mogelijke vertaalfouten. Als u vragen heeft over uw gezondheid, neem dan altijd contact op met uw arts.
+Venster sluiten
 Label
 Label
 Venster sluiten

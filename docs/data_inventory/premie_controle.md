@@ -1,6 +1,6 @@
 # Controle premies 2027 op de eigen site van de verzekeraar
 
-Run: 2026-11-30. 33 van 40 polissen bevestigd.
+Run: 2026-12-03. 33 van 40 polissen bevestigd.
 
 | label | polis | premie | bevestigd op |
 |---|---|---|---|

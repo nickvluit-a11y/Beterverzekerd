@@ -2,9 +2,9 @@
 
 ## cz_zorgvinder
 
-503 locaties in de zorgzoeker, 214 gekoppeld aan onze locaties, 154 organisaties met een status.
+509 locaties in de zorgzoeker, 213 gekoppeld aan onze locaties, 154 organisaties met een status.
 
-Status per organisatie: gecontracteerd 64, vergoed_als_contract 48, in_onderhandeling 42
+Status per organisatie: gecontracteerd 65, vergoed_als_contract 47, in_onderhandeling 42
 
 Niet gekoppeld (eerste 40):
 
@@ -51,9 +51,9 @@ Niet gekoppeld (eerste 40):
 
 ## vgz_zorgzoeker
 
-876 locaties in de zorgzoeker, 323 gekoppeld aan onze locaties, 170 organisaties met een status.
+876 locaties in de zorgzoeker, 321 gekoppeld aan onze locaties, 170 organisaties met een status.
 
-Status per organisatie: in_onderhandeling 136, gecontracteerd 34
+Status per organisatie: in_onderhandeling 129, gecontracteerd 41
 
 Niet gekoppeld (eerste 40):
 
@@ -73,10 +73,10 @@ Niet gekoppeld (eerste 40):
 - Ceulen Klinieken, loc. Utrecht, Grauwaartsingel 476, Utrecht (in_onderhandeling)
 - Het Expertisecentrum - Dr. Brinkmann Kliniek, loc. Nieuwegein, Edisonbaan 22, Nieuwegein (gecontracteerd)
 - St. Antonius Ziekenhuis, loc. Utrecht, Soestwetering 1, Utrecht (in_onderhandeling)
-- Bergman Clinics, loc. Bilthoven, Professor Bronkhorstlaan 10, Bilthoven (in_onderhandeling)
 - Nederlands Astmacentrum Davos, Transferteam, Professor Bronkhorstlaan 10, Bilthoven (in_onderhandeling)
-- Proctos Kliniek, loc. Bilthoven, Professor Bronkhorstlaan 10, Bilthoven (in_onderhandeling)
 - UMC Utrecht, loc. Alexander Monro Ziekenhuis, Professor Bronkhorstlaan 10, Bilthoven (in_onderhandeling)
+- Bergman Clinics, loc. Bilthoven, Professor Bronkhorstlaan 10, Bilthoven (in_onderhandeling)
+- Proctos Kliniek, loc. Bilthoven, Professor Bronkhorstlaan 10, Bilthoven (in_onderhandeling)
 - Nederlandse Obesitas Kliniek, loc. Nieuwegein, Zoomstede 17, Nieuwegein (in_onderhandeling)
 - TopzorgGroep Nieuwegein, Lierseschans 10, Nieuwegein (in_onderhandeling)
 - St. Antonius Ziekenhuis, spatadercentrum De Meern, Van Lawick van Pabstlaan 12, De Meern (in_onderhandeling)
@@ -100,7 +100,7 @@ Niet gekoppeld (eerste 40):
 
 ## menzis_zorgvinder
 
-1026 locaties in de zorgzoeker, 270 gekoppeld aan onze locaties, 168 organisaties met een status.
+1021 locaties in de zorgzoeker, 269 gekoppeld aan onze locaties, 168 organisaties met een status.
 
 Status per organisatie: in_onderhandeling 85, gecontracteerd 45, vergoed_als_contract 38
 

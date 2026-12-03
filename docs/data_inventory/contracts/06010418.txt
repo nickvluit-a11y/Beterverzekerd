@@ -60,7 +60,7 @@ Contracten met zorgverzekeraars voor ziekenhuiszorg
 Heeft uw zorgverzekeraar een contract afgesloten met Saxenburgh Medisch Centrum, dan krijgt u uw zorgkosten in ons ziekenhuis door uw zorgverzekeraar vergoed.
 Heeft uw zorgverzekeraar geen contract met ons ziekenhuis, dan bestaat er een kans dat u een deel van de zorg zelf moet betalen. In dat geval krijgt u de rekening zelf thuis. Deze rekening kunt u indienen bij uw zorgverzekeraar, zij bepalen wat er aan u wordt vergoed.
 Contracten van Saxenburgh met zorgverzekeraars
-Laatste update: 19-11-2026
+Laatste update: 2-12-2026
 Zorgverzekeraar
 Status 2027
 Status 2026
@@ -74,10 +74,10 @@ Menzis
 Gecontracteerd voor 2027
 Gecontracteerd voor 2026
 CZ
-In onderhandeling
+Onderhandeling verloopt moeizaam
 Gecontracteerd voor 2026
 ASR
-In onderhandeling
+Onderhandeling verloopt moeizaam
 Gecontracteerd voor 2026
 ONVZ (label van VGZ)
 Gecontracteerd voor 2027

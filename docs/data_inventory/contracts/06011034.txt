@@ -27,8 +27,8 @@ Translate
 Lees voor
 Vergoeding door de zorgverzekering
 Iedereen die in Nederland woont of werkt, is wettelijk verplicht om zich te verzekeren tegen ziektekosten. Deze basisverzekering is voor alle mensen hetzelfde. Veel onderzoeken en behandelingen in het ziekenhuis worden vergoed door uw zorgverzekeraar omdat ze onder de basisverzekering vallen. Maar niet alle zorg wordt (volledig) vergoed!
-U BETAALT JAARLIJKS EERST EEN EIGEN RISICO
-Iedereen van 18 jaar of ouder betaalt jaarlijks een verplicht eigen risico. In 2025 en 2026 is het eigen risico €385,00. U betaalt dus zelf de eerste €385,00. Pas daarna betaalt uw zorgverzekeraar de kosten (als die onder de verzekering vallen).
+U betaalt jaarlijks eerst uw eigen risico
+Iedereen van 18 jaar of ouder betaalt jaarlijks een verplicht eigen risico. In 2026 is het eigen risico €385, in 2027 wordt dit €400. U betaalt dus zelf de eerste €385 (in 2026) en €400 (in 2027). Pas daarna betaalt uw zorgverzekeraar de kosten, als die kosten onder uw verzekering vallen.
 Loopt uw behandeling over meerdere kalenderjaren? Dan betaalt u ieder jaar dit verplichte eigen risico. Zie voor meer informatie: ‘ Veelgestelde vragen '.
 Het eigen risico geldt bijvoorbeeld voor verblijf en behandeling in het ziekenhuis, medicijnen, ambulancevervoer en bepaalde hulpmiddelen. Voor huisartsenzorg, bevolkingsonderzoeken en bijvoorbeeld de griepprik voor risicogroepen geldt geen eigen risico.
 U heeft een verwijzing nodig
@@ -37,7 +37,7 @@ De verwijzing blijft 1 jaar geldig vanaf de datum waarop de (huis)arts deze heef
 Als u een nieuwe zorgvraag heeft, is een nieuwe verwijzing nodig.
 Vergoeding is afhankelijk van uw zorgverzekering
 Zorg uit de basisverzekering wordt in principe volledig vergoed. U betaalt hierbij wel uw eigen risico.
-Zorg die niet onder de basisverzekering valt, moet u misschien (deels) zelf betalen. Het JBZ heeft voor 2026 met alle zorgverzekeraars een contract gesloten. Of u recht heeft op vergoeding, hangt af van de polis die u heeft afgesloten. Als u een aanvullende verzekering heeft en de zorg hieronder valt, krijgt u zelf de rekening van het ziekenhuis. U kunt deze rekening vervolgens indienen bij uw zorgverzekeraar. U ontvangt het bedrag waar u voor verzekerd bent terug van uw zorgverzekeraar.
+Zorg die niet onder de basisverzekering valt, moet u misschien (deels) zelf betalen. Het JBZ heeft voor 2026 met alle zorgverzekeraars een contract gesloten. Voor 2027 lopen de gesprekken nog. Of u recht heeft op vergoeding, hangt af van de polis die u heeft afgesloten. Als u een aanvullende verzekering heeft en de zorg hieronder valt, krijgt u zelf de rekening van het ziekenhuis. U kunt deze rekening vervolgens indienen bij uw zorgverzekeraar. U ontvangt het bedrag waar u voor verzekerd bent terug van uw zorgverzekeraar.
 De tarieven die het Jeroen Bosch Ziekenhuis in rekening brengt als u niet verzekerd bent, vindt u op de pagina ‘ De kosten van uw behandeling (DBC tarieven) .
 Wanneer u geen zorgverzekering hebt in Nederland en u geen geldige Europese Verzekeringskaart hebt, bent u onverzekerd . Dan komen de kosten van de onderzoeken, behandelingen en verblijf in het ziekenhuis voor uw eigen rekening.
 Als u zorg nodig hebt die te plannen is (geen spoed), moet u vooraf afspraken met ons maken over de betaling.
@@ -53,4 +53,4 @@ Bekijk hier de veel gestelde vragen met antwoorden .
 Kijk voor meer algemene informatie over zorgverzekeringen op de website van de Rijksoverheid .
 Code
 NHZ-026
-Laatste revisie: 7 januari 2026 - 15:42
+Laatste revisie: 1 december 2026 - 09:29

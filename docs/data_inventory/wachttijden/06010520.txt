@@ -1,5 +1,5 @@
 source: https://www.ziekenhuisrivierenland.nl/uw-afspraak/wachttijden
-fetched: 2026-11-30
+fetched: 2026-12-03
 
 Wachttijden
 Pagina printen / opslaan Pagina printen / opslaan Laat de tekst voorlezen met ReadSpeaker webReader Lees voor
@@ -17,7 +17,7 @@ Wachttijden GGZ
 Bekijk hier (https://www.ziekenhuisrivierenland.nl/media/xoufg2ky/zrt-wachttijden-20261124-ggz.pdf) de wachttijden van de ADHD-jeugdzorg.
 Maximale wachttijd
 Wanneer u de wachttijd te lang vindt, kunt u altijd contact met ons opnemen. Ook kunt u uw zorgverzekeraar vragen om 'wachtlijstbemiddeling'. Dit houdt in dat uw zorgverzekeraar probeert om u sneller te laten helpen. Zorgaanbieders en zorgverzekeraars hebben samen afspraken gemaakt over de maximale wachttijden. We noemen dit de Treeknorm.
-30-11-2026 © Ziekenhuis Rivierenland 2026
+3-12-2026 © Ziekenhuis Rivierenland 2026
 
 [linked document: https://www.ziekenhuisrivierenland.nl/media/evrkfqda/zrt-wachttijden-20261124.pdf]
 TOEGANGSTIJDEN POLIKLINIEK

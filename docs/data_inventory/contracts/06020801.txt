@@ -33,7 +33,7 @@ Het LUMC maakt jaarlijks afspraken met de Nederlandse zorgverzekeraars. Voor 202
 De afspraken gelden voor een groot deel van de kosten van ziekenhuiszorg maar er zijn ook behandelingen die niet of deels vergoed worden. Dit hangt af van uw polisvoorwaarden. Controleer daarom uw polisvoorwaarden of neem voor uw bezoek aan het LUMC contact op met uw zorgverzekeraar.
 Om u zo goed mogelijk te informeren treft u in onderstaande tabel de contracteerstatus 2027 voor uw zorgverzekeraar:
 Heeft uw zorgverzekeraar een contract met het LUMC voor 2027?
-Status per 12-11-2026. Aan dit overzicht kunnen geen rechten worden ontleend
+Status per 1-12-2026. Aan dit overzicht kunnen geen rechten worden ontleend
 01-01-2027
 Medisch-Specialistische Zorg (MSZ)
 Geestelijke gezondheidszorg (GGZ)
@@ -42,7 +42,7 @@ Gecontracteerd
 Gecontracteerd
 CZ
 In onderhandeling
-In onderhandeling
+Gecontracteerd
 DSW
 Gecontracteerd
 Gecontracteerd
@@ -57,7 +57,7 @@ In onderhandeling
 Gecontracteerd
 VGZ
 In onderhandeling
-In onderhandeling
+Gecontracteerd
 Zilveren Kruis
 Gecontracteerd
 In onderhandeling

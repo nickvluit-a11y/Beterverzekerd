@@ -1,385 +1,619 @@
 source: https://www.dz.nl/patient/wachttijden
-fetched: 2026-11-30
+fetched: 2026-12-03
 
-Wachttijden | Deventer Ziekenhuis
-Translate text
-Please follow this instruction:
-Select the text you want to translate.
-Choose 'Vertalen'.
-Select the language you prefer.
-You can read and/or listen to the translated text (by Google).
-Sluiten
-Wij maken gebruik van cookies
-We bieden u via onze website graag relevante en actuele informatie. Om uw bezoek aan onze website te verbeteren, gebruiken we cookies. Om het gebruik van onze site te meten bijvoorbeeld, maar ook om Youtube video's af te spelen. Verder zijn cookies nodig om informatie van onze website te kunnen delen via social media. Deze cookies zijn nooit herleidbaar tot uw persoonlijke gegevens en we gebruiken ze nooit voor commerciële doeleinden. Lees hier meer over in ons Privacy- en Cookiebeleid. Door op Akkoord te klikken, accepteert u alle cookies.
-cookies#accept">
-Cookies accepteren
-cookies#deny">
-Cookies weigeren
-scroll#toggleArrow" class="fixed bottom-0 inset-x-0 z-40 h-12 pointer-events-none">
-Patiënt
 Wachttijden
-Als u (of uw huisarts) voor het eerst een afspraak maakt, duurt het soms even voordat u terechtkunt. Wij doen altijd ons best de wachttijd zo kort mogelijk te houden, zodat u zo spoedig mogelijk in ons ziekenhuis gezien kunt worden.
-Wat zijn eigenlijk onze toegangs- en wachttijden? En, wat kunt u doen als u eerder geholpen moet of wilt worden? Een korte uitleg.
+Laat de tekst voorlezen met ReadSpeaker webReader
+Lees voor
+Select the text you want to translate. Choose
+Translate
+Wachttijden
+De wachttijd verschilt per afdeling, onderzoek en behandeling. Bekijk hier de actuele wachttijden van het Deventer Ziekenhuis. Het overzicht wordt iedere twee weken bijgewerkt.
+Veelgestelde vragen
 Wat is de toegangstijd?
-De tijd tussen uw verwijzing naar het ziekenhuis voor een eerste afspraak, tot het daadwerkelijke moment van uw eerste consult, dat noemen we de toegangstijd (ook wel wachttijd tot eerste consult).
+De toegangstijd is de tijd tussen het maken van een afspraak en uw eerste afspraak in het ziekenhuis. Dit wordt ook wel de wachttijd tot eerste consult genoemd.
 Wat is de wachttijd tot behandeling?
-Dit is de wachttijd tussen het moment dat bepaald is dat u behandeld of verder onderzocht moet worden, tot het moment van een poliklinische of klinische behandeling of onderzoek. Als hiervoor een afspraak gemaakt moet worden, kunnen de wachttijden per afdeling verschillen. We proberen u altijd zo spoedig mogelijk te helpen met uw behandeling.
-accordion#toggle" class="accordion__toggle flex w-full text-left items-center justify-between py-4 font-medium hover:text-blue">
+Dit is de tijd tussen het eerste bezoek en de start van de behandeling.
 Moet u altijd wachten?
-De medische urgentie van een onderzoek of een behandeling is altijd bepalend. Sommige onderzoeken en/of behandelingen kunnen niet uitgesteld worden of moeten op kortere termijn plaatsvinden. Uw huisarts en uw medisch specialist bepalen deze urgentie. Voor urgente gevallen is op kortere termijn plek beschikbaar.
-accordion#toggle" class="accordion__toggle flex w-full text-left items-center justify-between py-4 font-medium hover:text-blue">
+Nee. Hoe snel u zorg nodig heeft, hangt af van uw medische situatie. Bij spoed beoordeelt uw arts welke zorg direct nodig is.
 Wat zijn wachttijdnormen?
-Overheid, zorgverzekeraars en ziekenhuizen hebben afspraken gemaakt over acceptabele wachttijden. Voor toegang tot polikliniek en diagnostiek is dat vier weken. Voor behandeling is dat maximaal zeven weken. Het kan voorkomen dat een ziekenhuis langere wachttijden heeft, bijvoorbeeld omdat er veel vraag naar zorg is. Het Deventer Ziekenhuis doet er alles aan om wachttijden te bieden die onder de norm liggen. Als dat onverhoopt niet lukt, doen we er alles aan om de wachttijden te verkorten.
-accordion#toggle" class="accordion__toggle flex w-full text-left items-center justify-between py-4 font-medium hover:text-blue">
-U vindt de wachttijd te lang, wat kunt u doen?
-Wanneer u de wachttijd te lang vindt, kunt u uw zorgverzekeraar vragen om wachtlijstbemiddeling. Uw zorgverzekeraar kan u hierin ondersteunen, zodat u mogelijk sneller geholpen kunt worden. De maximaal aanvaardbare wachttijd die door zorgaanbieders en zorgverzekeraars gezamenlijk is overeengekomen (de Treeknorm) bedraagt voor de toegang tot de polikliniek en diagnostiek 4 weken. Voor behandeling is de maximaal aanvaardbare wachttijd 7 weken.
+Voor wachttijden in de zorg zijn landelijke afspraken gemaakt binnen welke termijn zorg beschikbaar moet zijn.
+Maximaal 4 weken voor een eerste afspraak op de polikliniek.
+Maximaal 4 weken voor onderzoek.
+Maximaal 7 weken voor een behandeling.
+Soms is de wachttijd langer, bijvoorbeeld als er veel vraag naar bepaalde zorg is.
+Wat kan ik doen als de wachttijd te lang is?
+Vindt u de wachttijd te lang? Neem dan contact op met uw zorgverzekeraar en vraag naar wachtlijstbemiddeling.
 Ziekenhuischeck
-Om een beter beeld te kunnen vormen over de wachttijden in de zorg, hebben ziekenhuizen de website Ziekenhuischeck gemaakt. U kunt informatie over wachttijden, kwaliteit en de behandelresultaten van ieder ziekenhuis bekijken via Ziekenhuischeck.nl .
-Ons wachttijdenoverzicht wordt elke 2 weken aangepast. Deze pagina is op 25 november 2026 voor het laatst geactualiseerd.
-Cardiologie
-Omschrijving
-Type
-Wachttijd tot
-Wachttijd
-Cardiologie
-polikliniek
-eerste afspraak
-11 dagen
-Dermatologie
-Omschrijving
-Type
-Wachttijd tot
-Wachttijd
-Dermatologie
-polikliniek
-eerste afspraak
-85 dagen
-Spataderen
-behandeling
-eerste behandeling
-62 dagen
-Geriatrie
-Omschrijving
-Type
-Wachttijd tot
-Wachttijd
-Geriatrie
-polikliniek
-eerste afspraak
-44 dagen
-Gynaecologie
-Omschrijving
-Type
-Wachttijd tot
-Wachttijd
-Baarmoederverwijdering
-behandeling
-61 dagen
-Gynaecologie
-polikliniek
-eerste afspraak
-210 dagen
-Incontinentie vrouw
-behandeling
-65 dagen
-Incontinentie vrouw
-polikliniek
-210 dagen
-Oncologie
-polikliniek
-eerste afspraak
-1 dag
-Sterilisatie vrouw
-behandeling
-eerste behandeling
-Variabel
-Voortplantingsgeneeskunde
-polikliniek
-eerste afspraak
-120 dagen
-Heelkunde
-Omschrijving
-Type
-Wachttijd tot
-Wachttijd
+Op Ziekenhuischeck.nl kunt u informatie over ziekenhuizen bekijken en vergelijken. Bijvoorbeeld over wachttijden, kwaliteit en behandelresultaten.
+Deze pagina is op
+30 november 2026
+voor het laatst geactualiseerd.
 Borstcentrum
-polikliniek
-eerste afspraak
+Omschrijving
+Wachttijd
+Type
+Wachttijd tot
+Omschrijving
+Borstcentrum
+Wachttijd
 2 dagen
-Carpaal tunnel syndroom
-behandeling
-eerste behandeling
-50 dagen
-Galblaas
-behandeling
-52 dagen
-Heelkunde
-polikliniek
-eerste afspraak
-5 dagen
-Heelkunde - vaatpoli
-polikliniek
-eerste afspraak
-38 dagen
-Liesbreuk
-behandeling
-60 dagen
+Type
+Polikliniek
+Wachttijd tot
+Eerste afspraak
+Cardiologie
+Omschrijving
+Wachttijd
+Type
+Wachttijd tot
+Omschrijving
+Cardiologie
+Wachttijd
+11 dagen
+Type
+Polikliniek
+Wachttijd tot
+Eerste afspraak
+Dermatologie
+Omschrijving
+Wachttijd
+Type
+Wachttijd tot
+Omschrijving
+Dermatologie
+Wachttijd
+85 dagen
+Type
+Polikliniek
+Wachttijd tot
+Eerste afspraak
+Omschrijving
 Spataderen
-behandeling
-eerste behandeling
+Wachttijd
+67 dagen
+Type
+Behandeling
+Wachttijd tot
+Eerste behandeling
+Geriatrie
+Omschrijving
+Wachttijd
+Type
+Wachttijd tot
+Omschrijving
+Geriatrie
+Wachttijd
+44 dagen
+Type
+Polikliniek
+Wachttijd tot
+Eerste afspraak
+Gynaecologie
+Omschrijving
+Wachttijd
+Type
+Wachttijd tot
+Omschrijving
+Baarmoederverwijdering
+Wachttijd
+61 dagen
+Type
+Behandeling
+Wachttijd tot
+Omschrijving
+Gynaecologie
+Wachttijd
+210 dagen
+Type
+Polikliniek
+Wachttijd tot
+Eerste afspraak
+Omschrijving
+Incontinentie vrouw
+Wachttijd
+210 dagen
+Type
+Polikliniek
+Wachttijd tot
+Omschrijving
+Incontinentie vrouw
+Wachttijd
+65 dagen
+Type
+Behandeling
+Wachttijd tot
+Omschrijving
+Oncologie
+Wachttijd
+1 dag
+Type
+Polikliniek
+Wachttijd tot
+Eerste afspraak
+Omschrijving
+Sterilisatie vrouw
+Wachttijd
+Variabel
+Type
+Behandeling
+Wachttijd tot
+Eerste behandeling
+Omschrijving
+Voortplantingsgeneeskunde
+Wachttijd
+120 dagen
+Type
+Polikliniek
+Wachttijd tot
+Eerste afspraak
+Heelkunde
+Omschrijving
+Wachttijd
+Type
+Wachttijd tot
+Omschrijving
+Carpaal tunnel syndroom
+Wachttijd
+50 dagen
+Type
+Behandeling
+Wachttijd tot
+Eerste behandeling
+Omschrijving
+Galblaas
+Wachttijd
+52 dagen
+Type
+Behandeling
+Wachttijd tot
+Omschrijving
+Heelkunde
+Wachttijd
+5 dagen
+Type
+Polikliniek
+Wachttijd tot
+Eerste afspraak
+Omschrijving
+Heelkunde - vaatpoli
+Wachttijd
+38 dagen
+Type
+Polikliniek
+Wachttijd tot
+Eerste afspraak
+Omschrijving
+Liesbreuk
+Wachttijd
+60 dagen
+Type
+Behandeling
+Wachttijd tot
+Omschrijving
+Spataderen
+Wachttijd
 62 dagen
+Type
+Behandeling
+Wachttijd tot
+Eerste behandeling
 Interne geneeskunde
 Omschrijving
+Wachttijd
 Type
 Wachttijd tot
-Wachttijd
+Omschrijving
 Interne Geneeskunde
-polikliniek
-eerste afspraak
+Wachttijd
 5 dagen
+Type
+Polikliniek
+Wachttijd tot
+Eerste afspraak
+Omschrijving
 Interne Geneeskunde (oncologie)
-polikliniek
-eerste afspraak
+Wachttijd
 10 dagen
-Keel-, neus- en oorheelkunde
+Type
+Polikliniek
+Wachttijd tot
+Eerste afspraak
+Keel-, Neus- Oorheelkunde
 Omschrijving
+Wachttijd
 Type
 Wachttijd tot
-Wachttijd
+Omschrijving
 KNO - Heelkunde
-polikliniek
-eerste afspraak
+Wachttijd
 10 dagen
+Type
+Polikliniek
+Wachttijd tot
+Eerste afspraak
+Omschrijving
 Neus- en/of keelamandelen
-behandeling
+Wachttijd
 22 dagen
+Type
+Behandeling
+Wachttijd tot
+Omschrijving
 Neustussenschotcorrectie
-behandeling
-eerste behandeling
+Wachttijd
 71 dagen
+Type
+Behandeling
+Wachttijd tot
+Eerste behandeling
+Omschrijving
 Oorbuisjes
-behandeling
+Wachttijd
 16 dagen
-Kindergeneeskunde
+Type
+Behandeling
+Wachttijd tot
+Kinderallergie Behandelcentrum
 Omschrijving
+Wachttijd
 Type
 Wachttijd tot
-Wachttijd
+Omschrijving
 Kinderallergologie
-polikliniek
-eerste afspraak
+Wachttijd
 Variabel
+Type
+Polikliniek
+Wachttijd tot
+Eerste afspraak
 Kindergeneeskunde
-polikliniek
-eerste afspraak
-43 dagen
-Longziekten
 Omschrijving
+Wachttijd
 Type
 Wachttijd tot
+Omschrijving
+Kindergeneeskunde
 Wachttijd
+43 dagen
+Type
+Polikliniek
+Wachttijd tot
+Eerste afspraak
 Longgeneeskunde
-polikliniek
-eerste afspraak
+Omschrijving
+Wachttijd
+Type
+Wachttijd tot
+Omschrijving
+Longgeneeskunde
+Wachttijd
 37 dagen
+Type
+Polikliniek
+Wachttijd tot
+Eerste afspraak
+Omschrijving
 Oncologie
-polikliniek
-eerste afspraak
+Wachttijd
 1 dag
-Maag-, darm en leverziekten
+Type
+Polikliniek
+Wachttijd tot
+Eerste afspraak
+Maag-darm-leverziekten
 Omschrijving
+Wachttijd
 Type
 Wachttijd tot
-Wachttijd
+Omschrijving
 Coloscopie
-onderzoek
-eerste onderzoek
+Wachttijd
 26 dagen
+Type
+Onderzoek
+Wachttijd tot
+Eerste onderzoek
+Omschrijving
 Gastroscopie
-onderzoek
-eerste onderzoek
+Wachttijd
 30 dagen
+Type
+Onderzoek
+Wachttijd tot
+Eerste onderzoek
+Omschrijving
 Maag-, Darm- en Leverziekten
-polikliniek
-eerste afspraak
+Wachttijd
 45 dagen
-Mondziekten, Kaak- en Aangezichtschirurgie
+Type
+Polikliniek
+Wachttijd tot
+Eerste afspraak
+Mond-, kaak- en aangezichtschirurgie
 Omschrijving
+Wachttijd
 Type
 Wachttijd tot
-Wachttijd
+Omschrijving
 Mondziekten, Kaak- en Aangezichtschirurgie (kaakchirurgie)
-polikliniek
-eerste afspraak
+Wachttijd
 30 dagen
+Type
+Polikliniek
+Wachttijd tot
+Eerste afspraak
+Omschrijving
 Mondziekten, Kaak- en Aangezichtschirurgie (kaakchirurgie)
-behandeling
-eerste behandeling
+Wachttijd
 Variabel
+Type
+Onderzoek
+Wachttijd tot
+Eerste onderzoek
+Omschrijving
 Mondziekten, Kaak- en Aangezichtschirurgie (kaakchirurgie)
-onderzoek
-eerste onderzoek
+Wachttijd
 Variabel
+Type
+Behandeling
+Wachttijd tot
+Eerste behandeling
 Neurologie
 Omschrijving
+Wachttijd
 Type
 Wachttijd tot
-Wachttijd
+Omschrijving
 Neurologie
-polikliniek
-eerste afspraak
+Wachttijd
 81 dagen
+Type
+Polikliniek
+Wachttijd tot
+Eerste afspraak
 Oogheelkunde
 Omschrijving
+Wachttijd
 Type
 Wachttijd tot
-Wachttijd
+Omschrijving
 Oogheelkunde
-polikliniek
-eerste afspraak
+Wachttijd
 140 dagen
+Type
+Polikliniek
+Wachttijd tot
+Eerste afspraak
+Omschrijving
 Staaroperatie
-behandeling
-eerste behandeling
+Wachttijd
 78 dagen
+Type
+Behandeling
+Wachttijd tot
+Eerste behandeling
 Orthopedie
 Omschrijving
+Wachttijd
 Type
 Wachttijd tot
-Wachttijd
+Omschrijving
 Een nieuwe knie
-behandeling
-de eerste behandeling
+Wachttijd
 104 dagen
+Type
+Behandeling
+Wachttijd tot
+De eerste behandeling
+Omschrijving
 Kijkoperatie van de knie
-behandeling
-eerste behandeling
+Wachttijd
 85 dagen
+Type
+Behandeling
+Wachttijd tot
+Eerste behandeling
+Omschrijving
 Orthopedie
-polikliniek
-eerste afspraak
+Wachttijd
 15 dagen
-Salland Kliniek
-polikliniek
-eerste afspraak
-10 dagen
+Type
+Polikliniek
+Wachttijd tot
+Eerste afspraak
+Omschrijving
 Totale heupoperatie
-behandeling
-eerste behandeling
+Wachttijd
 69 dagen
-Pijnbestrijding / anesthesiologie
+Type
+Behandeling
+Wachttijd tot
+Eerste behandeling
+Pijncentrum
 Omschrijving
+Wachttijd
 Type
 Wachttijd tot
-Wachttijd
+Omschrijving
 Pijncentrum Oost-Nederland
-polikliniek
-eerste afspraak
+Wachttijd
 22 dagen
+Type
+Polikliniek
+Wachttijd tot
+Eerste afspraak
 Plastische chirurgie
 Omschrijving
+Wachttijd
 Type
 Wachttijd tot
-Wachttijd
+Omschrijving
 Borstcorrectie
-behandeling
-eerste behandeling
+Wachttijd
 Variabel
+Type
+Behandeling
+Wachttijd tot
+Eerste behandeling
+Omschrijving
 Plastische chirurgie
-polikliniek
-eerste afspraak
+Wachttijd
 25 dagen
+Type
+Polikliniek
+Wachttijd tot
+Eerste afspraak
+Omschrijving
 Ziekte van Dupuytren
-behandeling
+Wachttijd
 63 dagen
-Radiologie
+Type
+Behandeling
+Wachttijd tot
+Radiologie / Nucleaire Geneeskunde
 Omschrijving
+Wachttijd
 Type
 Wachttijd tot
-Wachttijd
+Omschrijving
 CT-onderzoek
-onderzoek
-eerste onderzoek
+Wachttijd
 44 dagen
+Type
+Onderzoek
+Wachttijd tot
+Eerste onderzoek
+Omschrijving
 Echografie
-onderzoek
+Wachttijd
 43 dagen
+Type
+Onderzoek
+Wachttijd tot
+Omschrijving
 MRI hersenen
-onderzoek
+Wachttijd
 60 dagen
+Type
+Onderzoek
+Wachttijd tot
+Omschrijving
 MRI heup(en)/onderste extremiteit(en)
-onderzoek
-eerste onderzoek
+Wachttijd
 52 dagen
+Type
+Onderzoek
+Wachttijd tot
+Eerste onderzoek
+Omschrijving
 MRI nek
-onderzoek
+Wachttijd
 57 dagen
+Type
+Onderzoek
+Wachttijd tot
+Omschrijving
 MRI rug
-onderzoek
-eerste onderzoek
+Wachttijd
 52 dagen
+Type
+Onderzoek
+Wachttijd tot
+Eerste onderzoek
+Omschrijving
 MRI schouder(s)/armen/handen
-onderzoek
+Wachttijd
 43 dagen
+Type
+Onderzoek
+Wachttijd tot
+Omschrijving
 Röntgen
-onderzoek
-eerste onderzoek
+Wachttijd
 11 dagen
+Type
+Onderzoek
+Wachttijd tot
+Eerste onderzoek
 Reumatologie
 Omschrijving
+Wachttijd
 Type
 Wachttijd tot
-Wachttijd
+Omschrijving
 Reumatologie
-polikliniek
-eerste afspraak
+Wachttijd
 275 dagen
-Revalidatie
-Omschrijving
 Type
+Polikliniek
 Wachttijd tot
-Wachttijd
+Eerste afspraak
 Revalidatiecentrum
-polikliniek
-eerste afspraak
+Omschrijving
+Wachttijd
+Type
+Wachttijd tot
+Omschrijving
+Revalidatiecentrum
+Wachttijd
 44 dagen
-Urologie
-Omschrijving
 Type
+Polikliniek
 Wachttijd tot
-Wachttijd
-Oncologie prostaat
-polikliniek
-Variabel
-Prostaatoperatie
-behandeling
-60 dagen
-Sterilisatie man
-behandeling
-eerste behandeling
-Variabel
-Urologie
-polikliniek
-eerste afspraak
-72 dagen
+Eerste afspraak
 Sportgeneeskunde
 Omschrijving
+Wachttijd
 Type
 Wachttijd tot
-Wachttijd
+Omschrijving
 Sportgeneeskunde
-polikliniek
-eerste afspraak
+Wachttijd
 73 dagen
-Sportgeneeskunde
-onderzoek
-eerste onderzoek
-60 dagen
-Salland Kliniek
+Type
+Polikliniek
+Wachttijd tot
+Eerste afspraak
 Omschrijving
+Sportgeneeskunde
+Wachttijd
+60 dagen
+Type
+Onderzoek
+Wachttijd tot
+Eerste onderzoek
+Urologie
+Omschrijving
+Wachttijd
 Type
 Wachttijd tot
+Omschrijving
+Oncologie prostaat
 Wachttijd
-Salland Kliniek
-polikliniek
-10 dagen
+Variabel
+Type
+Polikliniek
+Wachttijd tot
+Omschrijving
+Prostaatoperatie
+Wachttijd
+60 dagen
+Type
+Behandeling
+Wachttijd tot
+Omschrijving
+Sterilisatie man
+Wachttijd
+Variabel
+Type
+Behandeling
+Wachttijd tot
+Eerste behandeling
+Omschrijving
+Urologie
+Wachttijd
+72 dagen
+Type
+Polikliniek
+Wachttijd tot
+Eerste afspraak

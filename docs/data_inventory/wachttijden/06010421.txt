@@ -1,5 +1,5 @@
 source: https://www.zgt.nl/afspraak-en-opname/wachttijden/
-fetched: 2026-11-30
+fetched: 2026-12-03
 
 Wachttijden | ZGT
 Wachttijden
@@ -16,115 +16,115 @@ Vind je de wachttijd te lang, neem dan contact met ons op of vraag je zorgverzek
 Wat zijn de wachttijden bij ZGT?
 De wachttijden voor polikliniekbezoeken, diagnostische onderzoeken en behandelingen worden weergegeven in kalenderdagen. Het gaat om een indicatie; de daadwerkelijke wachttijd kan afwijken. De exacte datum ontvang je bij het maken van de afspraak of in de afspraakbevestiging.
 Actuele wachttijden
-De actuele wachttijden gelden per 13 oktober 2026 en zijn ingedeeld per categorie.
+De actuele wachttijden gelden per 1 december 2026 en zijn ingedeeld per categorie.
 Polikliniek
 De wachttijd voor de polikliniek is de periode tussen de datum van verwijzing en de datum van je afspraak. Daarbij gaan we uit van de derde beschikbare afspraakmogelijkheid op het moment dat de afspraak wordt gemaakt.
 De getoonde wachttijden zijn standaardwachttijden. Je persoonlijke wachttijd kan hiervan afwijken, bijvoorbeeld door je medische situatie, je voorkeuren of de beschikbaarheid van de medisch specialist.
 Allergologie – regulier consult: 365
-Cardiologie – regulier consult: 42
-Cardiologie – fast-track pijn op de borst: 20
-Cardiologie – fast-track hartritme- en geleidingsstoornissen: 22
-Chirurgie – algemeen Almelo: 24
-Chirurgie – algemeen Hengelo: 5
-Vaatchirurgie: 10
-Chirurgie – gastro-enterologie: 7
-Mammapoli (Borstkliniek Oost-Nederland): 8
+Cardiologie – regulier consult: 17
+Cardiologie – fast-track pijn op de borst: 21
+Cardiologie – fast-track hartritme- en geleidingsstoornissen: 50
+Chirurgie – algemeen Almelo: 21
+Chirurgie – algemeen Hengelo: 4
+Vaatchirurgie: 7
+Chirurgie – gastro-enterologie: 28
+Mammapoli (Borstkliniek Oost-Nederland): 1
 Chirurgie – oncologie: 2
 Traumatologie: 14
 Diabetes mellitus met ulcus: 7
-Wondpoli: 14
-Dermatologie – regulier consult: 56
+Wondpoli: 10
+Dermatologie – regulier consult: 50
 Dermatologie – urgent consult dermatoloog (incl. melanoom): 5
 Dermatologie – verdenking oncologie PCC, verdachte laesie lichaam en gelaat: 21
-Dermatologie – verdenking oncologie BCC, verdachte laesie lichaam en gelaat: 29
-MDL - regulier consult Almelo: 185
-MDL - regulier consult Hengelo: 185
-Gynaecologie – regulier consult: 240
+Dermatologie – verdenking oncologie BCC, verdachte laesie lichaam en gelaat: 25
+MDL - regulier consult Almelo: 190
+MDL - regulier consult Hengelo: 190
+Gynaecologie – regulier consult: 300
 Infertiliteit: zie FertiliteitskliniekTwente.nl
-Incontinentie vrouw / Bekkenbodempoli: 24
-Interne geneeskunde – regulier consult Almelo: 47
-Interne geneeskunde – regulier consult Hengelo: 52
-Nefrologie Almelo: 52
-Nefrologie Hengelo: 58
-Hypertensie: 53
+Incontinentie vrouw / Bekkenbodempoli: 73
+Interne geneeskunde – regulier consult Almelo: 40
+Interne geneeskunde – regulier consult Hengelo: 38
+Nefrologie Almelo: 45
+Nefrologie Hengelo: 51
+Hypertensie: 64
 Obesitascentrum: 42
 Kaakchirurgie – regulier consult: zie MST
-KNO – regulier consult Amelo: 17
-KNO – regulier consult Hengelo: 17
-KNO – consult met audiometrie Almelo: 17
-KNO – consult met audiometrie Hengelo: 17
-Kindergeneeskunde – regulier consult: 84
-Klinische geriatrie – regulier consult Almelo: 21
-Klinische geriatrie – regulier consult Hengelo: 21
+KNO – regulier consult Amelo: 16
+KNO – regulier consult Hengelo: 15
+KNO – consult met audiometrie Almelo: 16
+KNO – consult met audiometrie Hengelo: 15
+Kindergeneeskunde – regulier consult: 70
+Klinische geriatrie – regulier consult Almelo: 25
+Klinische geriatrie – regulier consult Hengelo: 25
 Geheugenpoli: 92
-Valpoli: 63
+Valpoli: 56
 Longziekten – regulier consult: 40
 Longziekten – oncologie: 5
-Neurologie – regulier consult Almelo: 176
-Neurologie – regulier consult Hengelo: 169
-Carpaal Tunnel Syndroom Almelo: 25
-Carpaal Tunnel Syndroom Hengelo: 10
+Neurologie – regulier consult Almelo: 183
+Neurologie – regulier consult Hengelo: 178
+Carpaal Tunnel Syndroom Almelo: 43
+Carpaal Tunnel Syndroom Hengelo: 45
 TIA-poli: 3
-Hernia / Rugpoli (ALRS) Almelo: 45
-Hernia / Rugpoli (ALRS) Hengelo: 38
-Hoofdpijnpoli: 183
+Hernia / Rugpoli (ALRS) Almelo: 33
+Hernia / Rugpoli (ALRS) Hengelo: 43
+Hoofdpijnpoli: 198
 Oogheelkunde – regulier consult: zie SpectrumOogziekenhuis.nl
 Oogheelkunde – consult optometrist: zie SpectrumOogziekenhuis.nl
 Oogheelkunde – consult orthoptist: zie SpectrumOogziekenhuis.nl
 Orthopedie (OCON): zie Ocon.nl
 Pijnbestrijding / anesthesiologie: zie Nocepta.nl
-Plastische chirurgie – regulier consult: 22
-Psychiatrie – regulier consult: 49
-Reumatologie – regulier consult: 210
-Revalidatie – regulier consult Almelo: 10
-Revalidatie – regulier consult Hengelo: 45
+Plastische chirurgie – regulier consult: 20
+Psychiatrie – regulier consult: 98
+Reumatologie – regulier consult: 200
+Revalidatie – regulier consult Almelo: 28
+Revalidatie – regulier consult Hengelo: 24
 Kinderrevalidatie Almelo: 25
-Kinderrevalidatie Hengelo: 148
+Kinderrevalidatie Hengelo: 106
 Urologie – regulier consult: 120
-Bekkenbodem Expertise Centrum Twente: 24
+Bekkenbodem Expertise Centrum Twente: 73
 Diagnostiek
 De wachttijd voor diagnostiek is de periode tussen het moment waarop jij samen met je huisarts of medisch specialist besluit dat diagnostisch onderzoek nodig is en de datum van het onderzoek.
 Daarbij gaan we uit van de derde beschikbare afspraakmogelijkheid op het moment dat de afspraak wordt gemaakt.
-MRI-scan (radiologie) – bovenste ledematen Almelo: 22
-MRI-scan (radiologie) – bovenste ledematen Hengelo: 24
-MRI-scan (radiologie) – onderste ledematen Almelo: 18
-MRI-scan (radiologie) – onderste ledematen Hengelo: 18
-MRI-scan (radiologie) – wervelkolom Almelo: 19
-MRI-scan (radiologie) – wervelkolom Hengelo: 23
-CT-scan (radiologie) – bovenste ledematen Almelo: 18
-CT-scan (radiologie) – bovenste ledematen Hengelo: 18
-CT-scan (radiologie) – onderste ledematen Almelo: 18
-CT-scan (radiologie) – onderste ledematen Hengelo: 18
-CT-scan (radiologie) – wervelkolom Almelo: 18
-CT-scan (radiologie) – wervelkolom Hengelo: 18
-CT-scan (radiologie) – hoofd / hals Almelo: 18
-CT-scan (radiologie) – hoofd / hals Hengelo: 18
-Echo-onderzoek Almelo: 18
-Echo-onderzoek Hengelo: 18
-Endoscopisch onderzoek – coloscopie en gastroscopie met sedatie (gastro-enterologie) Almelo: 7
-Endoscopisch onderzoek – coloscopie en gastroscopie met sedatie (gastro-enterologie) Hengelo: 7
-Endoscopisch onderzoek – gastroscopie zonder sedatie Almelo (gastro-enterologie): 7
-Endoscopisch onderzoek – gastroscopie zonder sedatie Hengelo (gastro-enterologie): 7
-Nucleaire geneeskunde – myocardperfusiescan: 2 weken
-Nucleaire geneeskunde – PET-CT-scan: 2 weken
-Nucleaire geneeskunde – botscan: 71
+MRI-scan (radiologie) – bovenste ledematen Almelo: 3
+MRI-scan (radiologie) – bovenste ledematen Hengelo: 9
+MRI-scan (radiologie) – onderste ledematen Almelo: 3
+MRI-scan (radiologie) – onderste ledematen Hengelo: 9
+MRI-scan (radiologie) – wervelkolom Almelo: 7
+MRI-scan (radiologie) – wervelkolom Hengelo: 10
+CT-scan (radiologie) – bovenste ledematen Almelo: 10
+CT-scan (radiologie) – bovenste ledematen Hengelo: 16
+CT-scan (radiologie) – onderste ledematen Almelo: 10
+CT-scan (radiologie) – onderste ledematen Hengelo: 16
+CT-scan (radiologie) – wervelkolom Almelo: 10
+CT-scan (radiologie) – wervelkolom Hengelo: 16
+CT-scan (radiologie) – hoofd / hals Almelo: 10
+CT-scan (radiologie) – hoofd / hals Hengelo: 16
+Echo-onderzoek Almelo: 17
+Echo-onderzoek Hengelo: 17
+Coloscopie focuskliniek Hengelo: 14
+Gastroscopie focuskliniek Hengelo: 14
+Nucleaire geneeskunde – botscan: 66
 Behandeling
 De wachttijd voor een behandeling is de periode tussen het moment waarop is besloten dat je een behandeling krijgt en de datum waarop de behandeling plaatsvindt.
 De getoonde wachttijden zijn standaardwachttijden. Je persoonlijke wachttijd kan hiervan afwijken, bijvoorbeeld door je medische situatie, je voorkeuren of de beschikbaarheid van de medisch specialist.
-Operatieve behandeling navelbreuk (hernia umbilicalis) bij volwassenen (heelkunde): 67
-Operatieve behandeling goedaardige aandoeningen van / rondom de anus (heelkunde, dermatologie): 49,50
-Operatieve behandeling liesbreuk (hernia inguinalis / hernia femoralis) (heelkunde): 88
-Galblaasverwijdering (heelkunde): 47
-Volumereductieoperatie maag bij overgewicht (heelkunde): 91
-Operatieve behandeling bij vergrote prostaat (urologie): 55
-Operatieve behandeling prostaatcarcinoom (urologie): 23,50
+Wachttijden OK (18+)
+Operatieve behandeling navelbreuk (hernia umbilicalis) bij volwassenen (heelkunde): 45
+Operatieve behandeling goedaardige aandoeningen van / rondom de anus (heelkunde, dermatologie): 60
+Operatieve behandeling liesbreuk (hernia inguinalis / hernia femoralis) (heelkunde): 148
+Galblaasverwijdering (heelkunde): 29
+Operatieve behandeling bij vergrote prostaat (urologie): 35
+Operatieve behandeling prostaatcarcinoom (urologie): 26
 Hartkatheterisatie (cardiologie): 21
-Geisoleerde / op zichelf staande baarmoederverwijdering (gyneacologie): 42
-Operatieve behandeling urine-incontinentie en/of verzakking bij de vrouw (gynaecologie): 52,50
-Tonsillectomie en/of adenotomie bij volwassenen (KNO): 48
-Primaire operatieve behandeling van afwijkingen van neustussenschot (KNO): 43
-Tonsillectomie en/of adenotomie bij kinderen (KNO): 41
-Plaatsen middenoorbeluchtingsbuisjes bij kinderen (KNO): 30,50
+Operatieve behandeling urine-incontinentie en/of verzakking bij de vrouw (gynaecologie): 67,50
+Tonsillectomie en/of adenotomie bij volwassenen (KNO): 49
+Primaire operatieve behandeling van afwijkingen van neustussenschot (KNO): 70,50
+Wachttijden OK (18-)
+Tonsillectomie en/of adenotomie bij kinderen (KNO): 26,50
+Plaatsen middenoorbeluchtingsbuisjes bij kinderen (KNO): 15
+Wachttijden BC
+Besnijdenis als zelfstandige verrichting (urologie, heelkunde): 34
+Behandeling spataderen (endovasculaire procedure) (dermatologie, heelkunde): 50,50
+Mohs chirurgie (dermatologie): 51
 Toelichting
 nb: er zijn momenteel te weinig geplande behandelingen die voldoen aan de NZa-definitie om een representatieve wachttijd te tonen.
 Op deze pagina

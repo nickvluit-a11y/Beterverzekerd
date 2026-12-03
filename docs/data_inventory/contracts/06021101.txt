@@ -21,7 +21,7 @@ Kijk in de online zorgzoeker van uw zorgverzekeraar.
 Vul daar de naam van uw zorgverlener in.
 De links naar de zorgzoekers van alle zorgverzekeraars vindt u [ HIER ].
 Wilt u meer weten? Kijk dan op de website van uw zorgverzekeraar of bel uw zorgverzekeraar.
-Laatste update: 12-11-2026.
+Laatste update: 30-11-2026.
 Contracten met zorgverzekeraars in 2026
 Laatste update: 02-03-2026
 Medisch specialistische zorg
@@ -93,14 +93,14 @@ Zorg & Zekerheid
 Gecontracteerd
 Partijen hebben overeenstemming voor 2026
 Contracten met zorgverzekeraars in 2027
-Laatste update: 12-11-2026
+Laatste update: 30-11-2026
 Medisch specialistische zorg
 Zorgverzekeraar
 Status contractering
 Toelichting
 ASR
-Niet gecontracteerd
-Partijen zijn in overleg
+Gecontracteerd
+Partijen hebben overeenstemming voor 2027
 CZ
 Niet gecontracteerd
 Partijen zijn in overleg
@@ -114,8 +114,8 @@ Menzis
 Niet gecontracteerd
 Partijen zijn in overleg
 Salland
-Niet gecontracteerd
-Partijen zijn in overleg
+Gecontracteerd
+Partijen hebben overeenstemming voor 2027
 VGZ
 Niet gecontracteerd
 Partijen zijn in overleg

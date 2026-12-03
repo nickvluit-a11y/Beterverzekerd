@@ -1,5 +1,5 @@
 source: https://www.lumc.nl/patientenzorg/uw-bezoek/uw-afspraak/wachttijden-en-wachtlijsten/
-fetched: 2026-11-30
+fetched: 2026-12-03
 
 Wachttijden en wachtlijsten | LUMC
 LUMC Pers- en nieuwsberichten

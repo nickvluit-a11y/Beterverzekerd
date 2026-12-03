@@ -1,6 +1,6 @@
 # Zorgvinder CZ (contracten 2027)
 
-Run: 2026-11-30.
+Run: 2026-12-03.
 
 Per plaats (25 km) de ziekenhuizen; de zoeker toont er 30 per lijst. Daarna elke kwaliteitslocatie die nog ontbreekt gericht op naam in haar eigen plaats.
 
@@ -35,9 +35,9 @@ Per plaats (25 km) de ziekenhuizen; de zoeker toont er 30 per lijst. Daarna elke
 | ziekenhuis | doetinchem | 11 | 11 | 1  |
 | ziekenhuis | winterswijk | 6 | 6 | 1  |
 | ziekenhuis | deventer | 12 | 12 | 1  |
-| ziekenhuis | zwolle | 10 | 10 | 1  |
+| ziekenhuis | zwolle | 9 | 9 | 1  |
 | ziekenhuis | harderwijk | 11 | 11 | 1  |
-| ziekenhuis | meppel | 9 | 9 | 1  |
+| ziekenhuis | meppel | 8 | 8 | 1  |
 | ziekenhuis | hardenberg | 5 | 5 | 1  |
 | ziekenhuis | almelo | 14 | 14 | 1  |
 | ziekenhuis | enschede | 10 | 10 | 1  |
@@ -67,8 +67,8 @@ Per plaats (25 km) de ziekenhuizen; de zoeker toont er 30 per lijst. Daarna elke
 | ziekenhuis | dokkum | 2 | 2 | 1  |
 | ziekenhuis | emmeloord | 4 | 4 | 1  |
 
-- tijdslimiet bereikt na 11 gevonden locaties; de rest volgt bij de volgende run
-- gericht op naam gezocht: 80 locaties, 11 met resultaat
-- uit een eerdere run bewaard (met hun eigen datum): 189 locaties
+- tijdslimiet bereikt na 75 gevonden locaties; de rest volgt bij de volgende run
+- gericht op naam gezocht: 205 locaties, 75 met resultaat
+- uit een eerdere run bewaard (met hun eigen datum): 87 locaties
 
-Totaal: 503 unieke locaties; status: vergoed_als_contract 202, gecontracteerd 169, in_onderhandeling 132.
+Totaal: 509 unieke locaties; status: vergoed_als_contract 198, gecontracteerd 174, in_onderhandeling 137.

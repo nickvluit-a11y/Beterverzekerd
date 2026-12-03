@@ -1,14 +1,14 @@
 # Contractpagina's ophalen
 
-Laatste run: 2026-11-30.
+Laatste run: 2026-12-03.
 
 | AGB | resultaat | URL |
 |---|---|---|
 | 06010619 | fout: not fetching https://www.meandermc.nl/praktische-informatie/kosten-en-vergoedingen/zorgverzekeraars-en-meander: robots.t | https://www.meandermc.nl/praktische-informatie/kosten-en-vergoedingen/zorgverzekeraars-en-meander |
 | 06010420 | fout: 403 Client Error: Forbidden for url: https://www.isala.nl/praktische-informatie/prijzen-rekening-en-uw-verzekering/contr | https://www.isala.nl/praktische-informatie/prijzen-rekening-en-uw-verzekering/contracten-met-zorgverzekeraars/ |
 | 06010534 | fout: not fetching https://www.geldersevallei.nl/over-zgv/onderhandelingen-zorgverzekeraars: robots.txt unreachable: SSLError | https://www.geldersevallei.nl/over-zgv/onderhandelingen-zorgverzekeraars |
-| 06011002 | fout: 403 Client Error: Forbidden for url: https://www.maasziekenhuispantein.nl/praktische-informatie/kosten-ziekenhuiszorg/co | https://www.maasziekenhuispantein.nl/praktische-informatie/kosten-ziekenhuiszorg/contracten-met-zorgverzekeraars/ |
 | 06010530 | fout: 404 Client Error: Not Found for url: https://www.skbwinterswijk.nl/afspraken-zorgverzekeraars-2026 | https://www.skbwinterswijk.nl/afspraken-zorgverzekeraars-2026 |
+| 06010417 | fout: 404 Client Error: Not Found for url: https://www.dz.nl/patient/tarieven-en-vergoeding | https://www.dz.nl/patient/tarieven-en-vergoeding |
 | 06010533 | fout: not fetching https://stjansdal.nl/patienten-en-bezoekers/kosten-en-zorgverzekering/zorgverzekeringen: robots.txt unreach | https://stjansdal.nl/patienten-en-bezoekers/kosten-en-zorgverzekering/zorgverzekeringen |
 | 06010535 | fout: 403 Client Error: Forbidden for url: https://www.rijnstate.nl/praktische-informatie/zorgkosten-en-vergoedingen/contracte | https://www.rijnstate.nl/praktische-informatie/zorgkosten-en-vergoedingen/contracten-en-tarieven/ |
 | 06010862 | fout: not fetching https://www.hagaziekenhuis.nl/over-hagaziekenhuis/ook-goed-om-te-weten/de-kosten-van-een-ziekenhuisbezoek/z | https://www.hagaziekenhuis.nl/over-hagaziekenhuis/ook-goed-om-te-weten/de-kosten-van-een-ziekenhuisbezoek/zorgverzekering/zorgverzekering-2026/ |
@@ -30,7 +30,7 @@ Laatste run: 2026-11-30.
 | 06010518 | ok (html, 0 tabellen) | https://www.cwz.nl/naar-het-ziekenhuis/ziektekosten-en-rekeningen/wordt-mijn-zorg-vergoed |
 | 06010419 | ok (html, 2 tabellen) | https://www.mst.nl/zorgkosten/zorgverzekering-2027 |
 | 06010421 | ok (html, 0 tabellen) | https://www.zgt.nl/praktische-informatie/tarieven-en-zorgverzekeringen/zorgverzekeraars-en-overeenkomsten/ |
-| 06010417 | ok (html, 0 tabellen) | https://www.dz.nl/patient/tarieven-en-vergoeding |
+| 06011002 | ok (html, 1 tabellen) | https://www.maasziekenhuispantein.nl/praktische-informatie/kosten-ziekenhuiszorg/contracten-met-zorgverzekeraars/ |
 | 06010418 | ok (html, 1 tabellen) | https://www.saxenburgh.nl/praktische-informatie/kosten-en-vergoedingen |
 | 06011202 | ok (html, 0 tabellen) | https://www.flevoziekenhuis.nl/opname-bezoek/kosten-en-zorgverzekering/contracten-zorgverzekeraars-voor-2027/ |
 | 06010702 | ok (html, 2 tabellen) | https://www.nwz.nl/algemene-informatie/kosten-en-vergoedingen/gecontracteerde-zorgverzekeraars |

@@ -1,7 +1,8 @@
 source: https://www.maasstadziekenhuis.nl/wachttijden/wachttijd-behandelingen
-fetched: 2026-11-30
+fetched: 2026-12-03
 
 Wachttijd behandelingen Maasstad Ziekenhuis
+Wachttijden
 Wachttijd behandelingen
 Wachttijd behandelingen
 Op deze pagina ziet u de gemiddelde wachttijden over de afgelopen 3 maanden voor de meest voorkomende behandelingen. Dit kan afwijken van de actuele wachttijd.
@@ -17,6 +18,88 @@ Onze wachttijden staan op 3 verschillende pagina's.
 Wachttijd tot onze poliklinieken .
 Wachttijd voor behandelingen .
 Wachttijd voor onderzoeken .
+Wachttijden behandelingen
+Behandelingen
+Weken
+Dagen
+Anser Prostaatcentrum
+3
+21
+Baarmoederverwijdering
+8
+54
+Besnijdenis (Urologie)
+8
+52
+Carpaal Tunnel Syndroom (Neurochirurgie)
+6
+38
+Carpaal Tunnel Syndroom (Orthopedie, Plastische Chirurgie)
+7
+44
+Dupuytren
+20
+136
+Galblaas
+5
+31
+Hernia
+9
+59
+Incontinentie vrouw
+7
+49
+IUI Intra-Uteriene Inseminatie - Gynaecologie
+1
+4
+Kijkoperatie knie
+6
+42
+Liesbreuk
+8
+56
+Meniscus en/of kniebanden
+7
+45
+Mohs chirurgie
+8
+54
+Neus-/keelamandelen (tonsillectomie/adenotomie)
+8
+52
+Neustussenschot
+8
+51
+Oorbuisjes
+6
+41
+Prostaatoperatie
+5
+29
+Slokdarmverwijdering
+4
+24
+Spataderen (chirurgisch)
+7
+43
+Staar
+6
+36
+Sterilisatie man (Urologie)
+10
+70
+Sterilisatie vrouw - Gynaecologie
+10
+70
+Totale heup operatie
+7
+49
+Totale knie operatie
+7
+47
+Vaatchirurgie (PAOD)
+1
+4
 Volgens de richtlijnen van het Ministerie van Volksgezondheid, Welzijn en Sport wordt de wachttijd gepubliceerd in weken. De actuele wachttijd vindt u onder de kolom 'dagen'.
 Laatst gewijzigd: per 26 november 2026
-20261123.1
+20261201.13

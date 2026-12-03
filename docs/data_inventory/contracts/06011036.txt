@@ -1,7 +1,7 @@
 source: https://www.bravis.nl/met-welke-zorgverzekeraars-werkt-het-bravis-samen
 
 Met welke zorgverzekeraars werkt het Bravis samen? | Bravis
-Ga naar hoofdinhoud
+Markdown version Ga naar hoofdinhoud
 Zoeken
 U bevindt zich hier:
 Home
@@ -37,7 +37,7 @@ a.s.r. Zorgzoeker
 V
 V
 Zilveren Kruis
-orgverzekeringen N.V.
+Zorgverzekeringen N.V.
 Achmea
 Zilveren Kruis Zorgzoeker
 V
