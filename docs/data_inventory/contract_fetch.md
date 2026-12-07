@@ -1,10 +1,11 @@
 # Contractpagina's ophalen
 
-Laatste run: 2026-12-03.
+Laatste run: 2026-12-07.
 
 | AGB | resultaat | URL |
 |---|---|---|
 | 06010619 | fout: not fetching https://www.meandermc.nl/praktische-informatie/kosten-en-vergoedingen/zorgverzekeraars-en-meander: robots.t | https://www.meandermc.nl/praktische-informatie/kosten-en-vergoedingen/zorgverzekeraars-en-meander |
+| 06010518 | fout: not fetching https://www.cwz.nl/naar-het-ziekenhuis/ziektekosten-en-rekeningen/wordt-mijn-zorg-vergoed: robots.txt disal | https://www.cwz.nl/naar-het-ziekenhuis/ziektekosten-en-rekeningen/wordt-mijn-zorg-vergoed |
 | 06010420 | fout: 403 Client Error: Forbidden for url: https://www.isala.nl/praktische-informatie/prijzen-rekening-en-uw-verzekering/contr | https://www.isala.nl/praktische-informatie/prijzen-rekening-en-uw-verzekering/contracten-met-zorgverzekeraars/ |
 | 06010534 | fout: not fetching https://www.geldersevallei.nl/over-zgv/onderhandelingen-zorgverzekeraars: robots.txt unreachable: SSLError | https://www.geldersevallei.nl/over-zgv/onderhandelingen-zorgverzekeraars |
 | 06010530 | fout: 404 Client Error: Not Found for url: https://www.skbwinterswijk.nl/afspraken-zorgverzekeraars-2026 | https://www.skbwinterswijk.nl/afspraken-zorgverzekeraars-2026 |
@@ -27,7 +28,6 @@ Laatste run: 2026-12-03.
 | 06011032 | ok (html, 0 tabellen) | https://www.bernhoven.nl/kosten-en-zorgverzekering/contracten-met-zorgverzekeraars/ |
 | 06020502 | ok (html, 6 tabellen) | https://www.radboudumc.nl/patientenzorg/uw-afspraak/zorgverzekering/kosten-van-zorg/wordt-mijn-behandeling-vergoed/heeft-uw-zorgverzekeraar-een-contract-met-het-radboudumc-voor-2026 |
 | 06010509 | ok (html, 0 tabellen) | https://www.slingeland.nl/contracten-met-zorgverzekeraars-voor-2026 |
-| 06010518 | ok (html, 0 tabellen) | https://www.cwz.nl/naar-het-ziekenhuis/ziektekosten-en-rekeningen/wordt-mijn-zorg-vergoed |
 | 06010419 | ok (html, 2 tabellen) | https://www.mst.nl/zorgkosten/zorgverzekering-2027 |
 | 06010421 | ok (html, 0 tabellen) | https://www.zgt.nl/praktische-informatie/tarieven-en-zorgverzekeringen/zorgverzekeraars-en-overeenkomsten/ |
 | 06011002 | ok (html, 1 tabellen) | https://www.maasziekenhuispantein.nl/praktische-informatie/kosten-ziekenhuiszorg/contracten-met-zorgverzekeraars/ |
@@ -65,7 +65,7 @@ Laatste run: 2026-12-03.
 | 06010205 | ok (pdf, 1 tabellen) | https://www.frisiusmc.nl/patienten-en-bezoekers/afspraak-en-opname/kosten-en-verzekeringen/$11538/$11759/Gecontracteerde%20zorgverzekeraars%202026.pdf |
 | 06010210 | ok (pdf, 1 tabellen) | https://www.frisiusmc.nl/patienten-en-bezoekers/afspraak-en-opname/kosten-en-verzekeringen/$11538/$11759/Gecontracteerde%20zorgverzekeraars%202026.pdf |
 | 06011036 | ok (html, 3 tabellen) | https://www.bravis.nl/met-welke-zorgverzekeraars-werkt-het-bravis-samen |
-| 06010901 | ok (html, 14 tabellen) | https://www.adrz.nl/kosten-en-verzekering/veelgestelde-vragen/?catID=214 |
+| 06010901 | ok (html, 13 tabellen) | https://www.adrz.nl/kosten-en-verzekering/veelgestelde-vragen/?catID=214 |
 | 06010304 | ok (html, 0 tabellen) | https://www.treant.nl/afspraak-bezoek/praktische-informatie/contracten-met-zorgverzekeraars/contracten-met-zorgverzekeraars-ziekenhuiszorg |
 | 06010755 | ok (html, 1 tabellen) | https://www.rkz.nl/informatie/kosten-en-vergoeding/ |
 | 06011011 | ok (html, 0 tabellen) | https://www.annaziekenhuis.nl/voor-jou-als-patient/prijzen-en-vergoedingen/contracten-met-zorgverzekeraars/ |

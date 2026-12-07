@@ -1,5 +1,5 @@
 source: https://www.stjansdal.nl/toegangstijden
-fetched: 2026-12-03
+fetched: 2026-12-07
 
 Wachttijden | Ziekenhuis St Jansdal Belangrijke melding Sommige mensen kunnen niet inloggen met de DigiD app op hun Android-telefoon. U kunt daardoor ook problemen hebben met inloggen op MijnStJansdal. Bekijk wat u kunt doen op de website van DigiD .
 Sluiten
@@ -156,8 +156,8 @@ Lelystad
 Eerste afspraak: 15
 Neurologie
 Harderwijk
-Eerste afspraak: 10
-Combinatieafspraak Carpaal Tunnel Syndroom (CTS) of Ulnaropathie: 7
+Eerste afspraak: 50
+Combinatieafspraak Carpaal Tunnel Syndroom (CTS) of Ulnaropathie: 50
 Cominatieafspraak geheugenpoli: 57
 Combinatieafspraak Ischias met MRI (lumbosacraal radiculair syndroom met MRI): 22
 TIA / lichte CVA: 0
@@ -166,8 +166,8 @@ Dronten
 Eerste afspraak: 50
 Lelystad
 Eerste afspraak: 55
-Combinatieafspraak Carpaal Tunnel Syndroom (CTS) of Ulnaropathie: 18
-Cominatieafspraak geheugenpoli: 37
+Combinatieafspraak Carpaal Tunnel Syndroom (CTS) of Ulnaropathie: 55
+Cominatieafspraak geheugenpoli: 55
 Combinatieafspraak Ischias met MRI (lumbosacraal radiculair syndroom met MRI): 16
 TIA / lichte CVA: 0
 Combinatieafspraak stenose met MRI: 55

@@ -1,5 +1,5 @@
 source: https://zuyderland.nl/wacht-toegangstijden/
-fetched: 2026-12-03
+fetched: 2026-12-07
 
 Zuyderland | Archief Wacht- en toegangstijden - Zuyderland
 Zuyderland » Wacht- en toegangstijden feed
@@ -17,7 +17,7 @@ Toegangstijd eerste polikliniek bezoek Wachttijd behandeling Wachttijd diagnosti
 Voor
 Selecteer specialisme
 Alle specialismen
-Academie van Zelfzorg Academisch MS Centrum Zuyd Acute Opname Afdeling Ambulant Consultteam Anesthesie Antistollingscentrum Apotheek Bariatrie en Obesitas Bekkenbodemcentrum Bloedafname Borstcentrum Cardiologie Care - De Baenje Centrale Sterilisatie Afdeling Chirurgie Congresbureau CVA Dagverpleging De zorg van de toekomst Dermatochirurgie Dermatologie Diabetes Advies Centrum (DAC) Dialyse Diëtetiek Digitale Zorg Dikkedarmkanker Duurzaamheid Eerste Harthulp en Hartbewaking Endoscopie Enkel en voet poli Ergotherapie Fellow Vaat flebologie Fysiotherapie Geboortecentrum Geestelijke Gezondheidszorg Geestelijke verzorging en pastoraat Geheugencentrum Geriatrische Revalidatie Zorg Gipskamer Gynaecologie Hand & Pols Kliniek Hartrevalidatie Heelkunde Hematologie Heup en knie centrum Hoofdpijncentrum Huidkanker Infectiepreventie Intensive Care (IC) Interne Geneeskunde Interstitiële Longaandoeningen Jeugdgezondheidszorg Keel-, Neus- en Oorheelkunde Kind & Adolescent Kinderdagverpleging Kinderdiabetes Kindergeneeskunde Kinderlongpoli Kinderlongzorg Kinderorthopedie Kinderorthopedie Kinderwenspoli Klinische Chemie en Hematologie Klinische farmacie Klinische Fysica Klinische Geriatrie Klinische Neurofysiologie / Vaatfunctie klinische pathologie Klinische psychologie Leefstijlloket Liesbreukcentrum Zuyd Logopedie Long- en thoraxchirurgie Longfunctie Longgeneeskunde Maag- en Slokdarmcentrum Limburg Maag-Darm en Leverziekten Maatschappelijk Werk Mammacarcinoom Mammacare Medisch Maatschappelijk Werk Medisch specialist Medische beeldvorming Medische microbiologie Medische Psychologie Mijn Zuyderland Mohs' chirurgie Mondziekten, Kaak- en Aangezichtschirurgie Neonatologie Neuro-oncologie Neurochirurgie Neurologie Neuroradiologie Nucleaire geneeskunde Obstetrie Oncologische Zorg Oogheelkunde Operatiekamers (OK) Orthopedie Ouderengeneeskunde Palliatieve zorg Parkinson Pathologie Patientenservice Pijn Centrum Pijnbestrijding Plastische chirurgie Poliklinische operatiekamer Psychiatrie Psychologie Pulmocheck Radiologie Radiotherapie Reumatologie Revalidatie Schildkliercentrum Zuyd Schouder en elleboog centrum Seksuologie Slaap en Apneu Centrum Zuyd Solicare Spoedeisende Hulp (SEH) Spoedpost Sport orthopedisch centrum Sport Orthopedisch Centrum Stomapoli Systeemziekten Taalpunt TIA service Transferpunt Traumachirurgie Traumatologie Trechterborst Trombosedienst Urologie Vaatcentrum weer in balans met en na kanker Wervelkolomcentrum Zuyd Wondpoli Ziekenhuis algemeen Ziekenhuisapotheek Zingeving & Ethiek Zorgcentra Zorgcentrum Glana
+Academie van Zelfzorg Academisch MS Centrum Zuyd Acute Opname Afdeling Ambulant Consultteam Anesthesie Antistollingscentrum Apotheek Bariatrie en Obesitas Bekkenbodemcentrum Bloedafname Borstcentrum Cardiologie Care - De Baenje Centrale Sterilisatie Afdeling Chirurgie Congresbureau CVA Dagverpleging De zorg van de toekomst Dermatochirurgie Dermatologie Diabetes Advies Centrum (DAC) Dialyse Diëtetiek Digitale Zorg Dikkedarmkanker Duurzaamheid Eerste Harthulp en Hartbewaking Endoscopie Enkel en voet poli Ergotherapie Fellow Vaat flebologie Fysiotherapie Geboortecentrum Geestelijke Gezondheidszorg Geestelijke verzorging en pastoraat Geheugencentrum Geriatrische Revalidatie Zorg Gipskamer Gynaecologie Hand & Pols Kliniek Hartrevalidatie Heelkunde Hematologie Heup en knie centrum Hoofdpijncentrum Huidkanker Infectiepreventie Intensive Care (IC) Interne Geneeskunde Interstitiële Longaandoeningen Jeugdgezondheidszorg Keel-, Neus- en Oorheelkunde Kind & Adolescent Kinderdagverpleging Kinderdiabetes Kindergeneeskunde Kinderlongpoli Kinderlongzorg Kinderorthopedie Kinderorthopedie Kinderwenspoli Klinische Chemie en Hematologie Klinische farmacie Klinische Fysica Klinische Geriatrie Klinische Neurofysiologie / Vaatfunctie klinische pathologie Klinische psychologie Leefstijlloket Liesbreukcentrum Zuyd Logopedie Long- en thoraxchirurgie Longfunctie Longgeneeskunde Maag- en Slokdarmcentrum Limburg Maag-Darm en Leverziekten Maatschappelijk Werk Mammacarcinoom Mammacare Medisch Maatschappelijk Werk Medisch specialist Medische beeldvorming Medische microbiologie Medische Psychologie Mijn Zuyderland Mohs' chirurgie Mondziekten, Kaak- en Aangezichtschirurgie Neonatologie Neuro-oncologie Neurochirurgie Neurologie Neuroradiologie Nucleaire geneeskunde Obstetrie Oncologische Zorg Oogheelkunde Operatiekamers (OK) Orthopedie Ouderengeneeskunde Palliatieve zorg Parkinson Pathologie Patientenservice Pijn Centrum Pijnbestrijding Plastische chirurgie Poliklinische operatiekamer Psychiatrie Psychologie Pulmocheck Radiologie Radiotherapie Reumatologie Revalidatie Schildkliercentrum Zuyd Schouder en elleboog centrum Seksuologie Slaap en Apneu Centrum Zuyd Solicare Spoedeisende Hulp (SEH) Spoedpost Sport Orthopedisch Centrum Sport orthopedisch centrum Stomapoli Systeemziekten Taalpunt TIA service Transferpunt Traumachirurgie Traumatologie Trechterborst Trombosedienst Urologie Vaatcentrum weer in balans met en na kanker Wervelkolomcentrum Zuyd Wondpoli Ziekenhuis algemeen Ziekenhuisapotheek Zingeving & Ethiek Zorgcentra Zorgcentrum Glana
 Verwijder filters
 *Toegangstijden Eerste Polikliniek Bezoek (EPB)
 Het aantal dagen vanaf het moment dat u een afspraak maakt voor de polikliniek, tot het moment dat u terecht kunt.
@@ -48,20 +48,20 @@ Type wachttijd
 Cardiologie
 Cardiologie
 heerlen
-heerlen: 31 dagen 31
+heerlen: 5 dagen 5
 sittard-geleen
-sittard-geleen: 40 dagen 40
+sittard-geleen: 41 dagen 41
 brunssum
-brunssum: 18 dagen 18
+brunssum: 32 dagen 32
 kerkrade
 echt
 Type wachttijd
 Toegangstijd eerste polikliniek bezoek
 Hartrevalidatie
 heerlen
-heerlen: 5 dagen 5
+heerlen: 6 dagen 6
 sittard-geleen
-sittard-geleen: 26 dagen 26
+sittard-geleen: 23 dagen 23
 brunssum
 kerkrade
 echt
@@ -69,7 +69,7 @@ Type wachttijd
 Wachttijd behandeling
 Hartkatheterisatie/Dotterbehandeling
 heerlen
-heerlen: 33 dagen 33
+heerlen: 30 dagen 30
 sittard-geleen
 brunssum
 kerkrade
@@ -78,7 +78,7 @@ Type wachttijd
 Wachttijd behandeling
 Implantatie Pacemaker
 heerlen
-heerlen: 34 dagen 34
+heerlen: 30 dagen 30
 sittard-geleen
 brunssum
 kerkrade
@@ -88,9 +88,9 @@ Wachttijd behandeling
 Chirurgie
 Chirurgie - algemeen
 heerlen
-heerlen: 12 dagen 12
+heerlen: 9 dagen 9
 sittard-geleen
-sittard-geleen: 13 dagen 13
+sittard-geleen: 4 dagen 4
 brunssum
 kerkrade
 echt
@@ -107,7 +107,7 @@ Type wachttijd
 Toegangstijd eerste polikliniek bezoek
 Chirurgie - vaatpoli
 heerlen
-heerlen: 9 dagen 9
+heerlen: 10 dagen 10
 sittard-geleen
 brunssum
 kerkrade
@@ -116,7 +116,7 @@ Type wachttijd
 Toegangstijd eerste polikliniek bezoek
 Liesbreukcentrum
 heerlen
-heerlen: 9 dagen 9
+heerlen: 2 dagen 2
 sittard-geleen
 sittard-geleen: 10 dagen 10
 brunssum
@@ -126,9 +126,9 @@ Type wachttijd
 Toegangstijd eerste polikliniek bezoek
 Chirurgie - GE/Onco
 heerlen
-heerlen: 5 dagen 5
+heerlen: 3 dagen 3
 sittard-geleen
-sittard-geleen: 4 dagen 4
+sittard-geleen: 3 dagen 3
 brunssum
 kerkrade
 echt
@@ -136,7 +136,7 @@ Type wachttijd
 Toegangstijd eerste polikliniek bezoek
 Chirurgie - Thorax
 heerlen
-heerlen: 9 dagen 9
+heerlen: 11 dagen 11
 sittard-geleen
 brunssum
 kerkrade
@@ -145,9 +145,9 @@ Type wachttijd
 Toegangstijd eerste polikliniek bezoek
 Operatieve behandeling navelbreuk (hernia umbilicalis) bij volwassenen
 heerlen
-heerlen: 103 dagen 103
+heerlen: 150 dagen 150
 sittard-geleen
-sittard-geleen: 103 dagen 103
+sittard-geleen: 150 dagen 150
 brunssum
 kerkrade
 echt
@@ -155,9 +155,9 @@ Type wachttijd
 Wachttijd behandeling
 Operatieve behandeling goedaardige aandoeningen van/rondom de anus
 heerlen
-heerlen: 28 dagen 28
+heerlen: 39 dagen 39
 sittard-geleen
-sittard-geleen: 28 dagen 28
+sittard-geleen: 39 dagen 39
 brunssum
 kerkrade
 echt
@@ -165,9 +165,9 @@ Type wachttijd
 Wachttijd behandeling
 Operatieve behandeling liesbreuk (hernia inguinalis/ hernia femoralis)
 heerlen
-heerlen: 123 dagen 123
+heerlen: 72 dagen 72
 sittard-geleen
-sittard-geleen: 123 dagen 123
+sittard-geleen: 72 dagen 72
 brunssum
 kerkrade
 echt
@@ -175,9 +175,9 @@ Type wachttijd
 Wachttijd behandeling
 Galblaasverwijdering
 heerlen
-heerlen: 32 dagen 32
+heerlen: 44 dagen 44
 sittard-geleen
-sittard-geleen: 32 dagen 32
+sittard-geleen: 44 dagen 44
 brunssum
 kerkrade
 echt
@@ -185,9 +185,27 @@ Type wachttijd
 Wachttijd behandeling
 Volumereductieoperatie maag bij overgewicht
 heerlen
-heerlen: 18 dagen 18
+heerlen: 15 dagen 15
 sittard-geleen
 brunssum
+kerkrade
+echt
+Type wachttijd
+Wachttijd behandeling
+(Vaat)chirurgische behandeling spataderen
+heerlen
+sittard-geleen
+brunssum
+brunssum: 55 dagen 55
+kerkrade
+echt
+Type wachttijd
+Wachttijd behandeling
+Behandeling spataderen (endovasculaire procedure)
+heerlen
+sittard-geleen
+brunssum
+brunssum: 45 dagen 45
 kerkrade
 echt
 Type wachttijd
@@ -195,19 +213,28 @@ Wachttijd behandeling
 Dermatologie
 Dermatologie
 heerlen
-heerlen: 27 dagen 27
+heerlen: 23 dagen 23
 sittard-geleen
-sittard-geleen: 39 dagen 39
+sittard-geleen: 31 dagen 31
 brunssum
-brunssum: 66 dagen 66
+brunssum: 72 dagen 72
 kerkrade
 kerkrade: 30 dagen 30
 echt
 Type wachttijd
 Toegangstijd eerste polikliniek bezoek
+Behandeling spataderen (endovasculaire procedure)
+heerlen
+sittard-geleen
+brunssum
+brunssum: 45 dagen 45
+kerkrade
+echt
+Type wachttijd
+Wachttijd behandeling
 Mohs chirurgie
 heerlen
-heerlen: 51 dagen 51
+heerlen: 58 dagen 58
 sittard-geleen
 brunssum
 kerkrade
@@ -217,9 +244,9 @@ Wachttijd behandeling
 Endoscopie
 Gastroscopie met of zonder dormicum
 heerlen
-heerlen: 32 dagen 32
+heerlen: 19 dagen 19
 sittard-geleen
-sittard-geleen: 27 dagen 27
+sittard-geleen: 18 dagen 18
 brunssum
 kerkrade
 echt
@@ -227,9 +254,9 @@ Type wachttijd
 Wachttijd diagnostiek
 Colonscopie
 heerlen
-heerlen: 17 dagen 17
+heerlen: 16 dagen 16
 sittard-geleen
-sittard-geleen: 40 dagen 40
+sittard-geleen: 26 dagen 26
 brunssum
 kerkrade
 echt
@@ -238,9 +265,19 @@ Wachttijd diagnostiek
 Gynaecologie
 Gynaecologie
 heerlen
-heerlen: 65 dagen 65
+heerlen: 75 dagen 75
 sittard-geleen
-sittard-geleen: 65 dagen 65
+sittard-geleen: 46 dagen 46
+brunssum
+kerkrade
+echt
+Type wachttijd
+Toegangstijd eerste polikliniek bezoek
+Kinderwenspoli
+heerlen
+heerlen: 45 dagen 45
+sittard-geleen
+sittard-geleen: 38 dagen 38
 brunssum
 kerkrade
 echt
@@ -248,9 +285,9 @@ Type wachttijd
 Toegangstijd eerste polikliniek bezoek
 Incontinentie voor de vrouw
 heerlen
-heerlen: 40 dagen 40
+heerlen: 53 dagen 53
 sittard-geleen
-sittard-geleen: 60 dagen 60
+sittard-geleen: 54 dagen 54
 brunssum
 kerkrade
 echt
@@ -268,7 +305,7 @@ Type wachttijd
 Wachttijd behandeling
 Geïsoleerde/ op zichzelf staande baarmoederverwijdering
 heerlen
-heerlen: 148 dagen 148
+heerlen: 106 dagen 106
 sittard-geleen
 brunssum
 kerkrade
@@ -277,7 +314,7 @@ Type wachttijd
 Wachttijd behandeling
 Operatieve behandeling urine-incontinentie en/of verzakking bij vrouw
 heerlen
-heerlen: 262 dagen 262
+heerlen: 260 dagen 260
 sittard-geleen
 brunssum
 kerkrade
@@ -286,7 +323,7 @@ Type wachttijd
 Wachttijd behandeling
 Sterilisatie vrouw als zelfstandige verrichting
 heerlen
-heerlen: 306 dagen 306
+heerlen: 305 dagen 305
 sittard-geleen
 brunssum
 kerkrade
@@ -296,9 +333,9 @@ Wachttijd behandeling
 Interne Geneeskunde
 Interne Geneeskunde - Algemeen
 heerlen
-heerlen: 58 dagen 58
+heerlen: 67 dagen 67
 sittard-geleen
-sittard-geleen: 34 dagen 34
+sittard-geleen: 62 dagen 62
 brunssum
 kerkrade
 echt
@@ -307,7 +344,7 @@ Toegangstijd eerste polikliniek bezoek
 Interne Geneeskunde - oncologie
 heerlen
 sittard-geleen
-sittard-geleen: 3 dagen 3
+sittard-geleen: 2 dagen 2
 brunssum
 kerkrade
 echt
@@ -318,18 +355,28 @@ Keel-, Neus- en Oorheelkunde
 heerlen
 heerlen: 60 dagen 60
 sittard-geleen
-sittard-geleen: 61 dagen 61
+sittard-geleen: 59 dagen 59
 brunssum
-brunssum: 62 dagen 62
+brunssum: 34 dagen 34
 kerkrade
 echt
 Type wachttijd
 Toegangstijd eerste polikliniek bezoek
+Tonsillectomie en/of adenotomie
+heerlen
+heerlen: 63 dagen 63
+sittard-geleen
+sittard-geleen: 63 dagen 63
+brunssum
+kerkrade
+echt
+Type wachttijd
+Wachttijd behandeling
 Primaire operatieve behandeling van afwijkingen van neustussenschot
 heerlen
-heerlen: 226 dagen 226
+heerlen: 177 dagen 177
 sittard-geleen
-sittard-geleen: 226 dagen 226
+sittard-geleen: 177 dagen 177
 brunssum
 kerkrade
 echt
@@ -337,19 +384,9 @@ Type wachttijd
 Wachttijd behandeling
 Plaatsen middenoorbeluchtingsbuisjes
 heerlen
-heerlen: 50 dagen 50
+heerlen: 47 dagen 47
 sittard-geleen
-sittard-geleen: 50 dagen 50
-brunssum
-kerkrade
-echt
-Type wachttijd
-Wachttijd behandeling
-Tonsillectomie en/of adenotomie
-heerlen
-heerlen: 100 dagen 100
-sittard-geleen
-sittard-geleen: 100 dagen 100
+sittard-geleen: 47 dagen 47
 brunssum
 kerkrade
 echt
@@ -357,9 +394,9 @@ Type wachttijd
 Wachttijd behandeling
 Anti-snurkbehandeling (CPAP, operatieve behandeling)
 heerlen
-heerlen: 76 dagen 76
+heerlen: 63 dagen 63
 sittard-geleen
-sittard-geleen: 76 dagen 76
+sittard-geleen: 63 dagen 63
 brunssum
 kerkrade
 echt
@@ -368,9 +405,9 @@ Wachttijd behandeling
 Kindergeneeskunde
 Pediatrie/Kindergeneeskunde
 heerlen
-heerlen: 34 dagen 34
+heerlen: 46 dagen 46
 sittard-geleen
-sittard-geleen: 33 dagen 33
+sittard-geleen: 45 dagen 45
 brunssum
 kerkrade
 echt
@@ -379,9 +416,9 @@ Toegangstijd eerste polikliniek bezoek
 Longgeneeskunde
 Longgeneeskunde
 heerlen
-heerlen: 45 dagen 45
+heerlen: 34 dagen 34
 sittard-geleen
-sittard-geleen: 46 dagen 46
+sittard-geleen: 48 dagen 48
 brunssum
 kerkrade
 echt
@@ -401,9 +438,9 @@ Toegangstijd eerste polikliniek bezoek
 Medische beeldvorming
 Echografie
 heerlen
-heerlen: 3 dagen 3
+heerlen: 2 dagen 2
 sittard-geleen
-sittard-geleen: 3 dagen 3
+sittard-geleen: 2 dagen 2
 brunssum
 kerkrade
 echt
@@ -411,9 +448,9 @@ Type wachttijd
 Wachttijd diagnostiek
 Echografie musculoskeletal
 heerlen
-heerlen: 20 dagen 20
+heerlen: 40 dagen 40
 sittard-geleen
-sittard-geleen: 20 dagen 20
+sittard-geleen: 40 dagen 40
 brunssum
 kerkrade
 echt
@@ -431,9 +468,9 @@ Type wachttijd
 Wachttijd diagnostiek
 MRI - musculoskeletal
 heerlen
-heerlen: 18 dagen 18
+heerlen: 19 dagen 19
 sittard-geleen
-sittard-geleen: 18 dagen 18
+sittard-geleen: 19 dagen 19
 brunssum
 kerkrade
 echt
@@ -441,9 +478,9 @@ Type wachttijd
 Wachttijd diagnostiek
 MRI - wervelkolomcentrum
 heerlen
-heerlen: 18 dagen 18
+heerlen: 19 dagen 19
 sittard-geleen
-sittard-geleen: 18 dagen 18
+sittard-geleen: 19 dagen 19
 brunssum
 kerkrade
 echt
@@ -451,9 +488,9 @@ Type wachttijd
 Wachttijd diagnostiek
 MRI - arthro
 heerlen
-heerlen: 17 dagen 17
+heerlen: 38 dagen 38
 sittard-geleen
-sittard-geleen: 17 dagen 17
+sittard-geleen: 38 dagen 38
 brunssum
 kerkrade
 echt
@@ -461,9 +498,9 @@ Type wachttijd
 Wachttijd diagnostiek
 MRI - abdomen
 heerlen
-heerlen: 4 dagen 4
+heerlen: 10 dagen 10
 sittard-geleen
-sittard-geleen: 4 dagen 4
+sittard-geleen: 10 dagen 10
 brunssum
 kerkrade
 echt
@@ -471,9 +508,9 @@ Type wachttijd
 Wachttijd diagnostiek
 MRI - Mammo
 heerlen
-heerlen: 13 dagen 13
+heerlen: 11 dagen 11
 sittard-geleen
-sittard-geleen: 13 dagen 13
+sittard-geleen: 11 dagen 11
 brunssum
 kerkrade
 echt
@@ -491,9 +528,9 @@ Type wachttijd
 Wachttijd diagnostiek
 Mammografie
 heerlen
-heerlen: 3 dagen 3
+heerlen: 2 dagen 2
 sittard-geleen
-sittard-geleen: 3 dagen 3
+sittard-geleen: 2 dagen 2
 brunssum
 kerkrade
 echt
@@ -511,9 +548,9 @@ Type wachttijd
 Wachttijd diagnostiek
 CT
 heerlen
-heerlen: 6 dagen 6
+heerlen: 7.5 dagen 7.5
 sittard-geleen
-sittard-geleen: 6 dagen 6
+sittard-geleen: 7.5 dagen 7.5
 brunssum
 kerkrade
 echt
@@ -521,9 +558,9 @@ Type wachttijd
 Wachttijd diagnostiek
 CT-Colon
 heerlen
-heerlen: 25 dagen 25
+heerlen: 9 dagen 9
 sittard-geleen
-sittard-geleen: 25 dagen 25
+sittard-geleen: 9 dagen 9
 brunssum
 kerkrade
 echt
@@ -531,9 +568,9 @@ Type wachttijd
 Wachttijd diagnostiek
 CT-coronair
 heerlen
-heerlen: 44 dagen 44
+heerlen: 19 dagen 19
 sittard-geleen
-sittard-geleen: 44 dagen 44
+sittard-geleen: 19 dagen 19
 brunssum
 kerkrade
 echt
@@ -542,9 +579,9 @@ Wachttijd diagnostiek
 Mondziekten, Kaak- en Aangezichtschirurgie
 Kaakchirurgie
 heerlen
-heerlen: 12 dagen 12
+heerlen: 3 dagen 3
 sittard-geleen
-sittard-geleen: 3 dagen 3
+sittard-geleen: 5 dagen 5
 brunssum
 kerkrade
 echt
@@ -552,9 +589,9 @@ Type wachttijd
 Toegangstijd eerste polikliniek bezoek
 Extractie gebitselement(en)
 heerlen
-heerlen: 12 dagen 12
+heerlen: 3 dagen 3
 sittard-geleen
-sittard-geleen: 3 dagen 3
+sittard-geleen: 5 dagen 5
 brunssum
 kerkrade
 echt
@@ -562,9 +599,9 @@ Type wachttijd
 Wachttijd behandeling
 Apexresectie(s)
 heerlen
-heerlen: 12 dagen 12
+heerlen: 3 dagen 3
 sittard-geleen
-sittard-geleen: 3 dagen 3
+sittard-geleen: 5 dagen 5
 brunssum
 kerkrade
 echt
@@ -573,7 +610,7 @@ Wachttijd behandeling
 Neurochirurgie
 Neurochirurgie
 heerlen
-heerlen: 19 dagen 19
+heerlen: 40 dagen 40
 sittard-geleen
 brunssum
 kerkrade
@@ -582,7 +619,7 @@ Type wachttijd
 Toegangstijd eerste polikliniek bezoek
 Operatieve behandeling hernia nuclei pulposi/kanaalstenose
 heerlen
-heerlen: 83 dagen 83
+heerlen: 104 dagen 104
 sittard-geleen
 brunssum
 kerkrade
@@ -591,7 +628,7 @@ Type wachttijd
 Wachttijd behandeling
 Spondylodese operatie aan de wervelkolom anders dan ihkv behandeling van hernia nuclei pulposi/kanaalstenose
 heerlen
-heerlen: 73 dagen 73
+heerlen: 51 dagen 51
 sittard-geleen
 brunssum
 kerkrade
@@ -600,7 +637,7 @@ Type wachttijd
 Wachttijd behandeling
 Neurolyse perifere zenuw, waaronder carpaal tunnel syndroom
 heerlen
-heerlen: 39 dagen 39
+heerlen: 53 dagen 53
 sittard-geleen
 brunssum
 kerkrade
@@ -610,9 +647,9 @@ Wachttijd behandeling
 Neurologie
 Neurologie
 heerlen
-heerlen: 37 dagen 37
+heerlen: 54 dagen 54
 sittard-geleen
-sittard-geleen: 53 dagen 53
+sittard-geleen: 54 dagen 54
 brunssum
 kerkrade
 echt
@@ -620,7 +657,7 @@ Type wachttijd
 Toegangstijd eerste polikliniek bezoek
 Neurologie - CTS
 heerlen
-heerlen: 38 dagen 38
+heerlen: 40 dagen 40
 sittard-geleen
 brunssum
 kerkrade
@@ -630,9 +667,9 @@ Toegangstijd eerste polikliniek bezoek
 Nucleaire geneeskunde
 Botdichtheidsmeting DEXA meting
 heerlen
-heerlen: 31 dagen 31
+heerlen: 3 dagen 3
 sittard-geleen
-sittard-geleen: 31 dagen 31
+sittard-geleen: 3 dagen 3
 brunssum
 kerkrade
 echt
@@ -651,9 +688,9 @@ Wachttijd diagnostiek
 Obstetrie
 Obstetrie
 heerlen
-heerlen: 10 dagen 10
+heerlen: 4 dagen 4
 sittard-geleen
-sittard-geleen: 3 dagen 3
+sittard-geleen: 5 dagen 5
 brunssum
 kerkrade
 echt
@@ -674,14 +711,14 @@ heerlen
 heerlen: 19 dagen 19
 sittard-geleen
 brunssum
-brunssum: 13 dagen 13
+brunssum: 31 dagen 31
 kerkrade
 echt
 Type wachttijd
 Toegangstijd eerste polikliniek bezoek
 Ooglidcorrectie
 heerlen
-heerlen: 33 dagen 33
+heerlen: 61 dagen 61
 sittard-geleen
 brunssum
 kerkrade
@@ -690,7 +727,7 @@ Type wachttijd
 Wachttijd behandeling
 Initiële staaroperatie
 heerlen
-heerlen: 41 dagen 41
+heerlen: 56 dagen 56
 sittard-geleen
 brunssum
 kerkrade
@@ -701,7 +738,7 @@ Orthopedie
 Orthopedie - Knieklachten
 heerlen
 sittard-geleen
-sittard-geleen: 39 dagen 39
+sittard-geleen: 46 dagen 46
 brunssum
 kerkrade
 echt
@@ -710,7 +747,7 @@ Toegangstijd eerste polikliniek bezoek
 Orthopedie - Schouderklachten
 heerlen
 sittard-geleen
-sittard-geleen: 40 dagen 40
+sittard-geleen: 38 dagen 38
 brunssum
 kerkrade
 echt
@@ -719,16 +756,7 @@ Toegangstijd eerste polikliniek bezoek
 Orthopedie - Heupklachten
 heerlen
 sittard-geleen
-sittard-geleen: 26 dagen 26
-brunssum
-kerkrade
-echt
-Type wachttijd
-Toegangstijd eerste polikliniek bezoek
-Orthopedie - Elleboog
-heerlen
-sittard-geleen
-sittard-geleen: 40 dagen 40
+sittard-geleen: 44 dagen 44
 brunssum
 kerkrade
 echt
@@ -746,7 +774,7 @@ Type wachttijd
 Wachttijd behandeling
 Operatieve behandeling hernia nuclei pulposi/kanaalstenose
 heerlen
-heerlen: 83 dagen 83
+heerlen: 104 dagen 104
 sittard-geleen
 brunssum
 kerkrade
@@ -755,7 +783,7 @@ Type wachttijd
 Wachttijd behandeling
 Spondylodese operatie aan de wervelkolom anders dan ihkv behandeling van hernia nuclei pulposi/kanaalstenose
 heerlen
-heerlen: 73 dagen 73
+heerlen: 51 dagen 51
 sittard-geleen
 brunssum
 kerkrade
@@ -765,7 +793,7 @@ Wachttijd behandeling
 Initiële totale heupvervanging
 heerlen
 sittard-geleen
-sittard-geleen: 112 dagen 112
+sittard-geleen: 113 dagen 113
 brunssum
 kerkrade
 echt
@@ -773,9 +801,9 @@ Type wachttijd
 Wachttijd behandeling
 Diagnostische en/of therapeutische kijkoperatie knie
 heerlen
-heerlen: 125 dagen 125
+heerlen: 132 dagen 132
 sittard-geleen
-sittard-geleen: 125 dagen 125
+sittard-geleen: 132 dagen 132
 brunssum
 kerkrade
 echt
@@ -784,7 +812,7 @@ Wachttijd behandeling
 Initiële totale knie vervanging
 heerlen
 sittard-geleen
-sittard-geleen: 147 dagen 147
+sittard-geleen: 160 dagen 160
 brunssum
 kerkrade
 echt
@@ -793,7 +821,7 @@ Wachttijd behandeling
 Operatieve behandeling meniscus en/of kniebanden (geen vers letsel, exclusief artroscopische behandeling)
 heerlen
 sittard-geleen
-sittard-geleen: 150 dagen 150
+sittard-geleen: 114 dagen 114
 brunssum
 kerkrade
 echt
@@ -804,7 +832,7 @@ Ouderengeneeskunde
 heerlen
 heerlen: 4 dagen 4
 sittard-geleen
-sittard-geleen: 27 dagen 27
+sittard-geleen: 11 dagen 11
 brunssum
 kerkrade
 echt
@@ -824,9 +852,9 @@ Toegangstijd eerste polikliniek bezoek
 Plastische chirurgie
 Plastische chirurgie
 heerlen
-heerlen: 16 dagen 16
+heerlen: 17 dagen 17
 sittard-geleen
-sittard-geleen: 3 dagen 3
+sittard-geleen: 13 dagen 13
 brunssum
 kerkrade
 echt
@@ -834,8 +862,9 @@ Type wachttijd
 Toegangstijd eerste polikliniek bezoek
 Plastische chirurgie - Hand/pols
 heerlen
-heerlen: 23 dagen 23
+heerlen: 30 dagen 30
 sittard-geleen
+sittard-geleen: 37 dagen 37
 brunssum
 kerkrade
 echt
@@ -862,9 +891,9 @@ Type wachttijd
 Wachttijd behandeling
 Triggerfingerrelease
 heerlen
-heerlen: 19 dagen 19
+heerlen: 39 dagen 39
 sittard-geleen
-sittard-geleen: 9 dagen 9
+sittard-geleen: 11 dagen 11
 brunssum
 kerkrade
 echt
@@ -872,9 +901,9 @@ Type wachttijd
 Wachttijd behandeling
 Operatieve behandeling contractuur van Dupuytren
 heerlen
-heerlen: 74 dagen 74
+heerlen: 64 dagen 64
 sittard-geleen
-sittard-geleen: 74 dagen 74
+sittard-geleen: 64 dagen 64
 brunssum
 kerkrade
 echt
@@ -882,9 +911,9 @@ Type wachttijd
 Wachttijd behandeling
 Operatieve borstreconstructie
 heerlen
-heerlen: 137 dagen 137
+heerlen: 126 dagen 126
 sittard-geleen
-sittard-geleen: 137 dagen 137
+sittard-geleen: 126 dagen 126
 brunssum
 kerkrade
 echt
@@ -893,7 +922,7 @@ Wachttijd behandeling
 Reumatologie
 Reumatologie
 heerlen
-heerlen: 17 dagen 17
+heerlen: 9 dagen 9
 sittard-geleen
 brunssum
 kerkrade
@@ -903,9 +932,9 @@ Toegangstijd eerste polikliniek bezoek
 Revalidatie
 Revalidatie - volwassenen
 heerlen
-heerlen: 8 dagen 8
+heerlen: 13 dagen 13
 sittard-geleen
-sittard-geleen: 8 dagen 8
+sittard-geleen: 13 dagen 13
 brunssum
 kerkrade
 echt
@@ -915,7 +944,7 @@ Sport orthopedisch centrum
 Sport orthopedisch centrum
 heerlen
 sittard-geleen
-sittard-geleen: 3 dagen 3
+sittard-geleen: 9 dagen 9
 brunssum
 kerkrade
 echt
@@ -924,7 +953,7 @@ Toegangstijd eerste polikliniek bezoek
 Urologie
 Urologie
 heerlen
-heerlen: 11 dagen 11
+heerlen: 26 dagen 26
 sittard-geleen
 sittard-geleen: 9 dagen 9
 brunssum
@@ -934,9 +963,9 @@ Type wachttijd
 Toegangstijd eerste polikliniek bezoek
 Sterilisatie man als zelfstandige verrichting
 heerlen
-heerlen: 11 dagen 11
+heerlen: 45 dagen 45
 sittard-geleen
-sittard-geleen: 33 dagen 33
+sittard-geleen: 16 dagen 16
 brunssum
 kerkrade
 echt
@@ -944,9 +973,9 @@ Type wachttijd
 Wachttijd behandeling
 Besnijdenis als zelfstandige verrichting
 heerlen
-heerlen: 46 dagen 46
+heerlen: 66 dagen 66
 sittard-geleen
-sittard-geleen: 46 dagen 46
+sittard-geleen: 58 dagen 58
 brunssum
 kerkrade
 echt
@@ -956,7 +985,7 @@ Wervelkolomcentrum Zuyd
 Wervelkolomcentrum Zuyd
 * afhankelijk van de triage kan de wachttijd met 2 tot 4 weken oplopen
 heerlen
-heerlen: 33 dagen 33
+heerlen: 41 dagen 41
 sittard-geleen
 brunssum
 kerkrade

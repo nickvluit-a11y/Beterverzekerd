@@ -1,5 +1,5 @@
 source: https://reinierdegraaf.nl/wachttijden
-fetched: 2026-12-03
+fetched: 2026-12-07
 
 Wachttijden - Reinier de Graaf - Je ziekenhuis voor het leven
 Nieuws feed

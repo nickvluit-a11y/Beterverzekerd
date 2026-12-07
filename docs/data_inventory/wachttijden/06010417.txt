@@ -1,5 +1,5 @@
 source: https://www.dz.nl/patient/wachttijden
-fetched: 2026-12-03
+fetched: 2026-12-07
 
 Wachttijden
 Laat de tekst voorlezen met ReadSpeaker webReader
@@ -26,7 +26,7 @@ Vindt u de wachttijd te lang? Neem dan contact op met uw zorgverzekeraar en vraa
 Ziekenhuischeck
 Op Ziekenhuischeck.nl kunt u informatie over ziekenhuizen bekijken en vergelijken. Bijvoorbeeld over wachttijden, kwaliteit en behandelresultaten.
 Deze pagina is op
-30 november 2026
+3 december 2026
 voor het laatst geactualiseerd.
 Borstcentrum
 Omschrijving
@@ -203,7 +203,7 @@ Wachttijd
 Type
 Wachttijd tot
 Omschrijving
-Interne Geneeskunde
+Interne geneeskunde
 Wachttijd
 5 dagen
 Type

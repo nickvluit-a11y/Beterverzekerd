@@ -1,5 +1,5 @@
 source: https://www.bernhoven.nl/wachttijden/
-fetched: 2026-12-03
+fetched: 2026-12-07
 
 Wachttijden - Bernhoven
 Skip to Content
@@ -67,7 +67,7 @@ C
 Cardiologie
 Wachttijd
 Eerste bezoek poli cardiologie | polikliniekbezoek
-14 dagen (Uden) - 35 dagen (Oss)
+7 dagen (Uden) - 7 dagen (Oss)
 Chirurgie
 Wachttijd
 Eerste bezoek poli chirurgie | polikliniekbezoek

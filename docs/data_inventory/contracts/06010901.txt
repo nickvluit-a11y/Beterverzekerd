@@ -73,7 +73,6 @@ Digitale anamnese
 Gespreksassistent
 Thuismonitoring
 Virtual fracture care
-Digitaal contact
 Persoonlijke gezondheidsomgeving
 Wachttijden Adrz
 Uw opname
@@ -154,7 +153,7 @@ Status onderhandelingen afspraken zorgverzekeraars
 Status onderhandelingen afspraken zorgverzekeraars
 2026
 
-[linked document: https://www.adrz.nl/app/uploads/2026/11/20-11-26-status-onderhandelingen-afspraken-zorgverzekeraars.pdf]
+[linked document: https://www.adrz.nl/app/uploads/2026/12/7-12-2026-status-onderhandelingen-afspraken-zorgverzekeraars.pdf]
 Status onderhandelingen afspraken zorgverzekeraars
 2027
 

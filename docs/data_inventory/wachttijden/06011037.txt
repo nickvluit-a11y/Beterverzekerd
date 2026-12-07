@@ -1,5 +1,5 @@
 source: https://www.etz.nl/afspraken/wachttijden/
-fetched: 2026-12-03
+fetched: 2026-12-07
 
 Wachttijden - Elisabeth-TweeSteden Ziekenhuis
 Elisabeth-TweeSteden Ziekenhuis » feed

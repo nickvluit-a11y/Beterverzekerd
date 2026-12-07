@@ -54,7 +54,7 @@ Link kopiëren
 Link gekopieerd!
 Delen via e-mail
 Delen via e-mail
-12 november 2026
+03 december 2026
 Contractering 2026
 Contracten zorgverzekeraars 2026
 Zorgverzekeraars maken uiterlijk 12 november 2026 hun premies, polisvoorwaarden en polisaanbod voor 2027 bekend. Daarbij informeren zij verzekerden ook over de zorgaanbieders waarmee zij voor 2027 een contract hebben afgesloten.
@@ -69,14 +69,14 @@ a.s.r.
 Contract
 Contract
 Caresq
-Nog in onderhandeling
-Nog in onderhandeling
+Contract
+Contract
 CZ
 Contract
-Nog in onderhandeling
+Contract
 DSW
 Contract
-Nog in onderhandeling
+Contract
 Menzis
 Nog in onderhandeling
 Contract
@@ -149,4 +149,4 @@ Zorg & Zekerheid
 – Zorg en Zekerheid
 Disclaimer
 Deze informatie is met de uiterste zorg samengesteld. Desondanks kan het ETZ niet instaan voor de juistheid en volledigheid van deze gegevens. Aan deze gegevens kunnen op geen wijze rechten ontleend worden. Neem contact op met je zorgverzekeraar voor de meest actuele informatie over de vergoeding van de zorg.
-Laatste update: 12-11-2026
+Laatste update: 03-12-2026

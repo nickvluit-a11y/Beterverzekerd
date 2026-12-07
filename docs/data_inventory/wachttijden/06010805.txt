@@ -1,5 +1,5 @@
 source: https://www.vanweelbethesda.nl/wachttijden/wachttijdpolikliniek
-fetched: 2026-12-03
+fetched: 2026-12-07
 
 Wachttijd Polikliniek - Het Van Weel-Bethesda Ziekenhuis
 U bent nu hier:

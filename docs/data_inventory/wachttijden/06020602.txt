@@ -1,5 +1,5 @@
 source: https://www.umcutrecht.nl/en/waiting-times
-fetched: 2026-12-03
+fetched: 2026-12-07
 
 ﻿
 Waiting times - UMC Utrecht

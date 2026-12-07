@@ -1,5 +1,5 @@
 source: https://www.tergooi.nl/goed-om-weten/wachttijden/
-fetched: 2026-12-03
+fetched: 2026-12-07
 
 Wachttijden in Tergooi MC - Tergooi MC
 Tergooi MC » feed
@@ -22,7 +22,7 @@ Het aantal dagen tussen het moment dat een patiënt de indicatie voor een operat
 Wachttijden voor onderzoek (in dagen)
 Het aantal dagen tussen het moment dat een patiënt van buiten het ziekenhuis een afspraak maakt voor gebruik van een diagnostische techniek tot het moment van toepassing van de diagnostiek. We meten hierbij standaard de 3e mogelijkheid in de agenda.
 Werkelijke wachttijd
-Uw wachttijd kan afwijken van onderstaand overzicht. Afhankelijk van uw klachten of aandoening kan de wachttijd per patiënt verschillen. Ook wanneer u een voorkeur heeft voor een bepaalde specialist of een specifieke behandeling krijgt. Wanneer uw huisarts u met spoed doorstuurt, bent u altijd zo spoedig mogelijk aan de beurt.
+Uw wachttijd kan afwijken van onderstaand overzicht. Afhankelijk van uw klachten of aandoening kan de wachttijd per patiënt verschillen. Ook wanneer u een voorkeur heeft voor een bepaalde specialist of een specifieke behandeling krijgt. Wanneer uw huisarts u met spoed doorstuurt, bent u altijd zo snel mogelijk aan de beurt.
 Voor de werkelijke wachttijd van de betreffende behandeling of polikliniek kunt u contact opnemen met de afdeling of polikliniek .
 Onze wachttijden
 Afdeling of Polikliniek
@@ -208,7 +208,6 @@ Uw zorgverzekeraar kan u hierin ondersteunen, zodat u mogelijk sneller geholpen 
 Snel naar
 Goed om te weten
 Inloggen Mijn Tergooi
-Opvragen dossier
 Mijn rechten en plichten
 Kosten en vergoedingen
 Wachttijden in Tergooi MC

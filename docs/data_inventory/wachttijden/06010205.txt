@@ -1,5 +1,5 @@
 source: https://www.frisiusmc.nl/patienten-en-bezoekers/naar-het-ziekenhuis/wachttijden
-fetched: 2026-12-03
+fetched: 2026-12-07
 
 Wachttijden › Frisius MC
 Spring naar inhoud

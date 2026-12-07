@@ -1,5 +1,5 @@
 source: https://www.adrz.nl/opname-en-bezoek/wachttijden-adrz/
-fetched: 2026-12-03
+fetched: 2026-12-07
 
 Adrz - Wachttijden Adrz
 oEmbed (JSON)
@@ -55,7 +55,6 @@ Digitale anamnese
 Gespreksassistent
 Thuismonitoring
 Virtual fracture care
-Digitaal contact
 Persoonlijke gezondheidsomgeving
 Wachttijden Adrz
 Uw opname

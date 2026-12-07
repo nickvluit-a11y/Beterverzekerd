@@ -1,5 +1,5 @@
 source: https://mst.nl/wachttijden/orthopedie
-fetched: 2026-12-03
+fetched: 2026-12-07
 
 Wachttijden Orthopedie
 Wachttijden Orthopedie
@@ -10,34 +10,34 @@ Scrollende tabel Locatie
 Wachttijd (in dagen)
 Opmerking
 Enschede
-6
+4
 Schouderspreekuur
 14
 Specialistisch spreekuur kinderorthopedie
-26
+42
 Sportspreekuur multidisciplinair (UT campus)
 12
 Oldenzaal
-34
+39
 Afhankelijk van de arts die spreekuur draait op de buitenpolikliniek.
 Spreekuur kinderorthopedie
-47
+33
 Wachttijden behandeling (na bezoek aan polikliniek)
 Scrollende tabel Behandeling
 Wachttijd (in dagen)
 Opmerking
 Cuff repair, stabilisatie
-200
+180
 Hallux valgus, hamerteen, artrodese enkel
 120
 Kijkoperatie knie
-45
+30
 Schouderoperatie
 200
 Meniscus en/of kniebanden operatie
-62
+65
 Totale heupprothese
-120
+100
 Totale knieprothese
 100
 Voorste kruisband

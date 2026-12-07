@@ -1,5 +1,5 @@
 source: https://www.diakonessenhuis.nl/wachttijden
-fetched: 2026-12-03
+fetched: 2026-12-07
 
 Actuele wachttijden | Diakonessenhuis
 Hier leest u de actuele wachttijden voor onze polikliniek afspraken, behandelingen en onderzoeken. De wachttijden staan in weekdagen. We vernieuwen het overzicht iedere week.
@@ -10,45 +10,45 @@ Eerste afspraak met de arts
 Eerste afspraak met de arts
 Wachttijd (in dagen)
 Allergologie
-Wachttijd (in dagen): 117 dagen
+Wachttijd (in dagen): 123 dagen
 Ga naar het specialisme Allergologie
 Cardiologie
 Eerste afspraak met de arts
 Eerste afspraak met de arts
 Wachttijd (in dagen)
 Cardiologie
-Wachttijd (in dagen): 21 dagen
+Wachttijd (in dagen): 15 dagen
 Ga naar het specialisme Cardiologie
 Chirurgie
 Eerste afspraak met de arts
 Eerste afspraak met de arts
 Wachttijd (in dagen)
 Chirurgie
-Wachttijd (in dagen): 10 dagen
+Wachttijd (in dagen): 1 dag
 Chirurgie – Diabetische voet spreekuur
-Wachttijd (in dagen): 3 dagen
+Wachttijd (in dagen): 2 dagen
 Chirurgie – Galblaas
-Wachttijd (in dagen): 10 dagen
+Wachttijd (in dagen): 6 dagen
 Chirurgie – Kleine verrichtingen (ingegroeide teennagel, vetbult, etc)
-Wachttijd (in dagen): 9 dagen
+Wachttijd (in dagen): 6 dagen
 Chirurgie - Liesbreukcentrum
-Wachttijd (in dagen): 8 dagen
+Wachttijd (in dagen): 14 dagen
 Chirurgie – Mammapoli
 Wachttijd (in dagen): 1 dag
-Chirurgie – Ontlasting (defecatie ) Expertise centrum
-Wachttijd (in dagen): 17 dagen
 Chirurgie – Proctologie (anale klachten)
-Wachttijd (in dagen): 24 dagen
+Wachttijd (in dagen): 21 dagen
+Chirurgie – Ontlasting (defecatie ) Expertise centrum
+Wachttijd (in dagen): 31 dagen
 Chirurgie – Single Visit Liesbreukcentrum (diagnose en behandeling op dezelfde dag)
-Wachttijd (in dagen): 23 dagen
+Wachttijd (in dagen): 29 dagen
 Chirurgie - Spatadercentrum
-Wachttijd (in dagen): 58 dagen
+Wachttijd (in dagen): 14 dagen
 Chirurgie – Traumatologie niet spoedeisend
-Wachttijd (in dagen): 4 dagen
+Wachttijd (in dagen): 3 dagen
 Chirurgie – Vaatchirurgie
-Wachttijd (in dagen): 10 dagen
+Wachttijd (in dagen): 49 dagen
 Chirurgie – Wondexpertisecentrum
-Wachttijd (in dagen): 4 dagen
+Wachttijd (in dagen): 2 dagen
 Wachttijden tot een behandeling
 Wachttijden tot een behandeling
 Wachttijd (in dagen)
@@ -85,12 +85,12 @@ Eerste afspraak met de arts
 Eerste afspraak met de arts
 Wachttijd (in dagen)
 Dermatologie
-Wachttijd (in dagen): 14 dagen
+Wachttijd (in dagen): 25 dagen
 Wachttijden tot een behandeling
 Wachttijden tot een behandeling
 Wachttijd (in dagen)
 Spataderenbehandeling
-Wachttijd (in dagen): 75 dagen
+Wachttijd (in dagen): 56 dagen
 Ga naar het specialisme Dermatologie
 Gynaecologie
 Eerste afspraak met de arts
@@ -101,17 +101,17 @@ Wachttijd (in dagen): 58 dagen
 Wachttijden tot een behandeling
 Wachttijden tot een behandeling
 Wachttijd (in dagen)
-Baarmoederverwijdering
-Wachttijd (in dagen): 68 dagen
 Operatieve behandeling stressincontinentie
-Wachttijd (in dagen): 84 dagen
+Wachttijd (in dagen): 87 dagen
+Baarmoederverwijdering
+Wachttijd (in dagen): 44 dagen
 Ga naar het specialisme Gynaecologie
 Interne geneeskunde
 Eerste afspraak met de arts
 Eerste afspraak met de arts
 Wachttijd (in dagen)
 Interne geneeskunde
-Wachttijd (in dagen): 41 dagen
+Wachttijd (in dagen): 60 dagen
 Ga naar het specialisme Interne geneeskunde
 Kaakchirurgie
 Eerste afspraak met de arts
@@ -125,16 +125,16 @@ Eerste afspraak met de arts
 Eerste afspraak met de arts
 Wachttijd (in dagen)
 Kindergeneeskunde
-Wachttijd (in dagen): 19 dagen
+Wachttijd (in dagen): 29 dagen
 Kindergeneeskunde - ADHD / ADD
-Wachttijd (in dagen): 59 dagen
+Wachttijd (in dagen): 51 dagen
 Ga naar het specialisme Kindergeneeskunde
 KNO (Keel-, neus- en oorheelkunde)
 Eerste afspraak met de arts
 Eerste afspraak met de arts
 Wachttijd (in dagen)
 KNO
-Wachttijd (in dagen): 14 dagen
+Wachttijd (in dagen): 5 dagen
 Wachttijden tot een behandeling
 Wachttijden tot een behandeling
 Wachttijd (in dagen)
@@ -150,7 +150,7 @@ Eerste afspraak met de arts
 Eerste afspraak met de arts
 Wachttijd (in dagen)
 Liesbreukcentrum Nederland
-Wachttijd (in dagen): 8 dagen
+Wachttijd (in dagen): 14 dagen
 Wachttijden tot een behandeling
 Wachttijden tot een behandeling
 Wachttijd (in dagen)
@@ -226,26 +226,26 @@ Wachttijd (in dagen)
 Orthopedie
 Wachttijd (in dagen): 10 dagen
 Orthopedie - Knieklachten
-Wachttijd (in dagen): 17 dagen
+Wachttijd (in dagen): 5 dagen
 Orthopedie - Heupklachten
-Wachttijd (in dagen): 17 dagen
+Wachttijd (in dagen): 5 dagen
 Orthopedie - Schouder- en elleboogklachten
-Wachttijd (in dagen): 25 dagen
+Wachttijd (in dagen): 28 dagen
 Orthopedie - Voet- en enkelklachten
-Wachttijd (in dagen): 20 dagen
+Wachttijd (in dagen): 27 dagen
 Orthopedie - Rugklachten
-Wachttijd (in dagen): 10 dagen
+Wachttijd (in dagen): 12 dagen
 Wachttijden tot een behandeling
 Wachttijden tot een behandeling
 Wachttijd (in dagen)
 Knie - nieuwe knie
-Wachttijd (in dagen): 45 dagen
-Knie - meniscus- en/of knieband operatie
-Wachttijd (in dagen): 21 dagen
+Wachttijd (in dagen): 60 dagen
 Knie - kijkoperatie knie (meniscus)
 Wachttijd (in dagen): 21 dagen
+Knie - meniscus- en/of knieband operatie
+Wachttijd (in dagen): 21 dagen
 Knie - voorste kruisband operatie
-Wachttijd (in dagen): 45 dagen
+Wachttijd (in dagen): 60 dagen
 Heup - nieuwe heup
 Wachttijd (in dagen): 45 dagen
 Schouder/elleboog - nieuwe schouder
@@ -261,26 +261,26 @@ Wachttijd (in dagen): 60 dagen
 Rug - rug operatie (spondylodese, laminectomie)
 Wachttijd (in dagen): 60 dagen
 Ga naar het specialisme Orthopedie
-Ouderengeneeskunde
+Ouderengeneeskunde (Geriatrie)
 Eerste afspraak met de arts
 Eerste afspraak met de arts
 Wachttijd (in dagen)
-Ouderengeneeskunde
-Wachttijd (in dagen): 24 dagen
-Ga naar het specialisme Ouderengeneeskunde
+Ouderengeneeskunde (Geriatrie)
+Wachttijd (in dagen): 44 dagen
+Ga naar het specialisme Ouderengeneeskunde (Geriatrie)
 Pijnbehandeling
 Eerste afspraak met de arts
 Eerste afspraak met de arts
 Wachttijd (in dagen)
 Pijnbehandeling
-Wachttijd (in dagen): 56 dagen
+Wachttijd (in dagen): 54 dagen
 Ga naar het specialisme Pijnbehandeling
 Plastische chirurgie
 Eerste afspraak met de arts
 Eerste afspraak met de arts
 Wachttijd (in dagen)
 Plastische chirurgie
-Wachttijd (in dagen): 3 dagen
+Wachttijd (in dagen): 2 dagen
 Wachttijden tot een behandeling
 Wachttijden tot een behandeling
 Wachttijd (in dagen)
@@ -303,31 +303,31 @@ CT-scan (gemiddelde wachttijd voor de verschillende CT onderzoeken)
 Wachttijd (in dagen): 17 dagen
 MRI onderzoek (gemiddelde wachttijd voor de verschillende MRI onderzoeken)
 Wachttijd (in dagen): 33 dagen
-Echografie
-Wachttijd (in dagen): 15 dagen
 Botdichtheidsmeting (dexa meting)
-Wachttijd (in dagen): 29 dagen
+Wachttijd (in dagen): 23 dagen
+Echografie
+Wachttijd (in dagen): 8 dagen
 Ga naar het specialisme Radiologie
 Reumatologie
 Eerste afspraak met de arts
 Eerste afspraak met de arts
 Wachttijd (in dagen)
 Reumatologie
-Wachttijd (in dagen): 125 dagen
+Wachttijd (in dagen): 45 dagen
 Ga naar het specialisme Reumatologie
 Revalidatie
 Eerste afspraak met de arts
 Eerste afspraak met de arts
 Wachttijd (in dagen)
 Revalidatiegeneeskunde
-Wachttijd (in dagen): 10 dagen
+Wachttijd (in dagen): 25 dagen
 Ga naar het specialisme Revalidatie
 Urologie
 Eerste afspraak met de arts
 Eerste afspraak met de arts
 Wachttijd (in dagen)
 Urologie
-Wachttijd (in dagen): 180 dagen
+Wachttijd (in dagen): 60 dagen
 Ga naar het specialisme Urologie
 Uitleg wachttijden
 Een ander woord voor wachttijd is toegangstijd.

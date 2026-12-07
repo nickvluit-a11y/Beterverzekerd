@@ -1,5 +1,5 @@
 source: https://www.radboudumc.nl/patientenzorg/uw-afspraak/meer-informatie/praktische-informatie/wachttijden
-fetched: 2026-12-03
+fetched: 2026-12-07
 
 Wachttijden en toegangstijden - Radboudumc
 Wachttijden - Radboudumc
@@ -64,10 +64,10 @@ Wachttijden behandelingen
 Wij publiceren de doorlooptijd van de wachttijden. Met de doorlooptijd van de wachttijd wordt de tijd tussen de start van het zorgtraject en het moment van de ingreep bedoeld. Hiervoor worden data uit het ziekenhuissysteem opgehaald. De mediaan van de wachttijden wordt weergegeven in dagen.
 Over de wachttijden
 De gepubliceerde wachttijden zijn altijd een indicatie. In de praktijk kan het zijn dat de wachttijd afwijkt van de tijden op de website. Soms duurt het langer, bijvoorbeeld door uw specifieke medische situatie of als u graag door een bepaalde specialist gezien wilt worden. Maar u kunt ook sneller aan de beurt zijn. Bijvoorbeeld als de arts vindt dat u sneller geholpen moet worden. Omdat de wachttijden een indicatie zijn, kunt u geen rechten ontlenen aan deze informatie.
-23 november 2026
+7 december 2026
 Dagen
 Ablatie
-83
+71
 Apexresectie(s) (kaakchirurgie)
 0
 Behandeling spataderen (endovasculaire procedure) (heelkunde, dermatologie)
@@ -75,43 +75,41 @@ Behandeling spataderen (endovasculaire procedure) (heelkunde, dermatologie)
 Bypass-operatie als zelfstandige verrichting (cardiothoracale chirurgie)
 0
 Dotterbehandeling (cardiologie)
-7
+10
 Extractie gebitselement(en) (kaakchirurgie)
 0
 Galblaasverwijdering (heelkunde)
 0
 Geïsoleerde/ op zichzelf staande baarmoederverwijdering (gynaecologie)
-175
+171
 Hartkatheterisatie (cardiologie)
 3
-Initiële operatieve behandeling carpaal tunnel syndroom (heelkunde, orthopedie, plastische chirurgie)
-70
 Initiële staaroperatie (oogheelkunde)
-34
+37
 Initiële totale heupvervanging (orthopedie)
-108
+159
 Initiële totale knie vervanging (orthopedie)
-131
+123
 IUI (gynaecologie)
-23
+25
 IVF/ICSI (gynaecologie)
-16
+17
 Mohs chirurgie (dermatologie)
 120
 Ooglidcorrectie (oogheelkunde)
-41
+38
 Operatieve behandeling liesbreuk (hernia inguinalis/ hernia femoralis) (heelkunde)
-20
+17
 Operatieve behandeling urine-incontinentie en/of verzakking bij vrouw (gynaecologie)
-135
+171
 Operatieve borstreconstructie (plastische chirurgie)
 0
 Plaatsen middenoorbeluchtingsbuisjes (keel-, neus- en oorheelkunde)
-34
+101
 Primair operatieve behandeling van afwijkingen van neustussenschot (keel-, neus- en oorheelkunde)
 1
 Tonsillectomie en/of adenotomie (kno)
-77
+104
 Triggerfingerrelease (plastische chirurgie)
 0
 Wachttijden diagnostiek
@@ -125,20 +123,20 @@ Deze pagina voorlezen
 Voorlezen
 Wachttijden diagnostiek
 De gepubliceerde wachttijden zijn altijd een indicatie. Afhankelijk van het specifieke onderzoek dat uw behandelend arts heeft aangevraagd kan de wachttijd langer of korter zijn. De wachttijd is ook afhankelijk van uw specifieke medische situatie. Op grond van uw verwijzing en uw situatie bepaalt de specialist hoe snel u gezien zult worden. Hebt u direct zorg nodig, dan wordt u meteen geholpen.
-23 november 2026
+7 december 2026
 Dagen
 MRI hersenen
-4
+15
 MRI heup(en)/ onderste extremiteit(en)
-4
+15
 MRI nek
-4
+15
 MRI rug
-4
+15
 MRI schouder(s)/bovenste extremiteit(en
-4
+15
 CT scan
-11
+13
 Gastroscopie
 0
 Colonscopie
@@ -146,11 +144,11 @@ Colonscopie
 Mammografie
 2
 Echografie
-12
+6
 Röntgen
 0
 Botdichtheidsmeting DEXA meting
-12
+6
 Baarmoederhalsafwijkingen uitstrijkje
 14
 Persoonlijk account

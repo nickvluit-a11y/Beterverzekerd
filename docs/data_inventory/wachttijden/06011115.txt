@@ -1,5 +1,5 @@
 source: https://www.viecuri.nl/naar-het-ziekenhuis/wachttijden/
-fetched: 2026-12-03
+fetched: 2026-12-07
 
 Wachttijden
 direct naar inhoud

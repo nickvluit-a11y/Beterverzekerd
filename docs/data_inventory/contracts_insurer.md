@@ -2,9 +2,9 @@
 
 ## cz_zorgvinder
 
-509 locaties in de zorgzoeker, 213 gekoppeld aan onze locaties, 154 organisaties met een status.
+509 locaties in de zorgzoeker, 214 gekoppeld aan onze locaties, 154 organisaties met een status.
 
-Status per organisatie: gecontracteerd 65, vergoed_als_contract 47, in_onderhandeling 42
+Status per organisatie: gecontracteerd 68, vergoed_als_contract 46, in_onderhandeling 40
 
 Niet gekoppeld (eerste 40):
 
@@ -24,13 +24,13 @@ Niet gekoppeld (eerste 40):
 - St. Antonius Ziekenhuis, spatadercentrum Woerden, Polanerbaan 2, Woerden (vergoed_als_contract)
 - Barbara Polikliniek, Elisabethdreef 4, Culemborg (vergoed_als_contract)
 - Diakonessenhuis, loc. Doorn, Bergweg 2, Doorn (vergoed_als_contract)
-- Meander Medisch Centrum Locatie Baarn, Baarnsche dijk 8, Baarn (vergoed_als_contract)
+- Meander Medisch Centrum Locatie Baarn, Baarnsche dijk 8, Baarn (gecontracteerd)
 - Stichting Tergooi (Blaricum), Rijksstraatweg 1, Blaricum (vergoed_als_contract)
-- Meander Medisch Centrum Locatie Leusden, De Mulderij 2, Leusden (vergoed_als_contract)
+- Meander Medisch Centrum Locatie Leusden, De Mulderij 2, Leusden (gecontracteerd)
 - Bloedafname Mijdrecht, Hoofdweg 1, Mijdrecht (vergoed_als_contract)
 - Rivas Locatie Lingepolikliniek, Lingesteynplantsoen 3, Leerdam (gecontracteerd)
-- Meander Medisch Centrum Locatie Bunschoten, Chopinstraat 2d, Bunschoten-Spakenburg (vergoed_als_contract)
-- Polikliniek Schoonhoven, Oranjeplaats 21g, Schoonhoven (vergoed_als_contract)
+- Meander Medisch Centrum Locatie Bunschoten, Chopinstraat 2d, Bunschoten-Spakenburg (gecontracteerd)
+- Polikliniek Schoonhoven, Oranjeplaats 21g, Schoonhoven (gecontracteerd)
 - het Jeroen Pit Huis Zorg Bv, Meibergdreef 91, Amsterdam (gecontracteerd)
 - OLVG, locatie Spuistraat, Spuistraat 239, Amsterdam (gecontracteerd)
 - Esthetisch Centrum Jan van Goyen (OLVG), loc. Concertgebouwplein, Concertgebouwplein 11, Amsterdam (gecontracteerd)
@@ -53,7 +53,7 @@ Niet gekoppeld (eerste 40):
 
 876 locaties in de zorgzoeker, 321 gekoppeld aan onze locaties, 170 organisaties met een status.
 
-Status per organisatie: in_onderhandeling 129, gecontracteerd 41
+Status per organisatie: in_onderhandeling 128, gecontracteerd 42
 
 Niet gekoppeld (eerste 40):
 
@@ -70,7 +70,7 @@ Niet gekoppeld (eerste 40):
 - Diak Clinic, Jagersingel 1, Zeist (in_onderhandeling)
 - Diakonessenhuis, loc. Zeist, Jagersingel 1, Zeist (in_onderhandeling)
 - Liesbreukcentrum Nederland, Jagersingel 1, Zeist (in_onderhandeling)
-- Ceulen Klinieken, loc. Utrecht, Grauwaartsingel 476, Utrecht (in_onderhandeling)
+- Ceulen Klinieken, loc. Utrecht, Grauwaartsingel 476, Utrecht (gecontracteerd)
 - Het Expertisecentrum - Dr. Brinkmann Kliniek, loc. Nieuwegein, Edisonbaan 22, Nieuwegein (gecontracteerd)
 - St. Antonius Ziekenhuis, loc. Utrecht, Soestwetering 1, Utrecht (in_onderhandeling)
 - Nederlands Astmacentrum Davos, Transferteam, Professor Bronkhorstlaan 10, Bilthoven (in_onderhandeling)
@@ -100,9 +100,9 @@ Niet gekoppeld (eerste 40):
 
 ## menzis_zorgvinder
 
-1021 locaties in de zorgzoeker, 269 gekoppeld aan onze locaties, 168 organisaties met een status.
+1023 locaties in de zorgzoeker, 268 gekoppeld aan onze locaties, 167 organisaties met een status.
 
-Status per organisatie: in_onderhandeling 85, gecontracteerd 45, vergoed_als_contract 38
+Status per organisatie: in_onderhandeling 79, gecontracteerd 52, vergoed_als_contract 36
 
 Niet gekoppeld (eerste 40):
 
@@ -117,7 +117,7 @@ Niet gekoppeld (eerste 40):
 - Medinello (TopzorgGroep), loc. Zeist, Badmeester Schenkpad 14, Zeist (in_onderhandeling)
 - St. Antonius Ziekenhuis, loc. polikliniek Utrecht Overvecht, Neckardreef 6, Utrecht (in_onderhandeling)
 - Diakonessenhuis, loc. Zeist, Jagersingel 1, Zeist (vergoed_als_contract)
-- CIR, loc. Zeist, Arnhemse Bovenweg 140, Zeist (vergoed_als_contract)
+- CIR, loc. Zeist, Arnhemse Bovenweg 140, Zeist (gecontracteerd)
 - STICHTING BESTE ZORG, Amersfoortseweg 43, Huis ter Heide (in_onderhandeling)
 - AC UTRECHT, Van Vollenhovenlaan 659, Utrecht (gecontracteerd)
 - MRI Centrum, loc. mobiele standplaats Utrecht, Amazonedreef 41, Utrecht (vergoed_als_contract)
