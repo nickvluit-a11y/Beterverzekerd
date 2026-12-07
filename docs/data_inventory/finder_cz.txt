@@ -12,7 +12,6 @@ Verstuur filter op naam van de zorgverlener
 Contract in 2027
 Met contract of vergoed als contract
 Met omzetplafond
-Nog geen contract: een deel niet vergoed
 Geen contract: een deel niet vergoed
 Afstand
 Tot 2 km
@@ -28,10 +27,9 @@ Alle reviews voor kwaliteit Alle reviews
 8 of hoger voor reviewscore 8 of hoger
 7 of hoger voor reviewscore 7 of hoger
 6 of hoger voor reviewscore 6 of hoger
-Filteren 4 actief Filteren 4
+Filteren 3 actief Filteren 3
 actieve filters Actieve filters: Met contract Verwijder Met contract filter
 Met omzetplafond Verwijder Met omzetplafond filter
-Nog geen contract Verwijder Nog geen contract filter
 Tot 10 km Verwijder Tot 10 km filter
 Jaarselectie filter 2026
 2027
@@ -68,7 +66,7 @@ Diakonessenhuis Bosboomstraat 1
 1,6 km - 1,6 kilometer van je locatie Utrecht, Bosboomstraat 1
 (Nog) geen contract: wel vergoed
 Met omzetplafond
-Reviews: 6,9 op basis van 56 waarderingen voor Reviews 6 , 9 56 reviews
+Reviews: 6,9 op basis van 54 waarderingen voor Reviews 6 , 9 54 reviews
 Polikliniek Utrecht Overvecht Neckardreef 6
 2,6 km - 2,6 kilometer van je locatie Utrecht, Neckardreef 6
 (Nog) geen contract: wel vergoed
@@ -80,12 +78,12 @@ A.A. Hijmans van den Berghgebouw Universiteitsweg 98
 3,7 km - 3,7 kilometer van je locatie Utrecht, Universiteitsweg 98
 (Nog) geen contract: wel vergoed
 Met omzetplafond
-Reviews: 7,8 op basis van 99 waarderingen voor Reviews 7 , 8 99 reviews
+Reviews: 7,7 op basis van 95 waarderingen voor Reviews 7 , 7 95 reviews
 Stratenum Universiteitsweg 100
 3,7 km - 3,7 kilometer van je locatie Utrecht, Universiteitsweg 100
 (Nog) geen contract: wel vergoed
 Met omzetplafond
-Reviews: 7,8 op basis van 99 waarderingen voor Reviews 7 , 8 99 reviews
+Reviews: 7,7 op basis van 95 waarderingen voor Reviews 7 , 7 95 reviews
 Wilhelmina Kinderziekenhuis Lundlaan 6
 3,9 km - 3,9 kilometer van je locatie Utrecht, Lundlaan 6
 (Nog) geen contract: wel vergoed
@@ -95,12 +93,12 @@ Umc Utrecht Heidelberglaan 100
 4,0 km - 4,0 kilometer van je locatie Utrecht, Heidelberglaan 100
 (Nog) geen contract: wel vergoed
 Met omzetplafond
-Reviews: 8,0 op basis van 85 waarderingen voor Reviews 8 , 0 85 reviews
+Reviews: 7,9 op basis van 81 waarderingen voor Reviews 7 , 9 81 reviews
 St. Antonius Ziekenhuis Locatie Utrecht Soestwetering 1
 4,6 km - 4,6 kilometer van je locatie Utrecht, Soestwetering 1
 (Nog) geen contract: wel vergoed
 Met omzetplafond
-Reviews: 7,9 op basis van 48 waarderingen voor Reviews 7 , 9 48 reviews
+Reviews: 7,8 op basis van 46 waarderingen voor Reviews 7 , 8 46 reviews
 St. Antonius Spatadercentrum Van Lawick van Pabstlaan 12
 7,2 km - 7,2 kilometer van je locatie De Meern, Van Lawick van Pabstlaan 12
 (Nog) geen contract: wel vergoed
@@ -109,7 +107,7 @@ St. Antonius Ziekenhuis Locatie Nieuwegein Koekoekslaan 1
 7,9 km - 7,9 kilometer van je locatie Nieuwegein, Koekoekslaan 1
 (Nog) geen contract: wel vergoed
 Met omzetplafond
-Reviews: 7,2 op basis van 45 waarderingen voor Reviews 7 , 2 45 reviews
+Reviews: 7,1 op basis van 43 waarderingen voor Reviews 7 , 1 43 reviews
 Polikliniek Houten Hofspoor 2
 8,4 km - 8,4 kilometer van je locatie Houten, Hofspoor 2
 (Nog) geen contract: wel vergoed
@@ -118,19 +116,19 @@ Stichting Alexander Monro Ziekenhuis Professor Bronkhorstlaan 10g 94
 9,0 km - 9,0 kilometer van je locatie Bilthoven, Professor Bronkhorstlaan 10g 94
 Contract: vergoed
 Met omzetplafond
-Reviews: 9,4 op basis van 206 waarderingen voor Reviews 9 , 4 206 reviews
+Reviews: 9,4 op basis van 198 waarderingen voor Reviews 9 , 4 198 reviews
 UMC Utrecht, loc. Alexander Monro Ziekenhuis Professor Bronkhorstlaan 10
 9,0 km - 9,0 kilometer van je locatie Bilthoven, Professor Bronkhorstlaan 10
 (Nog) geen contract: wel vergoed
 Met omzetplafond
-Reviews: 7,8 op basis van 99 waarderingen voor Reviews 7 , 8 99 reviews
+Reviews: 7,7 op basis van 95 waarderingen voor Reviews 7 , 7 95 reviews
 Diakonessenhuis, loc. Zeist Jagersingel 1
 9,5 km - 9,5 kilometer van je locatie Zeist, Jagersingel 1
 (Nog) geen contract: wel vergoed
 Met omzetplafond
-Reviews: 7,7 op basis van 92 waarderingen voor Reviews 7 , 7 92 reviews
+Reviews: 7,6 op basis van 88 waarderingen voor Reviews 7 , 6 88 reviews
 Liesbreukcentrum Nederland, loc. Diakonessenhuis Zeist Jagersingel 1
 9,5 km - 9,5 kilometer van je locatie Zeist, Jagersingel 1
 (Nog) geen contract: wel vergoed
 Met omzetplafond
-Reviews: 7,7 op basis van 92 waarderingen voor Reviews 7 , 7 92 reviews
+Reviews: 7,6 op basis van 88 waarderingen voor Reviews 7 , 6 88 reviews

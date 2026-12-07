@@ -1687,9 +1687,9 @@
     } ],
     "scores" : [ {
       "typeScore" : "ZORGKAART_NEDERLAND",
-      "waarde" : 8,
+      "waarde" : 7.9,
       "schaal" : 10,
-      "aantalWaarderingen" : 85,
+      "aantalWaarderingen" : 81,
       "website" : "https://www.zorgkaartnederland.nl/zorginstelling/ziekenhuis-umc-utrecht-locatie-heidelberglaan-utrecht-243812",
       "scoreToevoegenUrl" : "https://www.zorgkaartnederland.nl/zorginstelling/ziekenhuis-umc-utrecht-locatie-heidelberglaan-utrecht-243812/waardeer"
     } ],
@@ -4301,6 +4301,15 @@
       "naam" : "Ziekenhuis / ZBC",
       "aandoeningen" : [ ]
     } ],
+    "scores" : [ {
+      "typeScore" : "ZORGKAART_NEDERLAND",
+      "waarde" : 8.7,
+      "schaal" : 10,
+      "aantalWaarderingen" : 62,
+      "website" : "https://www.zorgkaartnederland.nl/zorginstelling/revalidatiecentrum-topzorggroep-revalidatie-utrecht-utrecht-3064143",
+      "scoreToevoegenUrl" : "https://www.zorgkaartnederland.nl/zorginstelling/revalidatiecentrum-topzorggroep-revalidatie-utrecht-utrecht-3064143/waardeer"
+    } ],
+    "zorgkaartNederlandId" : "3064143",
     "etalageInformatie" : [ ],
     "pakketten" : [ {
       "contractStatus" : "IN_ONDERHANDELING",
@@ -4941,7 +4950,7 @@
       "typeScore" : "ZORGKAART_NEDERLAND",
       "waarde" : 9.1,
       "schaal" : 10,
-      "aantalWaarderingen" : 105,
+      "aantalWaarderingen" : 98,
       "website" : "https://www.zorgkaartnederland.nl/zorginstelling/overige-kliniek-xpert-clinics-locatie-zeist-de-dreef-zeist-3047328",
       "scoreToevoegenUrl" : "https://www.zorgkaartnederland.nl/zorginstelling/overige-kliniek-xpert-clinics-locatie-zeist-de-dreef-zeist-3047328/waardeer"
     } ],
@@ -6629,7 +6638,7 @@
       "typeScore" : "ZORGKAART_NEDERLAND",
       "waarde" : 6.9,
       "schaal" : 10,
-      "aantalWaarderingen" : 56,
+      "aantalWaarderingen" : 54,
       "website" : "https://www.zorgkaartnederland.nl/zorginstelling/ziekenhuis-diakonessenhuis-locatie-utrecht-utrecht-111221",
       "scoreToevoegenUrl" : "https://www.zorgkaartnederland.nl/zorginstelling/ziekenhuis-diakonessenhuis-locatie-utrecht-utrecht-111221/waardeer"
     } ],

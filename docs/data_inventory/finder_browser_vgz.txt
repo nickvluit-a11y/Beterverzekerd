@@ -36,11 +36,11 @@ Straal
 Toon meer
 Contractstatus
 Gecontracteerd
-(89)
+(95)
 In onderhandeling
-(258)
+(252)
 Niet gecontracteerd
-(304)
+(305)
 Behandelingen
 Alles
 (347)
@@ -70,8 +70,8 @@ Ziekenhuis
 
 Nog geen contract: een deel niet vergoed
 
-8.0
-85 waarderingen
+7.9
+81 waarderingen
 Voor sommige zorg werken we met aangewezen medewerkers. Dat is bijvoorbeeld zo bij alternatieve zorg. Als het om aangewezen zorg gaat kun je bij de genoemde medewerkers terecht.
 Meer informatie
 UMC Utrecht, loc. Wilhelmina Kinderziekenhuis (WKZ)
@@ -114,7 +114,7 @@ Contract: vergoed
 Let op: hier is een omzetplafond
 
 8.9
-856 waarderingen
+888 waarderingen
 Meer informatie
 Diakonessenhuis, loc. Utrecht
 Bosboomstraat 1, 3582KE UTRECHT(1,9km)
@@ -124,7 +124,7 @@ Ziekenhuis
 Nog geen contract: een deel niet vergoed
 
 6.9
-56 waarderingen
+54 waarderingen
 Voor sommige zorg werken we met aangewezen medewerkers. Dat is bijvoorbeeld zo bij alternatieve zorg. Als het om aangewezen zorg gaat kun je bij de genoemde medewerkers terecht.
 Meer informatie
 Bergman Clinics, loc. Utrecht
@@ -135,7 +135,7 @@ Ziekenhuis
 Nog geen contract: een deel niet vergoed
 
 9.2
-332 waarderingen
+337 waarderingen
 Voor sommige zorg werken we met aangewezen medewerkers. Dat is bijvoorbeeld zo bij alternatieve zorg. Als het om aangewezen zorg gaat kun je bij de genoemde medewerkers terecht.
 Meer informatie
 Bergman Clinics- Huid & Vaten- Utrecht
@@ -146,7 +146,7 @@ Ziekenhuis
 Nog geen contract: een deel niet vergoed
 
 9.2
-332 waarderingen
+337 waarderingen
 Voor sommige zorg werken we met aangewezen medewerkers. Dat is bijvoorbeeld zo bij alternatieve zorg. Als het om aangewezen zorg gaat kun je bij de genoemde medewerkers terecht.
 Meer informatie
 Mauritskliniek, loc. Utrecht
@@ -167,7 +167,7 @@ Ziekenhuis
 Nog geen contract: een deel niet vergoed
 
 9.1
-105 waarderingen
+98 waarderingen
 Voor sommige zorg werken we met aangewezen medewerkers. Dat is bijvoorbeeld zo bij alternatieve zorg. Als het om aangewezen zorg gaat kun je bij de genoemde medewerkers terecht.
 Meer informatie
 Stichting ZIZ, Utrecht
@@ -237,7 +237,7 @@ Ziekenhuis
 Nog geen contract: een deel niet vergoed
 
 8.9
-424 waarderingen
+425 waarderingen
 Meer informatie
 Gender Clinic, loc. Bosch en Duin
 Biltseweg 14, 3735ME BOSCH EN DUIN(6,5km)
@@ -304,7 +304,7 @@ Ziekenhuis
 Nog geen contract: een deel niet vergoed
 
 9.3
-134 waarderingen
+130 waarderingen
 Meer informatie
 Xpert Clinics | Oogzorg, loc. Zeist
 Huis ter Heideweg 42, 3705LZ ZEIST(6,7km)
@@ -317,6 +317,7 @@ Er is tijdelijk geen informatie beschikbaar van ZorgkaartNederland
 Voor sommige zorg werken we met aangewezen medewerkers. Dat is bijvoorbeeld zo bij alternatieve zorg. Als het om aangewezen zorg gaat kun je bij de genoemde medewerkers terecht.
 Meer informatie
 Duurt het lang voordat je terecht kunt?
+
 
 Onze zorgadviseurs kijken graag met je mee of je ergens anders eerder terecht kunt. Dit kan bij ziekenhuiszorg vanaf een wachttijd van 4 weken of bij GGZ vanaf 13 weken.
 

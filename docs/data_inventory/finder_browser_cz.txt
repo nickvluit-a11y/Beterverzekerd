@@ -1,4 +1,4 @@
-source: https://zorgvinder.cz.nl/resultaten/ziekenhuis/utrecht?afstand=999&jaar=2027&naam=&patientervaring=0&sortering=2&vergoedbv=ja%2Cinclafsp%2Cnogniet
+source: https://zorgvinder.cz.nl/resultaten/ziekenhuis/utrecht?afstand=999&jaar=2027&naam=&patientervaring=0&sortering=2&vergoedbv=ja%2Cinclafsp
 
 Toestemming
 Details
@@ -37,8 +37,6 @@ Contract in 2027
 Met contract of vergoed als contract
 
 Met omzetplafond
-
-Nog geen contract: een deel niet vergoed
 
 Geen contract: een deel niet vergoed
 
@@ -86,7 +84,6 @@ Van huisarts- tot ziekenhuisbezoek. Stel de juiste vragen met het spiekbriefje.Â
 Actieve filters:
 Met contract
 Met omzetplafond
-Nog geen contract
 15
 3
 3
@@ -100,7 +97,7 @@ Voorwaarden
 Een kaartfout rapporteren
 2026
 2027
-305 zorgverleners
+304 zorgverleners
 Sorteer op
 afstand
 
@@ -123,7 +120,7 @@ Utrecht, Bosboomstraat 1
 Met omzetplafond
 
 6,9
-56 reviews
+54 reviews
 Polikliniek Utrecht Overvecht
 Neckardreef 6
 
@@ -155,8 +152,8 @@ Utrecht, Universiteitsweg 98
 
 Met omzetplafond
 
-7,8
-99 reviews
+7,7
+95 reviews
 Stratenum
 Universiteitsweg 100
 
@@ -168,8 +165,8 @@ Utrecht, Universiteitsweg 100
 
 Met omzetplafond
 
-7,8
-99 reviews
+7,7
+95 reviews
 Wilhelmina Kinderziekenhuis
 Lundlaan 6
 
@@ -194,8 +191,8 @@ Utrecht, Heidelberglaan 100
 
 Met omzetplafond
 
-8,0
-85 reviews
+7,9
+81 reviews
 St. Antonius Ziekenhuis Locatie Utrecht
 Soestwetering 1
 
@@ -207,8 +204,8 @@ Utrecht, Soestwetering 1
 
 Met omzetplafond
 
-7,9
-48 reviews
+7,8
+46 reviews
 St. Antonius Spatadercentrum
 Van Lawick van Pabstlaan 12
 
@@ -231,8 +228,8 @@ Nieuwegein, Koekoekslaan 1
 
 Met omzetplafond
 
-7,2
-45 reviews
+7,1
+43 reviews
 Polikliniek Houten
 Hofspoor 2
 
@@ -256,7 +253,7 @@ Contract: vergoed
 Met omzetplafond
 
 9,4
-206 reviews
+198 reviews
 UMC Utrecht, loc. Alexander Monro Ziekenhuis
 Professor Bronkhorstlaan 10
 
@@ -268,8 +265,8 @@ Bilthoven, Professor Bronkhorstlaan 10
 
 Met omzetplafond
 
-7,8
-99 reviews
+7,7
+95 reviews
 Diakonessenhuis, loc. Zeist
 Jagersingel 1
 
@@ -281,8 +278,8 @@ Zeist, Jagersingel 1
 
 Met omzetplafond
 
-7,7
-92 reviews
+7,6
+88 reviews
 Liesbreukcentrum Nederland, loc. Diakonessenhuis Zeist
 Jagersingel 1
 
@@ -294,8 +291,8 @@ Zeist, Jagersingel 1
 
 Met omzetplafond
 
-7,7
-92 reviews
+7,6
+88 reviews
 Stichting Tergooi
 Laan van Tergooi 2
 
@@ -308,7 +305,7 @@ Hilversum, Laan van Tergooi 2
 Met omzetplafond
 
 8,8
-8499 reviews
+8409 reviews
 Sint Maartenskliniek Woerden
 Polanerbaan 2
 
@@ -321,7 +318,7 @@ Contract: vergoed
 Met omzetplafond
 
 8,9
-552 reviews
+548 reviews
 St. Antonius Ziekenhuis Locatie Woerden
 Polanerbaan 2
 
@@ -368,8 +365,8 @@ Doorn, Bergweg 2
 
 Met omzetplafond
 
-7,7
-92 reviews
+7,6
+88 reviews
 Meander Medisch Centrum Locatie Baarn
 Baarnsche dijk 8
 
@@ -377,7 +374,7 @@ Baarnsche dijk 8
 18,6 kilometer van je locatie
 Baarn, Baarnsche dijk 8
 
-(Nog) geen contract: wel vergoed
+Contract: vergoed
 
 5,7
 5 reviews
@@ -388,10 +385,10 @@ Maatweg 3
 19,0 kilometer van je locatie
 Amersfoort, Maatweg 3
 
-(Nog) geen contract: wel vergoed
+Contract: vergoed
 
 8,6
-199 reviews
+187 reviews
 Stichting Tergooi (Blaricum)
 Rijksstraatweg 1
 
@@ -412,10 +409,10 @@ De Mulderij 2
 21,3 kilometer van je locatie
 Leusden, De Mulderij 2
 
-(Nog) geen contract: wel vergoed
+Contract: vergoed
 
-8,4
-211 reviews
+8,5
+199 reviews
 Bloedafname Mijdrecht
 Hoofdweg 1
 
@@ -447,10 +444,10 @@ Chopinstraat 2d
 24,0 kilometer van je locatie
 Bunschoten-Spakenburg, Chopinstraat 2d
 
-(Nog) geen contract: wel vergoed
+Contract: vergoed
 
-8,4
-211 reviews
+8,5
+199 reviews
 Polikliniek Schoonhoven
 Oranjeplaats 21g
 
@@ -458,7 +455,7 @@ Oranjeplaats 21g
 24,9 kilometer van je locatie
 Schoonhoven, Oranjeplaats 21g
 
-(Nog) geen contract: wel vergoed
+Contract: vergoed
 
 Met omzetplafond
 
