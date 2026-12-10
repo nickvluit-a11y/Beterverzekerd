@@ -229,14 +229,14 @@ StadHolland
 ASR
 a.s.r.
 ✓
-✗
+✓
 ✗
 ✗
 ✗
 ✗
 Ik kies zelf van a.s.r.
 ✓
-✗
+✓
 ✗
 ✗
 ✗

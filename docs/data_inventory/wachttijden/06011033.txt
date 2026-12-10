@@ -1,5 +1,5 @@
 source: https://www.amphia.nl/kwaliteit/wachttijden
-fetched: 2026-12-07
+fetched: 2026-12-10
 
 Wachttijden | Amphia ziekenhuis
 Oh nee, IE...
@@ -30,11 +30,11 @@ Bekkenbodemcentrum
 Polikliniek
 Toegangstijd in dagen
 Spreekuur bekkenbodem
-90
+50
 Behandeling
 Wachttijd in dagen
 Operatieve behandeling stressincontinentie
-41
+42
 Centrum Bijzondere Tandheelkunde (CBT)
 Polikliniek
 Toegangstijd in dagen
@@ -77,12 +77,12 @@ Looptest
 70
 Behandeling
 Wachttijd in dagen
-Operatieve behandeling anale klachten
-29
-Operatieve behandeling liesbreuk
+Galblaas verwijdering
 32
-Operatieve behandeling navelbreuk
-65
+Operatieve behandeling anale klachten
+36
+Operatieve behandeling liesbreuk
+34
 Poliklinische behandeling
 30
 Dermatologie
@@ -119,7 +119,7 @@ Haar
 Behandeling
 Wachttijd in dagen
 Mohs Chirurgie
-29
+38
 Fertiliteit
 Polikliniek
 Toegangstijd in dagen
@@ -134,13 +134,13 @@ Gynaecologie
 Polikliniek
 Toegangstijd in dagen
 Algemeen spreekuur Gynaecologie
-410
+170
 Bekkenbodem
-90
+50
 Bekkenbodem - pessariumspreekuur prolaps
-90
+50
 Bekkenbodem - zuivere stressincontinentie
-90
+50
 Bloedverlies postmenopauzaal
 7
 Cervix: kolposcopie-spreekuur
@@ -158,30 +158,30 @@ Spreekuur kinderwens (fertiliteit, IVF)
 Verloskunde/obstetrie zwangeren
 7
 Fluor vaginalis
-320
+170
 Palpabele afwijkingen uturus/adnexen
-100
+170
 Preconceptioneel advies
 200
 Premenstrueel syndroom
-260
+170
 Seksuele disfunctie
-140
+60
 SOA
-200
+170
 Vulva problematiek GYN
-320
+170
 Behandeling
 Wachttijd in dagen
 IUI
-4
+3
 Operatieve behandeling stressincontinentie
-41
+42
 Hartcentrum
 Polikliniek
 Toegangstijd in dagen
 Spreekuur Cardiologie
-90
+45
 Hartlong poli
 60
 Atriumfibrilleren
@@ -201,13 +201,13 @@ Overige hartritmestoornissen
 Behandeling
 Wachttijd in dagen
 Ablatie (behandeling bij hartritmestoornissen)
-123
+118
 Bypass-operatie
-7
+34
 Dotterbehandeling
-41
+45
 Hartkatheterisatie
-39
+42
 Interne geneeskunde
 Polikliniek
 Toegangstijd in dagen
@@ -243,15 +243,15 @@ Keel-, Neus- en Oorheelkunde (KNO)
 Polikliniek
 Toegangstijd in dagen
 Spreekuur KNO
-14
+10
 Spreekuur KNO Allergie
 22
 Behandeling
 Wachttijd in dagen
 Neus en/of keelamandelen
-39
+46
 Oorbuisjes
-24
+19
 Kindergeneeskunde
 Polikliniek
 Toegangstijd in dagen
@@ -353,7 +353,7 @@ Spreekuur MKA i.c.m. eenvoudige behandeling (indien mogelijk)
 Behandeling
 Wachttijd in dagen
 Extractie gebitselement(en)
-147
+188
 Grote ingreep op OK in narcose
 80
 Kleine ingreep op OK in narcose
@@ -366,27 +366,27 @@ Neurologie en Neurochirurgie
 Polikliniek
 Toegangstijd in dagen
 Spreekuur algemeen Neurologie
-77
+65
 Spreekuur CVA/TIA
 1
 Spreekuur epilepsie
-77
+65
 Spreekuur flauwvallen
-77
+65
 Spreekuur hoofdpijn
-77
+65
 Spreekuur geheugenproblematiek
 65
 Spreekuur kinderneurologie
 21
 Spreekuur neurochirurgie
-49
+56
 Spreekuur polyneuropathie
-77
+65
 Spreekuur second opinion
 77
 Spreekuur verdenking CTS
-77
+65
 Spreekuur verdenking maligniteit
 14
 Spreekuur lage rugklachten volwassenen
@@ -394,29 +394,29 @@ Spreekuur lage rugklachten volwassenen
 Duizeligheid met neurologische uitval
 1
 Duizeligheid zonder neurologische uitval
-77
+65
 Cervicaal radiculair syndroom
-77
+65
 Lumbosacraal radiculair syndroom
-77
+65
 Klassiek CTS
-35
+21
 Mogelijk CTS
-35
+21
 Herseninfarcten/spontane hersenbloedingen < 24 uur klachten
 0
 Herseninfarcten/spontane hersenbloedingen > 24 uur klachten
 1
 Bewegingsstoornis
-77
+65
 Periferre pjnsyndromen excl. CTS
-77
+65
 Behandeling
 Wachttijd in dagen
 Neurochirurgie: hernia
 69
 Spondylodese operatie wervelkolom
-153
+76
 Oogheelkunde
 Polikliniek
 Toegangstijd in dagen
@@ -440,32 +440,29 @@ Vlekken/flitsen
 14
 Behandeling
 Wachttijd in dagen
-Actuele (standaard) wachttijd
 Ooglidcorrectie
 122
-122
 Staaroperatie
-45
-43
+48
 Orthopedie
 Polikliniek
 Toegangstijd in dagen
 Elleboog
-43
+32
 Hand/pols
-43
+29
 Bekken/Heup/Bovenbeen
-22
+31
 Kinderorthopedie
-3
+31
 Klompvoet
 3
 Knie
-22
+31
 Schouder
-42
+31
 Voet/enkel
-45
+30
 Wervelkolom/lage rugklachten
 37
 Behandeling
@@ -473,15 +470,15 @@ Wachttijd in dagen
 Hernia (via neurologie)
 69
 Kijkoperatie knie (arthroscopie)
-69
+94
 Meniscus en/of kniebanden
-72
+94
 Scoliose
 119
 Totale heupprothese
-98
+105
 Totale knieprothese
-111
+116
 Voorste kruisband reconstructie
 105
 Voet en/of enkel operatie
@@ -537,13 +534,11 @@ Spreekuur wond
 Behandeling
 Wachttijd in dagen
 Carpaal Tunnel Syndroom
-109
+100
 Dupuytren
 117
 Operatieve borstreconstructie
-138
-Triggerfingerrelease
-90
+126
 Psychiatrie
 Polikliniek
 Toegangstijd in dagen
@@ -557,46 +552,46 @@ Radiologie
 Polikliniek
 Toegangstijd in dagen
 Botdichtheidsmeting DEXA meting
-85
+83
 CT-Abdomen
-35
+42
 CT-Colon
-15
+21
 CT-Hart
-24
+28
 CT-Hersenen
-35
+42
 CT-Thorax
-25
+30
 Echo mamma
 9
 Echo onderbuik
-7
-Echo schouder
-17
-Infiltratie
-23
-Mammografie
 3
+Echo schouder
+21
+Infiltratie
+27
+Mammografie
+1
 MRI hersenen
-55
+56
 MRI heup(en) / onderste extremiteiten
-23
+29
 MRI nek
 56
 MRI rug
-57
+58
 MRI schouder(s) / bovenste extremiteiten
-23
+29
 Röntgenfoto
 1
 Reumatologie
 Polikliniek
 Toegangstijd in dagen
 Spreekuur Reumatologie
-196
-Spreekuur Reumatologie - pijnpoli
-28
+147
+Spreekuur Reumatologie - THEAM
+14
 Artritis overig
 28
 Artritis psoriatica
@@ -643,30 +638,30 @@ Spreekuur spataderen
 Behandeling
 Wachttijd in dagen
 Behandeling van spataderen met laser/sclerocompresssietherapie
-71
+74
 Operatieve behandeling van spataderen
-65
+71
 Sportgeneeskunde
 Polikliniek
 Toegangstijd in dagen
 Preventief sportmedisch onderzoek12
-12
+7
 Sport-cardiologie
-43
+25
 Sportgeneeskunde
 12
 Sportpoli
-10
+4
 Verminderde inspanningstolerantie
-12
+7
 Overige vragen verminderde inspanningstolerantie
-12
+7
 Behandeling
 Wachttijd in dagen
 Sportmedisch onderzoek met inspanningstest
-71
+60
 Sportmedisch onderzoek zonder inspanningstest preventief
-12
+7
 Urologie
 Polikliniek
 Toegangstijd in dagen
@@ -707,14 +702,14 @@ Verhoogd PSA
 Behandeling
 Wachttijd in dagen
 Besnijdenis
-57
+61
 Operatieve behandeling incontinentie (bekkenbodemcentrum)
-41
+42
 Operatieve behandeling prostaat
-81
+67
 Sterilisatie van de man (vasectomie)
-52
-Bijgewerkt op: 24 november 2026
+60
+Bijgewerkt op: 8 december 2026
 Bij het berekenen van de wachttijd houden we ons aan de regels van de Nederlandse Zorgautoriteit. Dat betekent dat we de toegangstijd van de polikliniek berekenen als de tijd die patiënten moeten wachten tot de derde vrije plek in ons afsprakensysteem. Voor de behandelingen betreft het de mediane wachttijd van de ingrepen die komende weken gepland staan. De wachttijd blijft een indicatie.
 Wilt u meer lezen over kwaliteit bij Amphia?
 Terug naar Kwaliteit

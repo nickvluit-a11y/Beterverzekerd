@@ -22,6 +22,8 @@ Just
 Nationale Nederlanden zorg
 OHRA
 PZP (Politie – collectieve polis)
+Contract met eventuele beperkingen.
+Dit betreft een contract met omzetplafond. Als het omzetplafond bereikt is, kan dit betekenen dat je niet terecht kan in MST.
 DSW
 inTwente
 RMA (regeling asielzoekers)
@@ -66,6 +68,8 @@ ZieZo
 De Friesland
 Interpolis
 Zilveren Kruis
+Contract met eventuele beperkingen.
+Dit betreft een contract met omzetplafond. Als het omzetplafond bereikt is, kan dit betekenen dat je niet terecht kan in MST.
 Zorg en Zekerheid
 AZVZ (Maritieme bedrijven – collectieve polis)
 Zorg Gemak Polis

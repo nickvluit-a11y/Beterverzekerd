@@ -1,5 +1,5 @@
 source: https://www.mumc.nl/wachtlijsten
-fetched: 2026-12-07
+fetched: 2026-12-10
 
 Wachtlijsten | Maastricht UMC+
 Overslaan en naar de inhoud gaan
@@ -92,11 +92,11 @@ Verloskunde
 Voortplantingsgeneeskunde
 Toepassen
 Anesthesie
-Laatst aangepast: 24 november 2026 16:24
+Laatst aangepast: 8 december 2026 16:05
 Cardiologie
-Laatst aangepast: 10 juni 2026 14:06
+Laatst aangepast: 8 december 2026 16:05
 Cardiothoracale chirurgie
-Laatst aangepast: 21 juli 2026 17:37
+Laatst aangepast: 8 december 2026 16:05
 Chirurgie
 Polikliniek
 Dagen
@@ -114,14 +114,14 @@ Galblaas verwijdering
 1
 Operatieve behandeling liesbreuk
 49
-Laatst aangepast: 24 november 2026 16:24
+Laatst aangepast: 8 december 2026 16:05
 Dermatologie (huidziekten)
 Polikliniek
 Dagen
 Weken
 Poli Dermatologie
 30
-Laatst aangepast: 24 november 2026 16:24
+Laatst aangepast: 8 december 2026 16:05
 Endoscopie
 Diagnostiek
 Dagen
@@ -130,7 +130,7 @@ Coloscopie
 0
 Gastroscopie
 0
-Laatst aangepast: 24 november 2026 16:24
+Laatst aangepast: 8 december 2026 16:05
 Gynaecologie en Obstetrie
 Polikliniek
 Dagen
@@ -145,7 +145,7 @@ Polikliniek Gynaecologie algemeen
 66
 Polikliniek zwangere
 9
-Laatst aangepast: 24 november 2026 16:24
+Laatst aangepast: 8 december 2026 16:05
 Hart+Vaat Centrum
 Polikliniek
 Dagen
@@ -161,7 +161,7 @@ Cardiologie Hartfalen
 Cardiologie Hartrevalidatie
 -
 Dotterbehandeling (PCI)
--
+74
 EFO/ablatie
 71
 Ritme
@@ -206,6 +206,8 @@ Cardioversie
 -
 Dotterbehandeling (PCI)
 19
+Dotterbehandeling (PCI)
+19
 EFO/ablatie
 60
 Hartkatheterisatie (CAG)
@@ -216,7 +218,7 @@ Open hart operatie
 55
 TAVI
 -
-Laatst aangepast: 1 december 2026 16:27
+Laatst aangepast: 8 december 2026 16:05
 Interne Geneeskunde
 Polikliniek
 Dagen
@@ -237,7 +239,7 @@ Polikliniek Interne algemeen
 30
 Polikliniek Nefrologie
 14
-Laatst aangepast: 24 november 2026 16:24
+Laatst aangepast: 8 december 2026 16:05
 Keel, Neus en Oor (KNO)
 Polikliniek
 Dagen
@@ -255,7 +257,7 @@ Primair operatieve behandeling van het neustussenschot
 101
 Tonsillectomie en/of adenotomie
 107
-Laatst aangepast: 24 november 2026 16:24
+Laatst aangepast: 8 december 2026 16:05
 Kindergeneeskunde
 Polikliniek
 Dagen
@@ -275,7 +277,7 @@ Polikliniek kinder Reumatologie
 Polikliniek kinder sociale pediatrie
 Polikliniek kindergeneeskunde algemeen
 60
-Laatst aangepast: 24 november 2026 16:24
+Laatst aangepast: 8 december 2026 16:05
 Klinische Genetica
 Polikliniek
 Dagen
@@ -290,7 +292,7 @@ Polikliniek Klinische Genetica algemeen / overige
 226
 Polikliniek Oncogenetica
 248
-Laatst aangepast: 24 november 2026 16:24
+Laatst aangepast: 8 december 2026 16:05
 Klinische neurofysiologie
 Diagnostiek
 Dagen
@@ -301,14 +303,14 @@ EEG
 14
 EMG
 4
-Laatst aangepast: 24 november 2026 16:24
+Laatst aangepast: 8 december 2026 16:05
 Longziekten
 Polikliniek
 Dagen
 Weken
 Polikliniek longziekten algemeen
 30
-Laatst aangepast: 24 november 2026 16:24
+Laatst aangepast: 8 december 2026 16:05
 Maag-, Darm- en Leverziekten
 Polikliniek
 Dagen
@@ -322,17 +324,17 @@ Brugpoli (intake gesprek gastroscopie met roesje)
 Brugpoli (intake gesprek gastroscopie met roesje) digitale screening
 0
 NP Hepatologie
--
+30
 NP IBD
--
+140
 NP NGM
--
+140
 NP NGM gecombineerd met psychiatrie
--
+360
 NP Pancreas
--
+30
 Polikliniek Maag-, Darm- en Leverziekten (MDL)
-100
+140
 Spoedafspraak (via huisarts of specialist)
 10
 Diagnostiek
@@ -342,7 +344,7 @@ Coloscopie
 0
 Gastroscopie
 0
-Laatst aangepast: 27 november 2026 15:37
+Laatst aangepast: 8 december 2026 16:05
 Mondziekten, Kaak- en Aangezichtchirurgie
 Polikliniek
 Dagen
@@ -353,7 +355,7 @@ Oncologie
 5
 Orthognatie (kaakstandcorrectie)
 28
-Laatst aangepast: 24 november 2026 16:24
+Laatst aangepast: 8 december 2026 16:05
 Neurochirurgie
 Polikliniek
 Dagen
@@ -367,7 +369,7 @@ Initiële operatieve beh hernia nuclei pulposi/kanaalstenose
 27
 Neurolyse perifere zenuw, waaronder carpaal tunnel syndroom
 37
-Laatst aangepast: 24 november 2026 16:24
+Laatst aangepast: 8 december 2026 16:05
 Neurologie
 Polikliniek
 Dagen
@@ -378,7 +380,7 @@ Polikliniek Spastische MD
 30
 Polikliniek Spina Bifida
 30
-Laatst aangepast: 24 november 2026 16:24
+Laatst aangepast: 8 december 2026 16:05
 Oncologie
 Polikliniek
 Dagen
@@ -403,14 +405,14 @@ Polikliniek oncologische Longziekten
 3
 Polikliniek Urologische oncologie
 5
-Laatst aangepast: 24 november 2026 16:24
+Laatst aangepast: 8 december 2026 16:05
 Oogheelkunde
 Behandeling
 Dagen
 Weken
 Initiële staaroperatie
 83
-Laatst aangepast: 24 november 2026 16:24
+Laatst aangepast: 8 december 2026 16:05
 Orthopedie
 Polikliniek
 Dagen
@@ -440,14 +442,14 @@ Initiële totale knievervanging
 240
 Operatieve behandeling meniscus en/of kniebanden
 180
-Laatst aangepast: 24 november 2026 16:24
+Laatst aangepast: 8 december 2026 16:05
 Pijnbestrijding
 Polikliniek
 Dagen
 Weken
 Polikliniek Pijnbestrijding
 120
-Laatst aangepast: 24 november 2026 16:24
+Laatst aangepast: 8 december 2026 16:05
 Plastische Chirurgie
 Polikliniek
 Dagen
@@ -463,7 +465,7 @@ Initiële operatieve behandeling carpaal tunnel syndroom
 59
 Operatieve behandeling Dupuytren
 104
-Laatst aangepast: 24 november 2026 16:24
+Laatst aangepast: 8 december 2026 16:05
 Psychiatrie
 Polikliniek
 Dagen
@@ -486,51 +488,51 @@ Polikliniek Stemming Angst Trauma Depressie Bipolair Bipolaire Stoornissen
 280
 Polikliniek syndroom 22Q11
 570
-Laatst aangepast: 24 november 2026 16:24
+Laatst aangepast: 8 december 2026 16:05
 Radiologie
 Diagnostiek
 Dagen
 Weken
 CT - algemeen
-18
+20
 CT - hart
-57
+29
 Dexa/botdichtheidsmeting
 4
 Echografie - algemeen
-2
+1
 Echografie - hals
-9
+10
 Echografie - musculoskeletaal
-86
+84
 Mammografie
 1
 MRI - angiografie
-30
+35
 MRI - arthrografie
-10
+17
 MRI - buik
-21
+15
 MRI - hals/nek
-19
+34
 MRI - hersenen
-30
+31
 MRI - heup/onderste extremiteit
-30
+35
 MRI - rug
-19
+34
 MRI - schouder/bovenste extremiteit
-30
+35
 Röntgenfoto
 0
-Laatst aangepast: 24 november 2026 16:24
+Laatst aangepast: 8 december 2026 16:05
 Reumatologie
 Polikliniek
 Dagen
 Weken
 Polikliniek Reumatologie
 23
-Laatst aangepast: 24 november 2026 16:24
+Laatst aangepast: 8 december 2026 16:05
 Urologie
 Polikliniek
 Dagen
@@ -568,9 +570,9 @@ Dagen
 Weken
 Sterilisatie man
 87
-Laatst aangepast: 24 november 2026 16:24
+Laatst aangepast: 8 december 2026 16:05
 Vaatchirurgie
-Laatst aangepast: 24 november 2026 16:24
+Laatst aangepast: 8 december 2026 16:05
 Afdrukken
 Deel deze pagina
 Deel deze pagina via e-mail

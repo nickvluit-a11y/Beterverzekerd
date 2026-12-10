@@ -1,5 +1,5 @@
 source: https://www.slingeland.nl/wachttijden
-fetched: 2026-12-07
+fetched: 2026-12-10
 
 Wachttijden - Slingeland Ziekenhuis
 Zoeken
@@ -14,29 +14,29 @@ De wachttijd kan afwijken als u een afspraak wilt maken bij een specialist met e
 De wachttijd voor een bepaalde behandeling kan per specialist verschillend zijn.
 Uw huisarts of verwijzend specialist kan in dringende gevallen zorgen dat u sneller terechtkanbij de specialist dan de geldende wachttijd.
 Onderstaande wachttijden zijn de actuele gemiddelde wachttijden in kalenderdagen . De uitleg over de wachttijden vindt u onder de tabel. Er kunnen geen rechten worden ontleend aan dit overzicht.
-Laatst bijgewerkt op: dinsdag 24 november 2026
+Laatst bijgewerkt op: dinsdag 08 december 2026
 Eerste polikliniek bezoek
 Behandeling
 Cardiologie
-Eerste bezoek poli: 28
+Eerste bezoek poli: 29
 Behandeling:
 Chirurgie
-Eerste bezoek poli: 18
+Eerste bezoek poli: 14
 Behandeling:
 Carpaal tunnel syndroom
-Eerste bezoek poli: 10
-Behandeling: 14
+Eerste bezoek poli: 7
+Behandeling: 7
 Liesbreuk (open)
-Eerste bezoek poli: 18
+Eerste bezoek poli: 14
 Behandeling: 49
 Liesbreuk (kijkoperatie)
-Eerste bezoek poli: 18
+Eerste bezoek poli: 14
 Behandeling: 63
 Galblaasverwijdering
-Eerste bezoek poli: 18
+Eerste bezoek poli: 14
 Behandeling: 49
 Spataderen (laserbehandeling)
-Eerste bezoek poli: 55
+Eerste bezoek poli: 40
 Behandeling: 70
 Vaatchirurgische behandeling i.v.m. PAOD
 Eerste bezoek poli: 30
@@ -45,10 +45,10 @@ Halsslagader (carotis)
 Eerste bezoek poli: 7
 Behandeling: 14
 Aneurysma
-Eerste bezoek poli: 14
+Eerste bezoek poli: 20
 Behandeling: 49
 Dikkedarmkanker
-Eerste bezoek poli: 7
+Eerste bezoek poli: 10
 Behandeling: 28
 Borstkanker
 Eerste bezoek poli: 2
@@ -60,11 +60,11 @@ Ongevalschirurgie (been)
 Eerste bezoek poli: 3
 Behandeling: 7
 Kleine verrichtingen
-Eerste bezoek poli: 18
+Eerste bezoek poli: 14
 Behandeling: 21
 Anale problematiek
-Eerste bezoek poli: 23
-Behandeling: 28
+Eerste bezoek poli: 14
+Behandeling: 21
 Wond Expertise Centrum
 Eerste bezoek poli: 20
 Behandeling:
@@ -111,7 +111,7 @@ Stressincontinentie, operatieve behandeling
 Eerste bezoek poli: 52
 Behandeling: 35
 Interne geneeskunde
-Eerste bezoek poli: 180
+Eerste bezoek poli: 150
 Behandeling:
 Keel - Neus en Oorheelkunde (KNO)
 Eerste bezoek poli: 30
@@ -132,7 +132,7 @@ Kinderen (tonsilletctomie/adenotomie/middenoorbeluchtingsbuisjes)
 Eerste bezoek poli:
 Behandeling: 28
 Kindergeneeskunde
-Eerste bezoek poli: 56
+Eerste bezoek poli: 60
 Behandeling:
 Longziekten
 Eerste bezoek poli: 46
@@ -141,31 +141,31 @@ Slaapcentrum
 Eerste bezoek poli: 151
 Behandeling:
 Maag-, darm- en leverziekten
-Eerste bezoek poli: 70
+Eerste bezoek poli: 71
 Behandeling:
 Coloscopie (op functieafdeling)
-Eerste bezoek poli: 35
+Eerste bezoek poli: 30
 Behandeling:
 Sigmoidscopie (op functieafdeling)
-Eerste bezoek poli: 28
+Eerste bezoek poli: 30
 Behandeling:
 Gastroscopie (op functieafdeling)
-Eerste bezoek poli: 28
+Eerste bezoek poli: 30
 Behandeling:
 Neurologie
-Eerste bezoek poli: 37
+Eerste bezoek poli: 24
 Behandeling:
 Carpale tunnel syndroom (consult)
-Eerste bezoek poli: 21
-Behandeling:
-Rugcentrum
 Eerste bezoek poli: 15
 Behandeling:
+Rugcentrum
+Eerste bezoek poli: 12
+Behandeling:
 Hernia (HNP), operatieve behandeling
-Eerste bezoek poli: 37
+Eerste bezoek poli: 24
 Behandeling: 56
 Hoofdpijnpolikliniek
-Eerste bezoek poli: 37
+Eerste bezoek poli: 32
 Behandeling:
 Duizeligheidscentrum
 Eerste bezoek poli: 180
@@ -174,88 +174,88 @@ Slaapcentrum
 Eerste bezoek poli: 151
 Behandeling:
 Oogheelkunde
-Eerste bezoek poli: 16
+Eerste bezoek poli: 38
 Behandeling:
 Diabetespatiënten
-Eerste bezoek poli: 63
+Eerste bezoek poli: 68
 Behandeling:
 Staaroperatie (cataract)
-Eerste bezoek poli: 4
+Eerste bezoek poli: 7
 Behandeling: 21
 kinderen tot 10 jaar
 Eerste bezoek poli: 270
 Behandeling:
 Orthopedie
-Eerste bezoek poli: 10
+Eerste bezoek poli: 15
 Behandeling:
 Totale heupvervanging
-Eerste bezoek poli: 10
+Eerste bezoek poli: 15
 Behandeling: 42
 Kijkoperatie knie
-Eerste bezoek poli: 10
+Eerste bezoek poli: 15
 Behandeling: 42
 Meniscus/kniebanden (open), operatie
-Eerste bezoek poli: 10
+Eerste bezoek poli: 15
 Behandeling: 35
 Totale knievervanging
-Eerste bezoek poli: 10
+Eerste bezoek poli: 15
 Behandeling: 42
 Pijnbestrijding/Aneshesiologie
-Eerste bezoek poli: 35
+Eerste bezoek poli: 40
 Behandeling:
 Plastische Chirurgie
-Eerste bezoek poli: 60
+Eerste bezoek poli: 70
 Behandeling:
 Borstverkleining / Borstvergroting
-Eerste bezoek poli: 90
+Eerste bezoek poli: 100
 Behandeling: 56
 Carpaal tunnel syndroom, operatie
-Eerste bezoek poli: 60
+Eerste bezoek poli: 70
 Behandeling: 28
 Dupuytren, operatieve behandeling
-Eerste bezoek poli: 60
+Eerste bezoek poli: 70
 Behandeling: 28
 Melanoom, operatief verwijderen
 Eerste bezoek poli: 1
 Behandeling: 28
 Handchirurgie
-Eerste bezoek poli: 60
+Eerste bezoek poli: 70
 Behandeling:
 Radiologie
 Eerste bezoek poli:
 Behandeling:
 CT-scan
-Eerste bezoek poli: 38
+Eerste bezoek poli: 30
 Behandeling:
 Echo
-Eerste bezoek poli: 18
+Eerste bezoek poli: 14
 Behandeling:
 Mammografie
-Eerste bezoek poli: 10
+Eerste bezoek poli: 9
 Behandeling:
 Bucky (skeletfoto)
 Eerste bezoek poli: 1
 Behandeling:
 MRI-scan knie
-Eerste bezoek poli: 41
+Eerste bezoek poli: 42
 Behandeling:
 Reumatologie
-Eerste bezoek poli: 66
+Eerste bezoek poli: 63
 Behandeling:
 Urologie
-Eerste bezoek poli: 30
+Eerste bezoek poli: 21
 Behandeling:
 Hematurie (bloed in urine)
-Eerste bezoek poli: 30
+Eerste bezoek poli: 21
 Behandeling:
 Sterilisatie man
-Eerste bezoek poli: 42
-Behandeling: 42
+Eerste bezoek poli: 35
+Behandeling: 35
 Vasovasostomie (hersteloperatie)
-Eerste bezoek poli: 14
+Eerste bezoek poli: 21
 Behandeling: 56
 Prostaatoperatie (TURP)
-Eerste bezoek poli: 30
+Eerste bezoek poli: 21
 Behandeling: 21
 Urethrastrictuur
 Eerste bezoek poli: 30
@@ -265,7 +265,7 @@ Eerste bezoek poli: 30
 Behandeling:
 Besnijdenis
 Eerste bezoek poli:
-Behandeling: 42
+Behandeling: 35
 Niersteenverwijdering (PNL)
 Eerste bezoek poli:
 Behandeling: 100
@@ -290,17 +290,17 @@ Bezoektijden Bezoektijden
 Folders Folders
 Routenummers en plattegronden Routenummers en plattegronden
 Wachttijden Wachttijden
-img-1314.jpeg
-Twee coschappen Slingeland uitgeroepen tot beste van de opleidingsregio!
+011-dsg1497.jpg
+Zorgverzekering kiezen voor 2027? Wij werken aan de afspraken
 Nieuws
 Nieuws
-Twee coschappen Slingeland uitgeroepen tot beste van de opleidingsregio!
-Twee coschappen Slingeland uitgeroepen tot beste van de opleidingsregio!
-Exposities in december en januari
-Exposities in december en januari
-Slingeland oefent opvang grote aantallen militaire slachtoffers
-Slingeland oefent opvang grote aantallen militaire slachtoffers
 Zorgverzekering kiezen voor 2027? Wij werken aan de afspraken
 Zorgverzekering kiezen voor 2027? Wij werken aan de afspraken
+Twee coschappen Slingeland uitgeroepen tot beste van de opleidingsregio!
+Twee coschappen Slingeland uitgeroepen tot beste van de opleidingsregio!
+Slingeland oefent opvang grote aantallen militaire slachtoffers
+Slingeland oefent opvang grote aantallen militaire slachtoffers
+Exposities in december en januari
+Exposities in december en januari
 Koop kunst van het Slingeland!
 Koop kunst van het Slingeland!

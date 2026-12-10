@@ -1,5 +1,5 @@
 source: https://www.bovenij.nl/praktische-informatie/wachttijden
-fetched: 2026-12-07
+fetched: 2026-12-10
 
 Wachttijden - BovenIJ
 Naar hoofdinhoud
@@ -16,7 +16,7 @@ Laat de tekst voorlezen met ReadSpeaker
 Lees deze pagina voor
 Als u naar ons ziekenhuis komt voor onderzoek of een behandeling, kan er een wachttijd zijn. Hier vindt u een overzicht van de gemiddelde toegangstijd voor elke polikliniek. Wilt u sneller geholpen worden? Neem dan contact met ons op voor Wachttijd bemiddeling .
 Laatste wijziging: per
-24 november 2026
+08 december 2026
 c
 Cardiologie
 Afdeling
@@ -117,7 +117,7 @@ Kindergeneeskunde
 Afdeling
 Kinderpolikliniek
 Wachttijd
-35 dagen
+30 dagen
 l
 Longgeneeskunde
 Afdeling

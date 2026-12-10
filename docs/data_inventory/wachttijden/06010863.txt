@@ -1,5 +1,5 @@
 source: https://www.spijkenissemc.nl/patienten/wachttijden/
-fetched: 2026-12-07
+fetched: 2026-12-10
 
 Wachttijden - Spijkenisse Medisch Centrum
 oEmbed (JSON) oEmbed (XML)
@@ -125,7 +125,7 @@ Poliklinische ingrepen
 Besnijdenis volwassenen
 41 dagen
 Carpaal Tunnel Syndroom
-45 dagen
+7 dagen
 Extractie gebitselement(en) zonder algehele verdoving
 8 dagen
 Goedaardige aandoeningen van/rondom de anus
@@ -135,7 +135,7 @@ Spataderen
 Sterilisatie man
 365 dagen
 Triggerfingerrelease
-37 dagen
+7 dagen
 Vergruizen niersteen
 9 dagen
 Wortelpuntbehandeling (apex)

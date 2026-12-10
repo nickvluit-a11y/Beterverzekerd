@@ -1,25 +1,25 @@
 source: https://flevoziekenhuis.nl/opname-bezoek/wachttijden
-fetched: 2026-12-07
+fetched: 2026-12-10
 
 Wachttijden - Flevoziekenhuis Almere
 Wachttijden
 Laat de tekst voorlezen met ReadSpeaker webReader
 Lees voor
 Het Flevoziekenhuis streeft ernaar u zo snel mogelijk van dienst te zijn. Bij de meeste specialisten kunt u al op korte termijn terecht. Wanneer dat niet mogelijk is, is er sprake van een wachttijd. In de tabel hieronder vindt u een inschatting van de wachttijd per specialisme. Als u een specifieke specialist wilt spreken kan de wachttijd anders zijn dan in de tabel vermeld staat. Wilt u zo snel mogelijk geholpen worden? Vraag dan naar de specialist met de kortste wachttijd. Als de huisarts aangeeft dat er sprake is van spoed kunt u meestal direct terecht.
-Peildatum 26 november 2026
+Peildatum 9-12-2026
 Specialisme
 Anesthesie
 Verwachte wachttijd
 (kalenderdagen)
 Polikliniek:
 - poli Pijnbestrijding*
-50
+56
 Cardiologie
 Verwachte wachttijd
 (kalenderdagen)
 Polikliniek:
 - poli Cardiologie*
-41
+31
 Chirurgie
 Verwachte wachttijd
 (kalenderdagen)
@@ -29,11 +29,11 @@ Polikliniek:
 - mammapoli/borstonderzoek
 - proctologie
 - vaatchirurgie
-3
-3
 2
-36
-11
+2
+2
+35
+7
 Behandeling:
 - galblaasverwijdering bij galstenen
 ​- goedaardige aandoeningen van/rondom de anus
@@ -49,8 +49,8 @@ Verwachte wachttijd
 Polikliniek:
 - oncologie (verdachte plek)
 - poli Dermatologie
-13
-29
+15
+49
 Gynaecologie
 Verwachte wachttijd
 (kalenderdagen)
@@ -64,9 +64,9 @@ Behandeling:
 - baarmoederverwijdering
 - incontinentie en/of verzakking bij de vrouw
 84
-64
+58
 92
-16
+28
 35
 30
 Interne geneeskunde
@@ -76,13 +76,13 @@ Polikliniek:
 - endocrinologie*
 - oncologie*
 - poli Interne geneeskunde*
-46
-9
-35
+48
+5
+34
 Kaakchirurgie
 Polikliniek:
 - poli Kaakchirurgie*
-49
+30
 Keel-, Neus- en Oorheelkunde
 Verwachte wachttijd
 (kalenderdagen)
@@ -111,7 +111,7 @@ Polikliniek:
 Diagnostiek:
 - slaapapneu
 - slaaponderzoek/polysomnografie
-15
+13
 60
 20
 Maag-, Darm- en Leverziekten
@@ -168,8 +168,8 @@ Behandeling:
 - kijkoperatie knie
 - nieuwe heup
 - nieuwe knie
-20
-16
+33
+15
 29
 26
 29
@@ -213,7 +213,7 @@ Verwachte wachttijd
 (kalenderdagen)
 Polikliniek:
 - poli Reumatologie*
-30
+28
 Urologie
 Verwachte wachttijd
 (kalenderdagen)

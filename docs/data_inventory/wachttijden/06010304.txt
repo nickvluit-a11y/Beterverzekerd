@@ -1,5 +1,5 @@
 source: https://www.treant.nl/zorg/ziekenhuiszorg/wachttijden-ziekenhuiszorg
-fetched: 2026-12-07
+fetched: 2026-12-10
 
 Wachttijden ziekenhuiszorg
 Spring naar inhoud
@@ -29,10 +29,10 @@ Refaja
 Scheper
 Breuken, schroeven/platen verwijderen
 Bethesda
+67 dagen
 Refaja
 14 dagen
 Scheper
-3 dagen
 Liesbreuk, anale ingrepen, lipoom, dupuytren, melanoom, (bij)schildklier, speekselklier, halscystes
 Bethesda
 21 dagen
@@ -45,6 +45,7 @@ Bethesda
 14 dagen
 Refaja
 Scheper
+14 dagen
 Mbv robot, op aangeven operateur
 Bethesda
 Refaja
@@ -136,16 +137,11 @@ Refaja
 Scheper
 Gynaecologische operaties
 Bethesda
-80 dagen
+55 dagen
 Refaja
-70 dagen
+32 dagen
 Scheper
-31 dagen
-Mbv robot, op aangeven operateur
-Bethesda
-Refaja
-Scheper
-84 dagen
+56 dagen
 Interne geneeskunde
 Toon
 Verberg
@@ -208,18 +204,18 @@ Refaja
 Scheper
 KNO operaties >12 jaar
 Bethesda
-60 dagen
+62 dagen
 Refaja
-60 dagen
+54 dagen
 Scheper
 56 dagen
 Verwijderen keel- en/of neusamandelen; plaatsen buisjes bij kinderen <12 jaar
 Bethesda
-132 dagen
+90 dagen
 Refaja
-132 dagen
+90 dagen
 Scheper
-56 dagen
+100 dagen
 Kindergeneeskunde
 Toon
 Verberg
@@ -243,28 +239,28 @@ Refaja
 Scheper
 Eerste afspraak
 Bethesda
-55 dagen
+52 dagen
 Refaja
-16 dagen
+31 dagen
 Scheper
-22 dagen
+30 dagen
 Geheugenpoli
 Bethesda
-55 dagen
+52 dagen
 Refaja
-16 dagen
+31 dagen
 Scheper
-22 dagen
+30 dagen
 Osteoporose > 70 jaar
 Bethesda
 Refaja
 Scheper
-43 dagen
+44 dagen
 Valpoli
 Bethesda
 Refaja
 Scheper
-52 dagen
+53 dagen
 Longgeneeskunde
 Toon
 Verberg
@@ -274,11 +270,11 @@ Refaja
 Scheper
 Eerste afspraak
 Bethesda
-160 dagen
+150 dagen
 Refaja
-160 dagen
+150 dagen
 Scheper
-160 dagen
+150 dagen
 Maag, darm en leverziekten (MDL)
 Toon
 Verberg
@@ -309,9 +305,9 @@ Refaja
 Scheper
 Neurochirurgische operaties
 Bethesda
-14 dagen
-Refaja
 30 dagen
+Refaja
+26 dagen
 Scheper
 Neurologie
 Toon
@@ -356,6 +352,15 @@ Bethesda
 Refaja
 Scheper
 390 dagen
+Onderzoek/ Behandeling
+Bethesda
+Refaja
+Scheper
+Oogheelkundige operaties
+Bethesda
+Refaja
+7 dagen
+Scheper
 Orthopedie
 Toon
 Verberg
@@ -365,29 +370,29 @@ Refaja
 Scheper
 Breuken, schroeven/platen verwijderen
 Bethesda
-43 dagen
+49 dagen
 Refaja
-54 dagen
+25 dagen
 Scheper
 Heup en knie protheses
 Bethesda
-65 dagen
+47 dagen
 Refaja
-33 dagen
+36 dagen
 Scheper
 100 dagen
 Schouder operaties
 Bethesda
-54 dagen
+62 dagen
 Refaja
-87 dagen
+92 dagen
 Scheper
 100 dagen
 Voet, hand, knie en elleboog operaties
 Bethesda
-50 dagen
+55 dagen
 Refaja
-24 dagen
+37 dagen
 Scheper
 80 dagen
 Polikliniek
@@ -396,53 +401,53 @@ Refaja
 Scheper
 Enkel/voet
 Bethesda
-28 dagen
+36 dagen
 Refaja
-46 dagen
+50 dagen
 Scheper
-44 dagen
+52 dagen
 Hand/pols/elleboog
 Bethesda
-49 dagen
+50 dagen
 Refaja
-59 dagen
+45 dagen
 Scheper
-22 dagen
+36 dagen
 Heupklachten
 Bethesda
-28 dagen
+29 dagen
 Refaja
-30 dagen
+17 dagen
 Scheper
-44 dagen
+36 dagen
 Knieklachten
 Bethesda
-11 dagen
+29 dagen
 Refaja
-46 dagen
+50 dagen
 Scheper
-16 dagen
+31 dagen
 Rugklachten
 Bethesda
-64 dagen
+50 dagen
 Refaja
-60 dagen
+50 dagen
 Scheper
-65 dagen
+52 dagen
 Schouderklachten
 Bethesda
-42 dagen
+36 dagen
 Refaja
-30 dagen
+17 dagen
 Scheper
-22 dagen
+36 dagen
 Sportgeneeskunde
 Bethesda
-11 dagen
+29 dagen
 Refaja
-30 dagen
+50 dagen
 Scheper
-16 dagen
+31 dagen
 Pijnbestrijding
 Toon
 Verberg
@@ -452,7 +457,7 @@ Refaja
 Scheper
 Eerste afspraak
 Bethesda
-28 dagen
+30 dagen
 Refaja
 Scheper
 Plastische Chirurgie
@@ -474,7 +479,7 @@ Refaja
 Scheper
 Plastische chirurgie operaties
 Bethesda
-71 dagen
+95 dagen
 Refaja
 Scheper
 Radiologie
@@ -486,18 +491,18 @@ Refaja
 Scheper
 CT
 Bethesda
-2 dagen
+5 dagen
 Refaja
-2 dagen
+5 dagen
 Scheper
-2 dagen
+5 dagen
 MRI
 Bethesda
-11 dagen
+15 dagen
 Refaja
-11 dagen
+15 dagen
 Scheper
-11 dagen
+15 dagen
 Reumatologie
 Toon
 Verberg
@@ -533,11 +538,11 @@ Refaja
 Scheper
 Eerste afspraak
 Bethesda
-60 dagen
+52 dagen
 Refaja
 60 dagen
 Scheper
-70 dagen
+52 dagen
 Urologie
 Toon
 Verberg
@@ -563,10 +568,10 @@ Scheper
 42 dagen
 Urologische operaties
 Bethesda
-28 dagen
+40 dagen
 Refaja
 Scheper
-30 dagen
+42 dagen
 Vaatchirurgie
 Toon
 Verberg
@@ -588,6 +593,7 @@ Scheper
 Vaatoperaties
 Bethesda
 Refaja
+37 dagen
 Scheper
 21 dagen
 Wachttijd te lang?

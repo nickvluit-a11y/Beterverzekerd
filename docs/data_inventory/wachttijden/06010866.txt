@@ -1,5 +1,5 @@
 source: https://www.haaglandenmc.nl/voorbereiden-op/afspraak-op-de-polikliniek/wachttijden/
-fetched: 2026-12-07
+fetched: 2026-12-10
 
 Overzicht wachttijden per specialisme | HMC
 HMC » feed
@@ -59,7 +59,7 @@ HMC Antoniushove
 HMC Bronovo
 HMC Westeinde
 Pijnbestrijding
-160 dagen Laatste update: 24 november 2026
+160 dagen Laatste update: 8 december 2026
 Cardiologie
 Polikliniek
 HMC Antoniushove
@@ -212,7 +212,7 @@ Endocrinologie
 Immunologie
 25 dagen Laatste update: 22 september 2026
 Oncologie
-5 dagen Laatste update: 2 december 2026
+5 dagen Laatste update: 9 december 2026
 Nefrologie
 83 dagen Laatste update: 22 september 2026
 83 dagen Laatste update: 22 september 2026
@@ -220,8 +220,8 @@ Diabeteszorg Haaglanden *
 22 dagen Laatste update: 22 september 2026
 22 dagen Laatste update: 22 september 2026
 Hematologie *
-1 dagen Laatste update: 2 december 2026
-1 dagen Laatste update: 2 december 2026
+2 dagen Laatste update: 9 december 2026
+2 dagen Laatste update: 9 december 2026
 Hiv Behandelcentrum *
 1 dagen Laatste update: 22 september 2026
 Behandeling
@@ -299,19 +299,19 @@ HMC Antoniushove
 HMC Bronovo
 HMC Westeinde
 Algemeen
-42 dagen Laatste update: 26 november 2026
-40 dagen Laatste update: 26 november 2026
+43 dagen Laatste update: 10 december 2026
+41 dagen Laatste update: 10 december 2026
 Longgeneeskunde
 Polikliniek
 HMC Antoniushove
 HMC Bronovo
 HMC Westeinde
 Algemeen
-75 dagen Laatste update: 26 november 2026
-75 dagen Laatste update: 26 november 2026
-75 dagen Laatste update: 26 november 2026
+75 dagen Laatste update: 10 december 2026
+75 dagen Laatste update: 10 december 2026
+75 dagen Laatste update: 10 december 2026
 Longoncologie *
-2 dagen Laatste update: 26 november 2026
+2 dagen Laatste update: 10 december 2026
 Maag-, Darm,- en Leverziekten (MDL)
 Polikliniek
 HMC Antoniushove
@@ -337,14 +337,14 @@ HMC Antoniushove
 HMC Bronovo
 HMC Westeinde
 Algemeen
-9 dagen Laatste update: 30 november 2026
-17 dagen Laatste update: 30 november 2026
+13 dagen Laatste update: 10 december 2026
+13 dagen Laatste update: 10 december 2026
 Behandeling
 HMC Antoniushove
 HMC Bronovo
 HMC Westeinde
 Carpaal tunnel syndroom
-28 dagen Laatste update: 30 november 2026
+18 dagen Laatste update: 10 december 2026
 Operatieve behandeling hernia nuclei pulposi/kanaalstenose *
 21 dagen Laatste update: 28 september 2026
 21 dagen Laatste update: 28 september 2026
@@ -357,9 +357,9 @@ HMC Antoniushove
 HMC Bronovo
 HMC Westeinde
 Algemeen
-91 dagen Laatste update: 30 november 2026
-102 dagen Laatste update: 30 november 2026
-86 dagen Laatste update: 30 november 2026
+89 dagen Laatste update: 10 december 2026
+105 dagen Laatste update: 10 december 2026
+88 dagen Laatste update: 10 december 2026
 Onderzoek
 HMC Antoniushove
 HMC Bronovo
@@ -404,76 +404,77 @@ HMC Antoniushove
 HMC Bronovo
 HMC Westeinde
 Algemeen
-39 dagen Laatste update: 30 november 2026
-1 dagen Laatste update: 30 november 2026
-14 dagen Laatste update: 30 november 2026
+59 dagen Laatste update: 8 december 2026
+1 dagen Laatste update: 8 december 2026
+14 dagen Laatste update: 8 december 2026
 Schouderklachten
-1 dagen Laatste update: 30 november 2026
-18 dagen Laatste update: 30 november 2026
+66 dagen Laatste update: 8 december 2026
+1 dagen Laatste update: 8 december 2026
+18 dagen Laatste update: 8 december 2026
 Voet en/of enkelklachten
-1 dagen Laatste update: 30 november 2026
-15 dagen Laatste update: 30 november 2026
+1 dagen Laatste update: 8 december 2026
+16 dagen Laatste update: 8 december 2026
 Knieklachten
-39 dagen Laatste update: 30 november 2026
-1 dagen Laatste update: 30 november 2026
-14 dagen Laatste update: 30 november 2026
+38 dagen Laatste update: 8 december 2026
+1 dagen Laatste update: 8 december 2026
+14 dagen Laatste update: 8 december 2026
 Heupklachten
-39 dagen Laatste update: 30 november 2026
-1 dagen Laatste update: 30 november 2026
-14 dagen Laatste update: 30 november 2026
+59 dagen Laatste update: 8 december 2026
+1 dagen Laatste update: 8 december 2026
+14 dagen Laatste update: 8 december 2026
 Behandeling
 HMC Antoniushove
 HMC Bronovo
 HMC Westeinde
 Initiële totale heupvervanging
-120 dagen Laatste update: 30 november 2026
+120 dagen Laatste update: 8 december 2026
 Kijkoperatie knie (meniscus)
-120 dagen Laatste update: 30 november 2026
+120 dagen Laatste update: 8 december 2026
 Initiële totale knie vervanging
-120 dagen Laatste update: 30 november 2026
+120 dagen Laatste update: 8 december 2026
 Operatieve behandeling meniscus en/of kniebanden
-120 dagen Laatste update: 30 november 2026
+120 dagen Laatste update: 8 december 2026
 Ouderengeneeskunde (Geriatrie)
 Polikliniek
 HMC Antoniushove
 HMC Bronovo
 HMC Westeinde
 Behandeladviescentrum Ouderengeneeskunde *
-2 dagen Laatste update: 5 oktober 2026
-5 dagen Laatste update: 5 oktober 2026
+7 dagen Laatste update: 10 december 2026
+5 dagen Laatste update: 10 december 2026
 Plastische Chirurgie
 Polikliniek
 HMC Antoniushove
 HMC Bronovo
 HMC Westeinde
 Algemeen
-6 dagen Laatste update: 1 december 2026
-1 dagen Laatste update: 1 december 2026
-10 dagen Laatste update: 1 december 2026
+7 dagen Laatste update: 8 december 2026
+7 dagen Laatste update: 8 december 2026
+7 dagen Laatste update: 8 december 2026
 Oncologie
-1 dagen Laatste update: 1 december 2026
-1 dagen Laatste update: 1 december 2026
-1 dagen Laatste update: 1 december 2026
+1 dagen Laatste update: 8 december 2026
+1 dagen Laatste update: 8 december 2026
+1 dagen Laatste update: 8 december 2026
 Behandeling
 HMC Antoniushove
 HMC Bronovo
 HMC Westeinde
 Triggerfingerrelease
-8 dagen Laatste update: 1 december 2026
-8 dagen Laatste update: 1 december 2026
-Laatste update: 1 december 2026
+8 dagen Laatste update: 8 december 2026
+8 dagen Laatste update: 8 december 2026
+Laatste update: 8 december 2026
 Operatieve behandeling contractuur van Dupuytren
-14 dagen Laatste update: 1 december 2026
-14 dagen Laatste update: 1 december 2026
-Laatste update: 1 december 2026
+9 dagen Laatste update: 8 december 2026
+28 dagen Laatste update: 8 december 2026
+Laatste update: 8 december 2026
 Operatieve borstreconstructie
-21 dagen Laatste update: 1 december 2026
-21 dagen Laatste update: 1 december 2026
-Laatste update: 1 december 2026
+21 dagen Laatste update: 8 december 2026
+21 dagen Laatste update: 8 december 2026
+Laatste update: 8 december 2026
 Initiële operatieve behandeling carpaal tunnel syndroom
-7 dagen Laatste update: 1 december 2026
-7 dagen Laatste update: 1 december 2026
-Laatste update: 1 december 2026
+7 dagen Laatste update: 8 december 2026
+7 dagen Laatste update: 8 december 2026
+Laatste update: 8 december 2026
 Radiologie
 Onderzoek
 HMC Antoniushove
@@ -593,35 +594,35 @@ HMC Antoniushove
 HMC Bronovo
 HMC Westeinde
 Algemeen
-60 dagen Laatste update: 6 oktober 2026
-60 dagen Laatste update: 6 oktober 2026
-60 dagen Laatste update: 6 oktober 2026
+60 dagen Laatste update: 9 december 2026
+60 dagen Laatste update: 9 december 2026
+60 dagen Laatste update: 9 december 2026
 Behandeling
 HMC Antoniushove
 HMC Bronovo
 HMC Westeinde
 Vergruizing niersteen (ESWL)
-7 dagen Laatste update: 6 oktober 2026
+7 dagen Laatste update: 9 december 2026
 Percutane Niersteen verwijdering (PNL)
-60 dagen Laatste update: 6 oktober 2026
+60 dagen Laatste update: 9 december 2026
 Operatieve behandeling bij vergrote prostaat (TURP)
-90 dagen Laatste update: 6 oktober 2026
-90 dagen Laatste update: 6 oktober 2026
+90 dagen Laatste update: 9 december 2026
+90 dagen Laatste update: 9 december 2026
 Besnijdenis als zelfstandige verrichting *
-180 dagen Laatste update: 6 oktober 2026
-180 dagen Laatste update: 6 oktober 2026
+180 dagen Laatste update: 9 december 2026
+180 dagen Laatste update: 9 december 2026
 Transurethrale resectie van de blaas (TURB) *
-21 dagen Laatste update: 6 oktober 2026
-28 dagen Laatste update: 6 oktober 2026
+21 dagen Laatste update: 9 december 2026
+28 dagen Laatste update: 9 december 2026
 Operatieve behandeling stressincontinentie vrouw *
-90 dagen Laatste update: 6 oktober 2026
+90 dagen Laatste update: 9 december 2026
 Niertumor-operatie *
-28 dagen Laatste update: 6 oktober 2026
-28 dagen Laatste update: 6 oktober 2026
+28 dagen Laatste update: 9 december 2026
+28 dagen Laatste update: 9 december 2026
 Kijkoperatie urineleider/nier ivm steen of tumor (URS) *
-28 dagen Laatste update: 6 oktober 2026
-28 dagen Laatste update: 6 oktober 2026
+28 dagen Laatste update: 9 december 2026
+28 dagen Laatste update: 9 december 2026
 Transurethrale enucleatie bipolair van de prostaat (TUEB) *
-90 dagen Laatste update: 6 oktober 2026
-90 dagen Laatste update: 6 oktober 2026
+90 dagen Laatste update: 9 december 2026
+90 dagen Laatste update: 9 december 2026
 * Behandelingen die niet tot verplichte publicatie wachttijden van de NZa behoren. Deze wachttijd wordt bepaald op basis van de actuele wachttijden.

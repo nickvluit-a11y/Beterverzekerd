@@ -1,5 +1,5 @@
 source: https://www.ghz.nl/wachttijden/
-fetched: 2026-12-07
+fetched: 2026-12-10
 
 Wachttijden - Het Groene Hart Ziekenhuis
 Vanwege de recente overstap op ons nieuwe elektronisch patiëntendossier (HiX) zijn de wachttijden aan de telefoon en in ons ziekenhuis op dit moment langer dan je van ons gewend bent.
@@ -135,11 +135,11 @@ Opname Opn
 Datum Datum
 Algemene wachttijden
 Gouda 28
-Nieuwerkerk 42
-Schoonhoven 56
-Bodegraven 30
+Nieuwerkerk 36
+Schoonhoven 47
+Bodegraven 29
 Opname -
-Datum 24-11-26
+Datum 08-12-26
 Dieetadvies
 Gouda Gou
 Nieuwerkerk Nwk
@@ -148,12 +148,12 @@ Bodegraven Bode
 Opname Opn
 Datum Datum
 Algemene wachttijden
-Gouda 22
-Nieuwerkerk 65
+Gouda 2
+Nieuwerkerk 16
 Schoonhoven -
 Bodegraven -
 Opname -
-Datum 10-11-26
+Datum 08-12-26
 Geheugenpolikliniek
 Gouda Gou
 Nieuwerkerk Nwk
@@ -162,12 +162,12 @@ Bodegraven Bode
 Opname Opn
 Datum Datum
 Algemene wachttijden
-Gouda 49
+Gouda 42
 Nieuwerkerk -
 Schoonhoven -
 Bodegraven -
 Opname -
-Datum 24-11-26
+Datum 08-12-26
 Geheugenpolikliniek anderstaligen
 Gouda Gou
 Nieuwerkerk Nwk
@@ -190,12 +190,12 @@ Bodegraven
 Opname
 Datum
 Geriatrie
-Gouda 49
-Nieuwerkerk 50
+Gouda 42
+Nieuwerkerk 36
 Schoonhoven 44
-Bodegraven 52
+Bodegraven 38
 Opname -
-Datum 24-11-26
+Datum 08-12-26
 Geriatrie
 Gouda Gou
 Nieuwerkerk Nwk
@@ -204,12 +204,12 @@ Bodegraven Bode
 Opname Opn
 Datum Datum
 Algemene wachttijden
-Gouda 49
-Nieuwerkerk 50
+Gouda 42
+Nieuwerkerk 36
 Schoonhoven 44
-Bodegraven 52
+Bodegraven 38
 Opname -
-Datum 24-11-26
+Datum 08-12-26
 Specialismen
 Gouda
 Nieuwerkerk
@@ -218,12 +218,12 @@ Bodegraven
 Opname
 Datum
 Geheugenpolikliniek
-Gouda 49
+Gouda 42
 Nieuwerkerk -
 Schoonhoven -
 Bodegraven -
 Opname -
-Datum 24-11-26
+Datum 08-12-26
 Geheugenpolikliniek anderstaligen
 Gouda 60
 Nieuwerkerk -
@@ -232,12 +232,12 @@ Bodegraven -
 Opname -
 Datum 24-11-26
 Valpolikliniek
-Gouda 49
+Gouda 42
 Nieuwerkerk -
 Schoonhoven -
 Bodegraven -
 Opname -
-Datum 24-11-26
+Datum 08-12-26
 Geriatrisch-oncologisch spreekuur
 Gouda Gou
 Nieuwerkerk Nwk
@@ -260,12 +260,12 @@ Bodegraven
 Opname
 Datum
 Geriatrie
-Gouda 49
-Nieuwerkerk 50
+Gouda 42
+Nieuwerkerk 36
 Schoonhoven 44
-Bodegraven 52
+Bodegraven 38
 Opname -
-Datum 24-11-26
+Datum 08-12-26
 Gynaecologie en Verloskunde
 Gouda Gou
 Nieuwerkerk Nwk
@@ -454,7 +454,7 @@ Nieuwerkerk -
 Schoonhoven -
 Bodegraven 46
 Opname -
-Datum 24-11-26
+Datum 08-12-26
 Specialismen
 Gouda
 Nieuwerkerk
@@ -463,12 +463,12 @@ Bodegraven
 Opname
 Datum
 Pipo poli voor plas- en poepproblemen bij kinderen
-Gouda 112
+Gouda 101
 Nieuwerkerk -
 Schoonhoven -
 Bodegraven -
 Opname -
-Datum 24-11-26
+Datum 08-12-26
 Longgeneeskunde
 Gouda Gou
 Nieuwerkerk Nwk
@@ -589,12 +589,12 @@ Bodegraven
 Opname
 Datum
 Geheugenpolikliniek
-Gouda 49
+Gouda 42
 Nieuwerkerk -
 Schoonhoven -
 Bodegraven -
 Opname -
-Datum 24-11-26
+Datum 08-12-26
 TIA-poli
 Gouda 2
 Nieuwerkerk -
@@ -720,7 +720,7 @@ Nieuwerkerk 84
 Schoonhoven -
 Bodegraven -
 Opname -
-Datum 24-11-26
+Datum 08-12-26
 Pipo poli voor plas- en poepproblemen bij kinderen
 Gouda Gou
 Nieuwerkerk Nwk
@@ -729,12 +729,12 @@ Bodegraven Bode
 Opname Opn
 Datum Datum
 Algemene wachttijden
-Gouda 112
+Gouda 101
 Nieuwerkerk -
 Schoonhoven -
 Bodegraven -
 Opname -
-Datum 24-11-26
+Datum 08-12-26
 Specialismen
 Gouda
 Nieuwerkerk
@@ -748,7 +748,7 @@ Nieuwerkerk -
 Schoonhoven -
 Bodegraven 46
 Opname -
-Datum 24-11-26
+Datum 08-12-26
 Plastische Chirurgie
 Gouda Gou
 Nieuwerkerk Nwk
@@ -834,12 +834,12 @@ Bodegraven Bode
 Opname Opn
 Datum Datum
 Algemene wachttijden
-Gouda 23
-Nieuwerkerk 44
+Gouda 21
+Nieuwerkerk 30
 Schoonhoven 51
-Bodegraven 29
+Bodegraven 50
 Opname -
-Datum 24-11-26
+Datum 08-12-26
 Revalidatiegeneeskunde
 Voor poliklinische behandeling verwijzen we u naar de wachttijden op de website van Basalt: www.basaltrevalidatie.nl/wachttijden/
 Gouda Gou

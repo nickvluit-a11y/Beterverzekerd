@@ -1,6 +1,6 @@
 # Zorgzoeker VGZ (contracten 2027)
 
-Run: 2026-12-07. Genoemd: 876, gelezen: 876.
+Run: 2026-12-10. Genoemd: 876, gelezen: 876.
 
 
-Status: InOnderhandeling 640, GecontracteerdZonderDLP 142, Gecontracteerd 94.
+Status: InOnderhandeling 586, GecontracteerdZonderDLP 184, Gecontracteerd 106.

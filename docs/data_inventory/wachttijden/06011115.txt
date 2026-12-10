@@ -1,5 +1,5 @@
 source: https://www.viecuri.nl/naar-het-ziekenhuis/wachttijden/
-fetched: 2026-12-07
+fetched: 2026-12-10
 
 Wachttijden
 direct naar inhoud
@@ -19,48 +19,48 @@ Peel en Maas
 kalenderdagen)
 Cardiologie
 Polikliniek, algemeen
-10
-22
-41
+14
+29
+44
 Cardiologie
 Diagnostiek, cardiale echo
-56
+52
 42
 *
 Cardiologie
 Diagnostiek, 24-uurs ECG (Holter)
-34
-15
+36
+31
 *
 Cardiologie
 Behandeling, dotteren
-25
+40
 *
 *
 Cardiologie
 Behandeling, hartkatheterisatie
-25
+23
 *
 *
 Chirurgie
 Polikliniek, algemeen
-10
-10
-41
+15
+15
+27
 Chirurgie
 Behandeling, liesbreuk
-103
+99
 *
 *
 Chirurgie
 Behandeling, galblaasverwijdering
-108
+42
 *
 *
 Chirurgie
 Behandeling, goedaardige
 aandoeningen van/rondom de anus
-40
+49
 *
 *
 Chirurgie
@@ -75,12 +75,12 @@ Polikliniek, algemeen
 90
 Dermatologie
 Behandeling, spataderen
-59
-69
+66
+64
 *
 Dermatologie
 Behandeling, Mohs-chirurgie
-88
+90
 *
 *
 Geriatrie
@@ -90,12 +90,12 @@ Polikliniek, algemeen
 **
 Gynaecologie
 Polikliniek, algemeen
-62
-58
+50
+91
 *
 Gynaecologie
 Behandeling, baarmoederverwijdering
-67
+59
 *
 *
 Gynaecologie
@@ -115,13 +115,13 @@ Behandeling, operatie urine-incontinentie en/of verzakking bij vrouw
 *
 Interne Geneeskunde
 Polikliniek, algemeen
-24
-42
+35
+34
 *
 Kindergeneeskunde
 Polikliniek, algemeen
-15
-48
+22
+34
 *
 Keel-, neus- en oorheelkunde (KNO)
 Polikliniek, algemeen
@@ -130,17 +130,17 @@ Polikliniek, algemeen
 *
 Keel-, neus- en oorheelkunde (KNO)
 Behandeling, plaatsen buisjes
-22
+26
 *
 *
 Keel-, neus-, en oorheelkunde (KNO)
 Behandeling, operatie van afwijkingen van neustussenschot
-154
+157
 *
 *
 Keel-, neus- en oorheelkunde (KNO)
 Behandeling, tonsillectomie/adenotomie
-42
+39
 *
 *
 Keel-, neus- en oorheelkunde (KNO)
@@ -155,28 +155,28 @@ Polikliniek, algemeen
 *
 Maag-, darm-, leverziekten (MDL)
 Polikliniek, algemeen
-51
+50
 57
 *
 Maag-, darm-, leverziekten (MDL)
 Diagnostiek, gastroscopie
-13
-16
+7
+6
 *
 Maag-, darm-, leverziekten (MDL)
 Diagnostiek, coloscopie
-27 (na de intake)
-22 (na de intake)
+20 (na de intake)
+34 (na de intake)
 *
 Medische beeldvorming (radiologie)
 Diagnostiek, CT
-10
+6
 **
 *
 Medische beeldvorming (radiologie)
 Diagnostiek, MRI rug
-49
-52
+51
+50
 *
 Medische beeldvorming (radiologie)
 Diagnostiek, röntgen (algemeen)
@@ -185,17 +185,17 @@ Diagnostiek, röntgen (algemeen)
 0
 Medische beeldvorming (radiologie)
 Diagnostiek, mammografie (röntgen)
-23
+2
 *
 *
 Medische beeldvorming (radiologie)
 Diagnostiek, botdichtheidsmeting - DEXA
-14
+8
 *
 *
 Medische beeldvorming (radiologie)
 Diagnostiek, echo + injectie
-51
+48
 50
 *
 Medische beeldvorming (radiologie)
@@ -205,12 +205,12 @@ Diagnostiek, echo + barbotage
 *
 Medische beeldvorming (radiologie)
 Diagnostiek, echo mamma (borst)
-10
+2
 *
 *
 Medische beeldvorming (radiologie)
 Diagnostiek, echo + interventie (punctie)
-10
+8
 *
 *
 Mondziekten, kaak- en
@@ -234,32 +234,32 @@ Behandeling, apexresectie(s)
 Neurologie
 Polikliniek, algemeen
 83
-87
+85
 **
 Neurochirurgie
 Behandeling, Hernia Nuclei Pulposi (HNP)/kanaalstenose
-21
+22
 *
 *
 Neurochirurgie
 Behandeling, spondylodese operatie aan de wervelkolom
-208
+207
 *
 *
 Neurochirurgie
 Polikliniek, algemeen
-16
+29
 *
 *
 Oogheelkunde
 Polikliniek, algemeen
-72
-85
+28
+78
 *
 Oogheelkunde
 Polikliniek, cataract (staar)
-85
-57
+73
+71
 *
 Oogheelkunde
 Behandeling, staaroperatie
@@ -273,27 +273,27 @@ Behandeling, ooglidcorrectie
 *
 Orthopedie
 Polikliniek, algemeen
-24
-23
-28
+34
+34
+35
 Orthopedie
 Behandeling, totale heupvervanging (ziekenhuisopname)
-102
+124
 *
 *
 Orthopedie
 Behandeling, totale heupvervanging (dagopname)
-73
+72
 *
 *
 Orthopedie
 Behandeling, totale knievervanging (ziekenhuisopname)
-158
+173
 *
 *
 Orthopedie
 Behandeling, halve knievervanging (dagopname)
-75
+68
 *
 *
 Orthopedie
@@ -303,12 +303,12 @@ Behandeling, kijkoperatie knie (diagnostisch en/of therapeutisch)
 *
 Orthopedie
 Behandeling, operatie meniscus en/of kniebanden
-50
+43
 *
 *
 Plastische chirurgie
 Polikliniek, algemeen
-23
+6
 *
 *
 Plastische chirurgie
@@ -318,7 +318,7 @@ Behandeling, triggerfingerrelease
 *
 Plastische chirurgie
 Behandeling, borstreconstructie
-179
+116
 *
 *
 Plastische chirurgie
@@ -328,27 +328,27 @@ Behandeling, operatie contractuur van Dupuytren
 *
 Pijnbestrijding (anesthesiologie)
 Polikliniek, algemeen
-45
-45
+90
+62
 *
 Reumatologie
 Polikliniek, algemeen
-42
-57
+28
+49
 90
 Sportgeneeskunde
 Polikliniek, algemeen
-10
-16
-36 (locatie Roermond)
+15
+14
+29 (locatie Roermond)
 Urologie
 Polikliniek, algemeen
-17
-15
-27
+13
+10
+34
 Urologie
 Behandeling, vergrote prostaat
-53
+38
 *
 *
 Urologie
@@ -363,7 +363,7 @@ Behandeling, besnijdenis
 *
 Urologie
 Behandeling, sterilisatie man
-33
+40
 *
 *
 Urologie
@@ -381,8 +381,8 @@ Behandeling, percutane niersteenverwijdering
 **
 *
 *
-Gemiddelde toegangstijden polikliniek en diagnostiek per: 24-11-2026 (wekelijks).
-Gemiddelde behandelwachttijden per: 24-11-2026 (twee wekelijks).
+Gemiddelde toegangstijden polikliniek en diagnostiek per: 08-12-2026 (wekelijks).
+Gemiddelde behandelwachttijden per: 08-12-2026 (twee wekelijks).
 *Geen polikliniek, diagnostiek of behandeling op deze locatie.
 **Onvoldoende waarnemingen (volgens wetgeving) om betrouwbare behandelwachttijd te kunnen tonen.
 Er kunnen geen rechten ontleend worden aan de informatie in deze tabel.

@@ -1,5 +1,5 @@
 source: https://www.mmc.nl/patienten-en-bezoekers/afspraak-opname-en-bezoek/wachttijden/
-fetched: 2026-12-07
+fetched: 2026-12-10
 
 Wachttijden
 URL :
@@ -35,28 +35,28 @@ Per specialist kunnen de wachttijden verschillen.
 Korte wachttijden binnen Máxima Nova
 Voor patiënten met een versleten heup of knie, een liesbreuk, spataderen, (een verdenking op) huidkanker of problemen met de galblaas biedt Máxima MC zorg via Máxima Nova. Binnen deze zorgpaden zorgen we voor snelle toegang en persoonlijke begeleiding. Hierdoor zijn de wachttijden aanzienlijk korter. Lees meer over Máxima Nova en ontdek of dit traject voor u van toepassing is.
 De wachttijden op deze pagina zijn afkomstig van de Nederlandse Zorgautoriteit (NZa) en worden wekelijks bijgewerkt. Hieruit blijkt hoe lang patiënten gemiddeld wachten op een behandeling. De werkelijke wachttijd kan afwijken. Neem contact op met de afdeling voor actuele informatie.
-Wachttijden bijgewerkt op 24 november 2026
+Wachttijden bijgewerkt op 8 december 2026
 Categorieën wachttijden Poliklinieken Onderzoeken Behandelingen
 Welke polikliniek zoekt u?
 A
 Anesthesiologie / Pijnbestrijding
-38
+37
 dagen
 C
 Cardiologie - Algemeen
-55
+56
 dagen
 Chirurgie (heelkunde) - Algemeen
-28
+22
 dagen
 Chirurgie (heelkunde) - Liesbreuk
 7
 dagen
 Chirurgie (heelkunde) - Proctologie
-64
+65
 dagen
 Chirurgie (heelkunde) - Vaatchirurgie
-16
+12
 dagen
 D
 Dermatologie - Algemeen
@@ -70,37 +70,37 @@ Gynaecologie - Algemeen
 90
 dagen
 Gynaecologie - Incontinentie voor de vrouw
-56
+52
 dagen
 Gynaecologie - Infertiliteit
-49
+44
 dagen
 I
 Interne geneeskunde - Algemeen
-61
+67
 dagen
 Interne geneeskunde - Allergologie
 365
 dagen
 K
 Kaakchirurgie
-35
+42
 dagen
 Kindergeneeskunde - Algemeen
-24
+34
 dagen
 Kindergeneeskunde - Cardiologie
-24
+43
 dagen
 Kindergeneeskunde - Neurologie
 22
 dagen
 KNO - Algemeen
-16
+20
 dagen
 L
 Longgeneeskunde - Algemeen
-29
+32
 dagen
 M
 Maag, darm en leverziekten - Algemeen
@@ -108,11 +108,11 @@ Maag, darm en leverziekten - Algemeen
 dagen
 N
 Neurologie - Algemeen
-38
+36
 dagen
 O
 Orthopedie - Algemeen
-34
+37
 dagen
 Orthopedie - Heupklachten
 7
@@ -121,7 +121,7 @@ Orthopedie - Knieklachten
 7
 dagen
 Orthopedie - rugklachten
-50
+53
 dagen
 Orthopedie - Schouderklachten
 30
@@ -131,11 +131,11 @@ Orthopedie - Voet en/of enkelklachten
 dagen
 P
 Plastische Chirurgie - Algemeen
-49
+52
 dagen
 R
 Reumatologie - Algemeen
-48
+76
 dagen
 Revalidatie
 120
@@ -146,7 +146,7 @@ Sportgeneeskunde
 dagen
 U
 Urologie - algemeen
-28
+26
 dagen
 Wachtlijstbemiddeling
 Wanneer u de wachttijd te lang vindt, kunt u altijd contact met ons opnemen of uw zorgverzekeraar vragen om wachtlijstbemiddeling. Uw zorgverzekeraar kan u hierin ondersteunen, zodat u mogelijk sneller geholpen kunt worden. De maximaal aanvaardbare wachttijd die door zorgaanbieders en zorgverzekeraars gezamenlijk is overeengekomen (de Treeknorm) bedraagt voor de toegang tot de polikliniek en diagnostiek 4 weken. Voor behandeling is de maximaal aanvaardbare wachttijd 7 weken.

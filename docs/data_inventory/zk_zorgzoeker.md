@@ -1,6 +1,6 @@
 # Zorgzoeker Zilveren Kruis (contracten 2027)
 
-Run: 2026-12-07. Polis: Basis Zeker.
+Run: 2026-12-10. Polis: Basis Zeker.
 
 | plaats | genoemd | gelezen |
 |---|---|---|

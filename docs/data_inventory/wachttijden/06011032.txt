@@ -1,5 +1,5 @@
 source: https://www.bernhoven.nl/wachttijden/
-fetched: 2026-12-07
+fetched: 2026-12-10
 
 Wachttijden - Bernhoven
 Skip to Content
@@ -105,13 +105,13 @@ Eerste bezoek poli gynaecologie | polikliniekbezoek
 Baarmoederhalsafwijkingen uitstrijkje | diagnostiek
 30 dagen
 Gynaecologische ingrepen overig | operatie
-3 - 6 weken
+2 - 6 weken
 Gynaecologische ingrepen onder sedatie | operatie
-4 - 6 weken
+2 - 3 maanden
 Baarmoederverzakking | operatie
-1 -2 maanden
+2 - 3 maanden
 Baarmoederoperatie via kijkoperatie | operatie
-2 - 4 maanden
+2 - 3 maanden
 I
 Interne geneeskunde
 Wachttijd
@@ -167,7 +167,7 @@ Verwijderen gebitselement(en) op de polikliniek | behandeling
 Behandeling aan de wortelpunt (apexresectie) op de polikliniek | behandeling
 30 dagen
 Mondchirurgie kind | operatie
-16 - 18 wkn
+17 - 18 wkn
 Mondchirurgie volwassene | operatie
 16 - 18 wkn
 N
@@ -246,7 +246,7 @@ Vergruizing niersteen | behandeling
 Sterilisatie man | behandeling
 55 dagen
 Niersteenoperatie | operatie
-4 -6 weken
+6 - 8 weken
 TURT (blaas) | operatie
 2 - 4 weken
 TURP (prostaat) | operatie

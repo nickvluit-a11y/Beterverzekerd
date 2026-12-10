@@ -1,5 +1,5 @@
 source: https://www.bravis.nl/wachttijden
-fetched: 2026-12-07
+fetched: 2026-12-10
 
 Wachttijden | Bravis
 Markdown version Ga naar hoofdinhoud
@@ -79,7 +79,7 @@ Behandeling
 7
 Galblaas verwijderen
 Behandeling
-63
+58
 56
 Operatie halsslagader
 Behandeling
@@ -87,15 +87,15 @@ Behandeling
 7
 Behandeling liesbreuk open
 Behandeling
-54
+61
 28
 Behandeling navelbreuk
 Behandeling
-41
+37
 28
 Behandeling aandoening anus
 Behandeling
-60
+68
 28
 Spatader - EVLT
 Behandeling
@@ -151,17 +151,18 @@ Polikliniek
 -
 Baarmoederverwijdering
 Behandeling
-34
+17
 -
 Eierstokkanker
 -
 -
 Sterilisatie bij de vrouw
--
+Behandeling
+16
 -
 Stressincontinentie
 Behandeling
-39
+37
 -
 Hand- en polszorg
 Omschrijving
@@ -201,15 +202,15 @@ Polikliniek
 -
 Neus- en/of keelamandelen
 Behandeling
-50
+43
 -
 Neustussenschot
 Behandeling
-50
+40
 -
 Oorbuisjes
 Behandeling
-33
+42
 -
 Kindergeneeskunde
 Omschrijving
@@ -273,7 +274,7 @@ Polikliniek
 -
 Neurochirurgie: herniaoperatie
 Behandeling
-19
+21
 -
 Neurochirurgie: Neurolyse
 -
@@ -295,7 +296,7 @@ Polikliniek
 -
 Staaroperatie
 Behandeling
-61
+63
 180
 Visusproblemen/scheelzien <12 jaar
 Polikliniek
@@ -315,11 +316,11 @@ Polikliniek
 -
 Totale heupoperatie
 Behandeling
-26
+20
 47
 Totale knieoperatie
 Behandeling
-28
+24
 53
 Kijkoperatie knie
 Behandeling
@@ -327,7 +328,7 @@ Behandeling
 30
 Meniscus operatie
 Behandeling
-21
+8
 30
 Carpaal tunnel syndroom
 Behandeling
@@ -381,15 +382,14 @@ Polikliniek
 11
 -
 Borstreconstructie
-Behandeling
-50
+-
 -
 Carpaal tunnel syndroom
 -
 -
 Dupuytren
 Behandeling
-39
+29
 -
 Triggerfinger klieven
 -
@@ -499,29 +499,29 @@ Polikliniek
 -
 Vergrote prostaat
 Behandeling
-43
+49
 -
 Operatie prostaatkanker
 Behandeling
-26
+32
 -
 Sterilisatie bij de man
 -
 -
 Besnijdenis
 Behandeling
-27
+29
 -
 Niersteen vergruizing
 -
 -
 Percutane niersteenverwijdering
 Behandeling
-25
+22
 -
 Urine-incontinentie (man)
 Behandeling
-97
+90
 -
 Uitleg wachttijden
 Wachttijden polikliniek/diagnostiek

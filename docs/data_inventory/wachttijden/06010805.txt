@@ -1,5 +1,5 @@
 source: https://www.vanweelbethesda.nl/wachttijden/wachttijdpolikliniek
-fetched: 2026-12-07
+fetched: 2026-12-10
 
 Wachttijd Polikliniek - Het Van Weel-Bethesda Ziekenhuis
 U bent nu hier:
@@ -19,47 +19,47 @@ Allergologie (locatie Hellevoetsluis)
 18
 120
 Cardiologie
-11
-77
-Cardiologie (locatie Hellevoetsluis)
-10
-65
-Cardiologie (locatie Brielle)
-9
-63
-Chirurgie
-2
 13
+91
+Cardiologie (locatie Hellevoetsluis)
+13
+86
+Cardiologie (locatie Brielle)
+12
+83
+Chirurgie
+1
+6
 Chirurgie (locatie Hellevoetsluis)
-2
-14
+1
+7
 Chirurgie (locatie Brielle)
-3
-15
+2
+12
 Chirurgie Liesbreuk
 1
 7
 Chirurgie Proctologie
 3
-20
+21
 Chirurgie Mammapoli
 1
-5
+6
 Chirurgie Fractuur en Osteoporose
-2
-14
+1
+6
 Chirurgie Galsteenlijden
 1
 7
 Chirurgie Triggerfinger
 1
-7
+8
 Chirurgie hand / polsspreekuur
-3
-16
+1
+6
 Flebologisch Centrum de Zuidhollandse Eilanden
-5
-34
+7
+49
 Dermatologie
 18
 120
@@ -67,8 +67,8 @@ Dermatologie (locatie Hellevoetsluis)
 18
 120
 Geriatrie
-2
-12
+9
+63
 Gynaecologie
 18
 120
@@ -88,101 +88,101 @@ Interne geneeskunde ﻿ (locatie Brielle)
 9
 60
 Keel-, Neus- en Oorheelkunde
-3
-19
+4
+26
 KNO (locatie Hellevoetsluis)
-3
-20
+4
+27
 KNO (locatie Brielle)
-3
-20
+5
+29
 Kindergeneeskunde
 5
-33
+35
 Kindergeneeskunde ﻿ (locatie Hellevoetsluis)
-12
-84
+14
+93
 Kindergeneeskunde ﻿ (locatie Brielle)
-15
-110
+11
+77
 Kindergeneeskunde (locatie Spijkenisse) ﻿
-12
-78
+10
+65
 Longgeneeskunde
-17
-119
+18
+120
 Longgeneeskunde ﻿ (locatie Hellevoetsluis)
-17
-119
+18
+120
 Longgeneeskunde ﻿ (locatie Brielle)
-17
-119
+18
+120
 Maag-, Darm- en Leverziekten
 13
 90
 Neurologie
-13
-91
+10
+69
 Neurologie (locatie Hellevoetsluis)
-13
-91
+10
+69
 Oncologie
-3
-15
+4
+28
 Oogheelkunde
-3
-21
+2
+12
 Oogheelkunde (locatie Hellevoetsluis)
 1
 5
 Orthopedie
-2
-9
+5
+30
 Orthopedie (locatie Hellevoetsluis)
-2
-13
+5
+29
 Orthopedie (locatie Brielle)
-2
-8
+6
+36
 POS
-2
-9
+1
+7
 Pijnpoli
-10
-65
+9
+62
 Plastische Chirurgie
 7
 49
 Reumatologie
-13
-91
+18
+120
 Reumatologie (locatie Hellevoetsluis)
-13
-91
+18
+120
 Reumatologie (locatie Brielle)
-13
-91
+18
+120
 Revalidatiegeneeskunde
-10
-70
-Revalidatiegeneeskunde ﻿ (locatie Hellevoetsluis)
-8
-54
-Revalidatiegeneeskunde (locatie Brielle)
-6
-37
-Revalidatiegeneeskunde (locatie Nieuw Rijsenburgh)
 8
 56
-Slaap- en Snurkcentrum
+Revalidatiegeneeskunde ﻿ (locatie Hellevoetsluis)
 4
 26
+Revalidatiegeneeskunde (locatie Brielle)
+9
+58
+Revalidatiegeneeskunde (locatie Nieuw Rijsenburgh)
+10
+64
+Slaap- en Snurkcentrum
+8
+56
 Urologie
 9
 63
 Wondexpertisecentrum
-1
-5
+2
+14
 Al onze specialismen
 Acute Opname Afdeling (AOA)
 Anesthesie

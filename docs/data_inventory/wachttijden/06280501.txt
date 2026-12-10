@@ -1,5 +1,5 @@
 source: https://www.maartenskliniek.nl/orthopedie/wachttijden-orthopedie/
-fetched: 2026-12-07
+fetched: 2026-12-10
 
 Wachttijden orthopedie | Maartenskliniek
 Naar hoofdinhoud
@@ -11,15 +11,15 @@ In de overzichten hieronder vindt u een inschatting van de gemiddelde toegangsti
 Bekijk voor de wachttijden voor onze kinderorthopedie de pagina Wachttijden Kinderzorg.
 Toegangstijd voor het eerste polibezoek
 U kunt voor een eerste afspraak terecht via een verwijzing van uw huisarts of behandelend specialist. De wachttijd is het aantal dagen tussen het moment dat wij uw verwijzing ontvangen hebben tot het moment dat u terecht kan op de polikliniek. Uw poliklinische afspraak wordt zoveel mogelijk gepland op de locatie die voor u het dichtste bij is: Boxmeer, Nijmegen of Woerden. Controleer voor uw vertrek goed op welke locatie u de afspraak heeft.
-Onderstaande wachttijden zijn bijgewerkt op 24 november 2026:
+Onderstaande wachttijden zijn bijgewerkt op 10 december 2026:
 Scrollable table
 Boxmeer
 Nijmegen
 Woerden
 Artrose klachten knie
 21 dagen
-67 dagen
-41 dagen
+52 dagen
+45 dagen
 Artrose klachten heup
 21 dagen
 21 dagen
@@ -28,47 +28,47 @@ Dit zijn de wachttijden voor alle locaties van de Sint Maartenskliniek. Het kan 
 Scrollable table Knie en onderbeen
 Wachttijd
 Klachten knieprothese
-21 dagen
+24 dagen
 Overige knieklachten
-53 dagen
+40 dagen
 Second opinion*
-53 dagen
+40 dagen
 Scrollable table Heup en bovenbeen
 Wachttijd
 Klachten heupprothese
-21 dagen
+25 dagen
 Heupklachten bij jongvolwassenen
-21 dagen
+28 dagen
 Overige heupklachten
-21 dagen
+31 dagen
 Second opinion*
-21 dagen
+25 dagen
 Scrollable table Voet en enkel
 Wachttijd
 Voetproblematiek bij neuromusculaire aandoeningen
-69 dagen
+81 dagen
 Voetdeformiteiten
-69 dagen
+81 dagen
 Artrose enkel en (achter)voet
-69 dagen
+81 dagen
 Hallux valgus
-41 dagen
+55 dagen
 Overig
-117 dagen
+142 dagen
 Scrollable table Schouder en arm
 Wachttijd
 Complexe schouder/elleboog en onderarmchirurgie**
-27 dagen
+35 dagen
 Slijtage schouder elleboog
-27 dagen
+35 dagen
 Hand/pols klachten
-139 dagen
+137 dagen
 Overige klachten bovenste extremiteiten
-139 dagen
+128 dagen
 Scrollable table Rug en nek
 Wachttijd****
 Complexe rugklachten na invullen wervelkolom vragenlijst***
-49 dagen
+70 dagen
 Overige rugklachten
 240 dagen
 Beoordeling voor RealHealth pijnmanagementprogramma

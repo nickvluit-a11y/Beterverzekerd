@@ -1,5 +1,5 @@
 source: https://www.asz.nl/wachttijden/
-fetched: 2026-12-07
+fetched: 2026-12-10
 
 Wachttijden | Ziekenhuis met hoofd, hart en ziel
 Praktische informatie
@@ -21,25 +21,25 @@ Te lang wachten?
 Wij doen ons best om u zo snel mogelijk te helpen. Wanneer u de wachttijd desondanks te lang vindt, kunt u contact opnemen met de polikliniek/afdeling, of uw huisarts nogmaals om advies vragen, of uw zorgverzekeraar vragen om wachtlijstbemiddeling.
 Kies hier het specialisme:
 Alle specialismen Allergologie Cardiologie Dermatologie Geriatrie Gynaecologie / Verloskunde Heelkunde / Chirurgie Interne geneeskunde Kindergeneeskunde KNO - Keel, Neus- en Oorheelkunde Longziekten Maag-darm-leverziekten (MDL)/ Gastro-enterologie Neurochirurgie Neurologie Nucleaire Geneeskunde Oogheelkunde Orthopedie Pijnbehandelcentrum Plastische chirurgie Psychiatrie Radiologie Regionaal Bekkenbodem Centrum (RBC) Reumatologie Slaapwaakcentrum Sportgeneeskunde Urologie
-De poliklinische wachttijd is actueel en voor het laatst aangepast op: 24-11-2026
-Wachttijd voor behandeling/opname is voor het laatst aangepast op: 24-11-2026
+De poliklinische wachttijd is actueel en voor het laatst aangepast op: 08-12-2026
+Wachttijd voor behandeling/opname is voor het laatst aangepast op: 08-12-2026
 Ziet u een * staan in de tabel dan is er geen wachttijd beschikbaar. De reden hiervoor is dat er onvoldoende metingen zijn om de wachttijd nauwkeurig te kunnen bepalen. De wachttijden worden gemeten in kalenderdagen (dus niet in werkdagen).
 Allergologie
 dagen
 Poliklinisch
 Algemeen
 Zwijndrecht
-56
+51
 Cardiologie
 dagen
 Poliklinisch
 Algemeen
 Dordwijk
-22
+26
 Sliedrecht
-23
+26
 Zwijndrecht
-22
+24
 Behandeling/opname
 Dotterbehandeling
 Dordwijk
@@ -52,18 +52,18 @@ dagen
 Poliklinisch
 Algemeen
 Dordwijk
-31
+30
 Sliedrecht
-42
+38
 Zwijndrecht
-37
+31
 Ridderkerk
-43
+36
 Spataderen (flebologie / endovasculaire procedure)
 Dordwijk
-86
+93
 Zwijndrecht
-95
+88
 Geriatrie
 dagen
 Poliklinisch
@@ -110,25 +110,25 @@ dagen
 Poliklinisch
 Algemeen
 Dordwijk
-23
+3
 Sliedrecht
-1
+2
 Zwijndrecht
-1
+2
 Claudicatio (vaatchirurgie, etalagebenen)
 Dordwijk
-5
+2
 Kleine verrichtingen
 Dordwijk
-29
+43
 Zwijndrecht
-29
+43
 Mammachirurgie-Breastclinic
 Dordwijk
-3
+4
 Proctologische ingreep
 Dordwijk
-52
+46
 Behandeling/opname
 Galblaasverwijdering
 Dordwijk
@@ -163,22 +163,22 @@ dagen
 Poliklinisch
 Algemeen
 Dordwijk
-38
+32
 Sliedrecht
-52
+38
 Zwijndrecht
-46
+41
 Diabetes mellitus
 Sliedrecht
-52
-Zwijndrecht
 38
+Zwijndrecht
+46
 Hematologie / Oncologie
 Dordwijk
-12
+20
 Nefrologie
 Dordwijk
-45
+31
 Zwijndrecht
 48
 Kindergeneeskunde
@@ -290,32 +290,32 @@ dagen
 Poliklinisch
 Algemeen
 Dordwijk
-246
+222
 Sliedrecht
-246
+222
 Zwijndrecht
 246
 Hoofdpijn bij kinderen
 Dordwijk
-33
+51
 Sliedrecht
-33
+51
 MS-centrum
 Dordwijk
-62
+27
 Sliedrecht
-62
+27
 Zwijndrecht
 62
 Neurologie bij kinderen
 Dordwijk
-33
+51
 Sliedrecht
-33
+51
 Onderzoek
 Carpaal tunnelsyndroom (diagnostisch onderzoek)
 Dordwijk
-90
+70
 Nucleaire Geneeskunde
 dagen
 Onderzoek
@@ -361,16 +361,16 @@ dagen
 Poliklinisch
 Algemeen
 Dordwijk
-7
+10
 Sliedrecht
-17
+9
 Zwijndrecht
-8
+9
 Kinderorthopedie
 Dordwijk
-30
+16
 Zwijndrecht
-17
+31
 Behandeling/opname
 Diagnostische en/of therapeutische kijkoperatie knie
 Dordwijk
@@ -397,7 +397,7 @@ dagen
 Poliklinisch
 Eerste consult pijnbehandeling
 Zwijndrecht
-49
+46
 Plastische chirurgie
 dagen
 Poliklinisch
@@ -422,10 +422,10 @@ dagen
 Poliklinisch
 Afspraak voor Intake
 Dordwijk
-11
+14
 Zwangerenpoli
 Dordwijk
-17
+24
 Radiologie
 dagen
 Onderzoek
@@ -433,18 +433,18 @@ CT-scan
 Dordwijk
 20
 Zwijndrecht
-18
+17
 Echografie
 Dordwijk
 54
 Zwijndrecht
-17
+12
 MRI knie
 Dordwijk
-23
+24
 MRI LWK
 Dordwijk
-19
+14
 Röntgenonderzoek
 Dordwijk
 1
@@ -455,10 +455,10 @@ dagen
 Poliklinisch
 Incontinentie bij kinderen
 Dordwijk
-50
+40
 Incontinentie bij vrouwen
 Dordwijk
-50
+40
 Reumatologie
 dagen
 Poliklinisch
@@ -484,20 +484,20 @@ dagen
 Poliklinisch
 Aandoeningen houdings- en bewegingsapparaat
 Dordwijk
-66
+67
 Inspanningsgerelateerde klachten
 Dordwijk
-52
+45
 Urologie
 dagen
 Poliklinisch
 Algemeen
 Dordwijk
-30
+42
 Sliedrecht
-30
+42
 Zwijndrecht
-30
+42
 Sterilisatie man
 Dordwijk
 120

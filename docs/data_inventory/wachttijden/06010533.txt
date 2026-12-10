@@ -1,12 +1,12 @@
 source: https://www.stjansdal.nl/toegangstijden
-fetched: 2026-12-07
+fetched: 2026-12-10
 
 Wachttijden | Ziekenhuis St Jansdal Belangrijke melding Sommige mensen kunnen niet inloggen met de DigiD app op hun Android-telefoon. U kunt daardoor ook problemen hebben met inloggen op MijnStJansdal. Bekijk wat u kunt doen op de website van DigiD .
 Sluiten
 Terug
 Laat de tekst voorlezen met ReadSpeaker webReader Lees voor
 Laat de tekst voorlezen met ReadSpeaker webReader Lees voor
-Toegangstijden per 2 december 2026 (week 49) in kalenderdagen
+Toegangstijden per 9 december 2026 (week 50) in kalenderdagen
 Ziekenhuis St Jansdal werkt met toegangs- en wachttijden.
 Deze tijden zijn een richtlijn en worden weergegeven in kalenderdagen. Aan de vermelde tijden kunnen geen rechten worden ontleend.
 De maximale toegangstijden die met zorgverzekeraars zijn afgesproken, worden Treeknormen genoemd.
@@ -42,63 +42,63 @@ Scroll naar afdelingen met de letter: Y
 Scroll naar afdelingen met de letter: Z
 Cardiologie
 Harderwijk
-Eerste afspraak: 23
+Eerste afspraak: 35
 Dronten
-Eerste afspraak: 59
+Eerste afspraak: 71
 Lelystad
-Eerste afspraak: 30
+Eerste afspraak: 31
 Chirurgie
 Harderwijk
-Eerste afspraak aandoeningen buikwand / lieskanaal / scrotum: 51
-Eerste afspraak buikchirurgie: 51
-Verwijsafpraak galsteenlijden: 38
-Eerste afspraak kleine verrichtingen: 51
-Verwijsafspraak liesbreuk: 51
-Combinatieafspraak spataderen: 35
-Eerste afspraak traumachirurgie: 8
+Eerste afspraak aandoeningen buikwand / lieskanaal / scrotum: 64
+Eerste afspraak buikchirurgie: 64
+Verwijsafpraak galsteenlijden: 43
+Eerste afspraak kleine verrichtingen: 38
+Verwijsafspraak liesbreuk: 64
+Combinatieafspraak spataderen: 28
+Eerste afspraak traumachirurgie: 7
 Verwijfafspraak verdenking huidkanker: 5
-Combinatieafspraak voetenpoli (multidisciplinair - WEC): 22
-Eerste afspraak wonden en infectie: 62
-Combinatieafspraak mammacentrum: 5
-Eerste afspraak vaatchirurgie: 18
-Eerste afspraak vaatchirurgie: 34
-Lelystad
-Eerste afspraak aandoeningen buikwand / lieskanaal / scrotum: 50
-Combinatieafspraak behandeling 'one stop' liesbreuk: 15
-Eerste afspraak buikchirurgie: 51
-Verwijsafpraak galsteenlijden: 41
-Eerste afspraak kleine verrichtingen: 51
-Verwijsafspraak liesbreuk: 38
-Combinatieafspraak spataderen: 43
-Eerste afspraak traumachirurgie: 8
-Verwijsafspraak verdenking huidkanker: 5
 Combinatieafspraak voetenpoli (multidisciplinair - WEC): 15
-Eerste afspraak wonden en infectie: 62
+Eerste afspraak wonden en infectie: 61
+Combinatieafspraak mammacentrum: 5
+Eerste afspraak vaatchirurgie: 28
+Eerste afspraak vaatchirurgie: 59
+Lelystad
+Eerste afspraak aandoeningen buikwand / lieskanaal / scrotum: 64
+Combinatieafspraak behandeling 'one stop' liesbreuk: 35
+Eerste afspraak buikchirurgie: 64
+Verwijsafpraak galsteenlijden: 38
+Eerste afspraak kleine verrichtingen: 38
+Verwijsafspraak liesbreuk: 28
+Combinatieafspraak spataderen: 36
+Eerste afspraak traumachirurgie: 7
+Verwijsafspraak verdenking huidkanker: 5
+Combinatieafspraak voetenpoli (multidisciplinair - WEC): 8
+Eerste afspraak wonden en infectie: 61
 Combinatieafspraak m ammacentrum: 5
-Eerste afspraak vaatchirurgie: 34
+Eerste afspraak vaatchirurgie: 29
 Dermatologie
 Harderwijk
-Eerste afspraak: 58
-Verdenking huidkanker: 58
+Eerste afspraak: 59
+Verdenking huidkanker: 59
 Lelystad
-Eerste afspraak: 71
-Verdenking huidkanker: 71
+Eerste afspraak: 70
+Verdenking huidkanker: 69
 Geriatrie
 Harderwijk
-Eerste afspraak: 14
-Combinatieafspraak geheugenpoli: 57
-Combinatieafspraak valpoli: 21
+Eerste afspraak: 28
+Combinatieafspraak geheugenpoli: 49
+Combinatieafspraak valpoli: 31
 Lelystad
-Eerste afspraak: 16
-Combinatieafspraak geheugenpoli: 90
-Combinatieafspraak valpoli: 15
+Eerste afspraak: 27
+Combinatieafspraak geheugenpoli: 83
+Combinatieafspraak valpoli: 8
 Gynaecologie
 Harderwijk
-Eerste afspraak: 49
+Eerste afspraak: 50
 Dronten
 Eerste afspraak: 43
 Lelystad
-Eerste afspraak: 49
+Eerste afspraak: 51
 Interne geneeskunde
 Harderwijk
 Endocriene aandoeningen - eerste afspraak: 160
@@ -124,21 +124,21 @@ Lelystad
 Eerste afspraak: 200
 Keel-, Neus- en Oorheelkunde (KNO)
 Harderwijk
-Eerst afspraak: 30
-Combinatieafspraak Tinnitus / gehoorsvermindering: 47
+Eerst afspraak: 31
+Combinatieafspraak Tinnitus / gehoorsvermindering: 44
 Dronten
 Eerst afspraak: 37
 Combinatieafspraak Tinnitus / gehoorsvermindering: 37
 Lelystad
-Eerst afspraak: 36
-Combinatieafspraak Tinnitus / gehoorsvermindering: 49
+Eerst afspraak: 42
+Combinatieafspraak Tinnitus / gehoorsvermindering: 42
 Longgeneeskunde
 Harderwijk
-Eerste afspraak: 7
+Eerste afspraak: 15
 Dronten
 Eerste afspraak: 59
 Lelystad
-Eerste afspraak:27
+Eerste afspraak: 28
 Mammacentrum
 Harderwijk
 Combinatieafspraak: 5
@@ -151,24 +151,24 @@ Lelystad
 Eerste afspraak: 21
 Mondziekten, Kaak- en Aangezichtschirurgie (MKA)
 Harderwijk
-Eerste afspraak: 17
+Eerste afspraak: 22
 Lelystad
-Eerste afspraak: 15
+Eerste afspraak: 16
 Neurologie
 Harderwijk
-Eerste afspraak: 50
-Combinatieafspraak Carpaal Tunnel Syndroom (CTS) of Ulnaropathie: 50
-Cominatieafspraak geheugenpoli: 57
-Combinatieafspraak Ischias met MRI (lumbosacraal radiculair syndroom met MRI): 22
+Eerste afspraak: 30
+Combinatieafspraak Carpaal Tunnel Syndroom (CTS) of Ulnaropathie: 11
+Cominatieafspraak geheugenpoli: 49
+Combinatieafspraak Ischias met MRI (lumbosacraal radiculair syndroom met MRI): 90
 TIA / lichte CVA: 0
 Combinatieafspraak stenose met MRI: 55
 Dronten
-Eerste afspraak: 50
+Eerste afspraak: 46
 Lelystad
-Eerste afspraak: 55
-Combinatieafspraak Carpaal Tunnel Syndroom (CTS) of Ulnaropathie: 55
-Cominatieafspraak geheugenpoli: 55
-Combinatieafspraak Ischias met MRI (lumbosacraal radiculair syndroom met MRI): 16
+Eerste afspraak: 58
+Combinatieafspraak Carpaal Tunnel Syndroom (CTS) of Ulnaropathie: 56
+Cominatieafspraak geheugenpoli: 11
+Combinatieafspraak Ischias met MRI (lumbosacraal radiculair syndroom met MRI): 21
 TIA / lichte CVA: 0
 Combinatieafspraak stenose met MRI: 55
 Niersteenkliniek
@@ -176,57 +176,57 @@ Harderwijk
 Binnen 1 week
 Oogheelkunde
 Harderwijk
-Eerste afspraak: 34
-Kinderen jonger dan 10 jaar: 80
+Eerste afspraak: 42
+Kinderen jonger dan 10 jaar: 83
 Lelystad
-Eerste afspraak: 16
+Eerste afspraak: 10
 Orthopedie
 Harderwijk
-Eerste afspraak: 2
+Eerste afspraak: 3
 Dronten
 Eerste afspraak: 10
 Lelystad
-Eerste afspraak: 14
+Eerste afspraak: 41
 Pijnbestrijding
 Harderwijk
-Eerste afspraak: 42
+Eerste afspraak: 43
 Lelystad
-Eerste afspraak: 49
+Eerste afspraak: 50
 Plastische chirurgie
 Harderwijk
-Eerste afspraak: 62
+Eerste afspraak: 68
 Lelystad
-Eerste afspraak: 62
+Eerste afspraak: 68
 Radiologie
 Harderwijk
-Echo abdomen: 20
+Echo abdomen: 22
 Mammografie (nieuw / nieuwe klachten): 3
 Dexa-meting: 23
-Echo schouder: 20
+Echo schouder: 22
 Lelystad
-Echo abdomen: 6
+Echo abdomen: 2
 Mammografie (nieuw / nieuwe klachten): 9
-Echo schouder: 17
+Echo schouder: 20
 Reumatologie
 Harderwijk
-Eerste afspraak: 116
+Eerste afspraak: 33
 Dronten
-Eerste afspraak: 116
+Eerste afspraak: 33
 Lelystad
-Eerste afspraak: 116
+Eerste afspraak: 33
 Revalidatiegeneeskunde
 Harderwijk
-Eerste afspraak: 8
+Eerste afspraak: 7
 Urologie
 Harderwijk
-Eerste afspraak: 90
+Eerste afspraak: 83
 Combinatieafspraak verhoogd PSA: 21
 Combinatieafspraak verdenking nierstenen: 21
 Dronten
-Eerste afspraak: 90
+Eerste afspraak: 83
 Combinatieafspraak verhoogd PSA: 21
 Lelystad
-Eerste afspraak: 90
+Eerste afspraak: 83
 Combinatieafspraak verhoogd PSA: 21
 Combinatieafspraak verdenking nierstenen: 21
 Wond Expertise Centrum (WEC)

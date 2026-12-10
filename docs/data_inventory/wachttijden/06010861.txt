@@ -1,5 +1,5 @@
 source: https://www.maasstadziekenhuis.nl/wachttijden/wachttijd-behandelingen
-fetched: 2026-12-07
+fetched: 2026-12-10
 
 Wachttijd behandelingen Maasstad Ziekenhuis
 Wachttijden
@@ -102,4 +102,4 @@ Vaatchirurgie (PAOD)
 4
 Volgens de richtlijnen van het Ministerie van Volksgezondheid, Welzijn en Sport wordt de wachttijd gepubliceerd in weken. De actuele wachttijd vindt u onder de kolom 'dagen'.
 Laatst gewijzigd: per 26 november 2026
-20261207.8
+20261210.3

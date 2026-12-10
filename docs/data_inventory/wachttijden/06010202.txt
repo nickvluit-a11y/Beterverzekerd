@@ -1,5 +1,5 @@
 source: https://www.nijsmellinghe.nl/zorg/wachttijden
-fetched: 2026-12-07
+fetched: 2026-12-10
 
 Wachttijden › Ziekenhuis Nij Smellinghe
 Spring naar inhoud
@@ -20,12 +20,12 @@ Bekijk de wachttijden hier
 Download de wachttijden
 pdf
 Wachttijden behandelingen (in kalenderdagen)
-408 kB
-WebsiteNS-Uploadbehandeling_20261124_nza.pdf Download
+409 kB
+WebsiteNS_behandeling_20261208_nza.pdf Download
 pdf
 Wachttijden polikliniek en diagnostiek (in kalenderdagen)
 420 kB
-WebsiteNS-Uploadpolidiagn_20261124_nza.pdf Download
+WebsiteNS_polidiagn_20261208_nza.pdf Download
 Spoedopname
 Wanneer uw huisarts bepaalt dat u met spoed naar Nij Smellinghe moet, regelt hij een afspraak zodat onze specialist u direct op het spreekuur kan zien.
 Moet u te lang wachten?
@@ -42,28 +42,34 @@ Deel deze pagina op Facebook
 Deel deze pagina op Linkedin
 Deel deze pagina via Whatsapp
 
-[linked document: https://www.nijsmellinghe.nl/zorg/wachttijden/$733/$17858/WebsiteNS-Uploadbehandeling_20261124_nza.pdf]
-Versie d.d. 24-11-2026*
+[linked document: https://www.nijsmellinghe.nl/zorg/wachttijden/$733/$17858/WebsiteNS_behandeling_20261208_nza.pdf]
+Versie d.d. 08-12-2026*
 Wachttijd (Dagen) Type wachttijd Specialisme Omschrijving
-98 Behandeling Chirurgie (heelkunde) (303) Operatieve behandeling navelbreuk (hernia umbilicalis) bij volwassenen (heelkunde)
-130 Behandeling Chirurgie (heelkunde) (303) Operatieve behandeling liesbreuk (hernia inguinalis/ hernia femoralis) (heelkunde)
-68 Behandeling Chirurgie (heelkunde) (303) Galblaasverwijdering (heelkunde)
-100 Behandeling Oogheelkunde (301) Initiële staaroperatie (oogheelkunde)
-34 Behandeling Orthopedie (305) / Neurochirurgie (308) Operatieve behandeling hernia nuclei pulposi/kanaalstenose (orthopedie, neurochirurgie)
-48 Behandeling Orthopedie (305) / Neurochirurgie (308) Spondylodese operatie aan de wervelkolom anders dan ihkv behandeling van hernia nuclei
-pulposi/kanaalstenose (orthopedie, neurochirurgie)
-76 Behandeling Orthopedie (305) Initiële totale heupvervanging (orthopedie)
-52 Behandeling Orthopedie (305) Diagnostische en/of therapeutische kijkoperatie knie (orthopedie)
-90 Behandeling Orthopedie (305) Initiële totale knie vervanging (orthopedie)
-55 Behandeling Orthopedie (305) / Chirurgie (heelkunde) (303)Operatieve behandeling meniscus en/of kniebanden (geen vers letsel, exclusief
-artroscopische behandeling) (heelkunde, orthopedie)
-25 Behandeling Urologie (306) Operatieve behandeling bij vergrote prostaat (urologie)
-15 Behandeling Cardiologie (320) Hartkatheterisatie (cardiologie)
-61 Behandeling Gynaecologie (307) Operatieve behandeling urine-incontinentie en/of verzakking bij vrouw (gynaecologie)
-56 Behandeling Dermatologie (310) / Chirurgie (heelkunde) Behandeling spataderen (endovasculaire procedure) (dermatologie, heelkunde)
-(303)
-54 Behandeling Dermatologie (310) Mohs chirurgie (dermatologie)
-29 Behandeling KNO (302) Tonsillectomie en/of adenotomie (kno)
-28 Behandeling KNO (302) Primaire operatieve behandeling van afwijkingen van neustussenschot (kno)
-32 Behandeling KNO (302) Plaatsen middenoorbeluchtingsbuisjes (kno)
+110 Behandeling Chirurgie (heelkunde) (303) Operatieve behandeling liesbreuk (hernia inguinalis/ hernia
+femoralis) (heelkunde)
+34 Behandeling Chirurgie (heelkunde) (303) Galblaasverwijdering (heelkunde)
+97 Behandeling Oogheelkunde (301) Initiële staaroperatie (oogheelkunde)
+33 Behandeling Orthopedie (305) / Neurochirurgie (308) Operatieve behandeling hernia nuclei pulposi/kanaalstenose
+(orthopedie, neurochirurgie)
+29 Behandeling Orthopedie (305) / Neurochirurgie (308) Spondylodese operatie aan de wervelkolom anders dan ihkv
+behandeling van hernia nuclei pulposi/kanaalstenose (orthopedie,
+neurochirurgie)
+72 Behandeling Orthopedie (305) Initiële totale heupvervanging (orthopedie)
+50 Behandeling Orthopedie (305) Diagnostische en/of therapeutische kijkoperatie knie (orthopedie)
+91 Behandeling Orthopedie (305) Initiële totale knie vervanging (orthopedie)
+52 Behandeling Orthopedie (305) / Chirurgie (heelkunde) Operatieve behandeling meniscus en/of kniebanden (geen vers
+(303) letsel, exclusief artroscopische behandeling) (heelkunde, orthopedie)
+21 Behandeling Plastische Chirurgie (304) Triggerfingerrelease (plastische chirurgie)
+150 Behandeling Plastische Chirurgie (304) Operatieve behandeling contractuur van Dupuytren (plastische
+chirurgie)
+42 Behandeling Urologie (306) / Chirurgie (heelkunde) (303) Sterilisatie man als zelfstandige verrichting (urologie, heelkunde)
+74 Behandeling Gynaecologie (307) Geïsoleerde/ op zichzelf staande baarmoederverwijdering
+(gynaecologie)
+75 Behandeling Gynaecologie (307) Operatieve behandeling urine-incontinentie en/of verzakking bij
+vrouw (gynaecologie)
+56 Behandeling Dermatologie (310) / Chirurgie (heelkunde) Behandeling spataderen (endovasculaire procedure) (dermatologie,
+(303) heelkunde)
+58 Behandeling Dermatologie (310) Mohs chirurgie (dermatologie)
+45 Behandeling KNO (302) Tonsillectomie en/of adenotomie (kno)
+37 Behandeling KNO (302) Plaatsen middenoorbeluchtingsbuisjes (kno)
 * De wachttijden worden eens per 2 weken bijgewerkt.
