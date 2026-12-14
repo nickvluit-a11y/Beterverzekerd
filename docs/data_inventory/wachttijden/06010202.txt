@@ -1,5 +1,5 @@
 source: https://www.nijsmellinghe.nl/zorg/wachttijden
-fetched: 2026-12-10
+fetched: 2026-12-14
 
 Wachttijden › Ziekenhuis Nij Smellinghe
 Spring naar inhoud

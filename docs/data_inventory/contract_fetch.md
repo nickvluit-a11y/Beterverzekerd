@@ -1,6 +1,6 @@
 # Contractpagina's ophalen
 
-Laatste run: 2026-12-10.
+Laatste run: 2026-12-14.
 
 | AGB | resultaat | URL |
 |---|---|---|
@@ -11,8 +11,6 @@ Laatste run: 2026-12-10.
 | 06010417 | fout: 404 Client Error: Not Found for url: https://www.dz.nl/patient/tarieven-en-vergoeding | https://www.dz.nl/patient/tarieven-en-vergoeding |
 | 06010533 | fout: not fetching https://stjansdal.nl/patienten-en-bezoekers/kosten-en-zorgverzekering/zorgverzekeringen: robots.txt unreach | https://stjansdal.nl/patienten-en-bezoekers/kosten-en-zorgverzekering/zorgverzekeringen |
 | 06010535 | fout: 403 Client Error: Forbidden for url: https://www.rijnstate.nl/praktische-informatie/zorgkosten-en-vergoedingen/contracte | https://www.rijnstate.nl/praktische-informatie/zorgkosten-en-vergoedingen/contracten-en-tarieven/ |
-| 06010862 | fout: not fetching https://www.hagaziekenhuis.nl/over-hagaziekenhuis/ook-goed-om-te-weten/de-kosten-van-een-ziekenhuisbezoek/z | https://www.hagaziekenhuis.nl/over-hagaziekenhuis/ook-goed-om-te-weten/de-kosten-van-een-ziekenhuisbezoek/zorgverzekering/zorgverzekering-2026/ |
-| 06010850 | fout: not fetching https://www.hagaziekenhuis.nl/over-hagaziekenhuis/ook-goed-om-te-weten/de-kosten-van-een-ziekenhuisbezoek/z | https://www.hagaziekenhuis.nl/over-hagaziekenhuis/ook-goed-om-te-weten/de-kosten-van-een-ziekenhuisbezoek/zorgverzekering/zorgverzekering-2026/ |
 | 06010107 | fout: 403 Client Error: Forbidden for url: https://www.martiniziekenhuis.nl/praktische-informatie/kosten-en-vergoedingen/contr | https://www.martiniziekenhuis.nl/praktische-informatie/kosten-en-vergoedingen/contracten-met-verzekeraars-2027/ |
 | 06020101 | fout: 403 Client Error: Forbidden for url: https://www.umcg.nl/-/kosten-zorg/contracten-zorgverzekeraars | https://www.umcg.nl/-/kosten-zorg/contracten-zorgverzekeraars |
 | 06010110 | fout: not fetching https://www.ommelanderziekenhuis.nl/een-behandeling/kosten-ziekenhuiszorg/welke-zorgverzekeraars-hebben-een | https://www.ommelanderziekenhuis.nl/een-behandeling/kosten-ziekenhuiszorg/welke-zorgverzekeraars-hebben-een-contract-met-ons-ziekenhuis |
@@ -40,6 +38,8 @@ Laatste run: 2026-12-10.
 | 06010753 | ok (html, 0 tabellen) | https://www.bovenij.nl/praktische-informatie/kosten-en-verzekering/zorgverzekering |
 | 06020801 | ok (html, 1 tabellen) | https://www.lumc.nl/patientenzorg/uw-bezoek/rondom-uw-bezoek/zorgverzekeringen |
 | 06010865 | ok (html, 3 tabellen) | https://www.alrijne.nl/naar-het-ziekenhuis/prijzen-en-zorgverzekering/ |
+| 06010862 | ok (html, 0 tabellen) | https://www.hagaziekenhuis.nl/over-hagaziekenhuis/ook-goed-om-te-weten/de-kosten-van-een-ziekenhuisbezoek/zorgverzekering/zorgverzekering-2026/ |
+| 06010850 | ok (html, 0 tabellen) | https://www.hagaziekenhuis.nl/over-hagaziekenhuis/ook-goed-om-te-weten/de-kosten-van-een-ziekenhuisbezoek/zorgverzekering/zorgverzekering-2026/ |
 | 06020806 | ok (html, 2 tabellen) | https://www.erasmusmc.nl/nl-nl/patientenzorg/overzicht-afspraken-erasmus-mc-en-zorgverzekeraars-2026 |
 | 06010866 | ok (html, 0 tabellen) | https://www.haaglandenmc.nl/nieuws/status-onderhandelingen-hmc-en-zorgverzekeraars/ |
 | 06010704 | ok (html, 1 tabellen) | https://www.ziekenhuisamstelland.nl/patienten-bezoekers/kosten-en-verzekering/ |

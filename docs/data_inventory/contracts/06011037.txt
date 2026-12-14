@@ -54,7 +54,7 @@ Link kopiëren
 Link gekopieerd!
 Delen via e-mail
 Delen via e-mail
-03 december 2026
+11 december 2026
 Contractering 2026
 Contracten zorgverzekeraars 2026
 Zorgverzekeraars maken uiterlijk 12 november 2026 hun premies, polisvoorwaarden en polisaanbod voor 2027 bekend. Daarbij informeren zij verzekerden ook over de zorgaanbieders waarmee zij voor 2027 een contract hebben afgesloten.
@@ -87,17 +87,22 @@ VGZ
 Contract
 Nog in onderhandeling
 Zilveren Kruis
-Nog in onderhandeling
+Contract*
 Nog in onderhandeling
 Zorg en Zekerheid
 Contract
 Contract
-Deze tabel geeft de stand van zaken weer op 27 oktober 2026. De status kan veranderen zodra nieuwe afspraken worden gemaakt.
+*Gelimiteerd omzetplafond – zie verder.
+Deze tabel geeft de stand van zaken weer op 11 december 2026. De status kan veranderen zodra nieuwe afspraken worden gemaakt.
 Medisch Specialistische Zorg (MSZ)
-Voor de medisch specialistische zorg heeft het ETZ voor 2027 een contract afgesloten met CZ, VGZ, DSW, Salland en Zorg en Zekerheid. Met de overige zorgverzekeraars lopen de onderhandelingen nog.
+Voor de medisch specialistische zorg heeft het ETZ voor 2027 een contract afgesloten met bijna alle zorgverzekeraars, enkel bij Menzis lopen de gesprekken nog.
 Heb je een zorgverzekering bij een zorgverzekeraar waarmee het ETZ een contract heeft afgesloten? Dan wordt zorg die onder het basispakket valt in beginsel vergoed volgens de voorwaarden van je polis. Houd er rekening mee dat het eigen risico van toepassing kan zijn. De precieze vergoeding is afhankelijk van je polisvoorwaarden en de zorg die je ontvangt.
+Aandachtspunt voor verzekerden van Zilveren Kruis
+Voor 2027 heeft het ETZ een nieuwe contractafspraak gesloten met Zilveren Kruis. In deze afspraak is opnieuw sprake van een gelimiteerd omzetplafond. Dit betekent dat er een financiële grens is afgesproken voor de hoeveelheid medisch specialistische zorg die het ETZ aan verzekerden van Zilveren Kruis kan leveren.
+Wanneer dit omzetplafond wordt bereikt, kan dit gevolgen hebben voor de instroom van nieuwe patiënten. Het kan dan voorkomen dat patiënten worden gevraagd hun ziekenhuisbezoek uit te stellen of worden doorverwezen naar een andere zorgaanbieder. Dit risico bestaat ook in 2027, zoals de situatie in 2026 heeft laten zien.
+De tijdelijke instroombeperking die in 2026 gold voor verzekerden van Zilveren Kruis is inmiddels opgeheven. U kunt als verzekerde van Zilveren Kruis weer regulier worden ingepland voor medisch specialistische zorg in 2027.
 Geestelijke Gezondheidszorg (GGZ)
-Het ETZ sluit met zorgverzekeraars aparte contracten voor de geestelijke gezondheidszorg (GGZ). Voor de geestelijke gezondheidszorg (GGZ) heeft het ETZ voor 2027 reeds een contract afgesloten met ASR, CZ, Menzis en Salland. GGZ-zorg kan zowel los van als in combinatie met medisch specialistische zorg (MSZ) geleverd worden. In het laatste geval zou – zolang het ETZ niet met alle zorgverzekeraars voor zowel de MSZ als de GGZ contracten heeft afgesloten – zich de situatie kunnen voordoen dat je MSZ-zorg wel vergoed krijgt en GGZ-zorg niet (of andersom). Bij vragen neem contact op met je zorgverzekeraar.
+Het ETZ sluit met zorgverzekeraars aparte contracten voor de geestelijke gezondheidszorg (GGZ). Voor de geestelijke gezondheidszorg (GGZ) heeft het ETZ voor 2027 ook met bijna alle zorgverzekeraars een contract, enkel met Zilveren Kruis en VGZ lopen de gesprekken nog. GGZ-zorg kan zowel los van als in combinatie met medisch specialistische zorg (MSZ) geleverd worden. In het laatste geval zou – zolang het ETZ niet met alle zorgverzekeraars voor zowel de MSZ als de GGZ contracten heeft afgesloten – zich de situatie kunnen voordoen dat je MSZ-zorg wel vergoed krijgt en GGZ-zorg niet (of andersom). Bij vragen neem contact op met je zorgverzekeraar.
 Welke labels vallen onder welke zorgverzekeraar?
 Zorgverzekeraars bieden hun verzekeringen soms aan onder verschillende merknamen of labels. Hieronder vind je een overzicht van de voornaamste labels die bij de genoemde zorgverzekeraars horen.
 Zorgverzekeraar
@@ -138,7 +143,7 @@ VGZ
 – United Consumers
 – ONVZ
 – VvAA
-Zilveren Kruis
+Zilveren Kruis*
 – FBTO
 – De Friesland
 – De christelijke zorgverzekeraar
@@ -147,6 +152,7 @@ Zilveren Kruis
 Zorg & Zekerheid
 – AZVZ
 – Zorg en Zekerheid
+*Gelimiteerd omzetplafond.
 Disclaimer
 Deze informatie is met de uiterste zorg samengesteld. Desondanks kan het ETZ niet instaan voor de juistheid en volledigheid van deze gegevens. Aan deze gegevens kunnen op geen wijze rechten ontleend worden. Neem contact op met je zorgverzekeraar voor de meest actuele informatie over de vergoeding van de zorg.
-Laatste update: 03-12-2026
+Laatste update: 11-12-2026

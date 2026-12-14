@@ -1,5 +1,5 @@
 source: https://www.radboudumc.nl/patientenzorg/uw-afspraak/meer-informatie/praktische-informatie/wachttijden
-fetched: 2026-12-10
+fetched: 2026-12-14
 
 Wachttijden en toegangstijden - Radboudumc
 Wachttijden - Radboudumc

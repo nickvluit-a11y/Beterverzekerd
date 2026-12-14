@@ -1,5 +1,5 @@
 source: https://www.tergooi.nl/goed-om-weten/wachttijden/
-fetched: 2026-12-10
+fetched: 2026-12-14
 
 Wachttijden in Tergooi MC - Tergooi MC
 Tergooi MC » feed

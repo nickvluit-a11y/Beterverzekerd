@@ -1,8 +1,11 @@
 source: https://www.viecuri.nl/naar-het-ziekenhuis/wachttijden/
-fetched: 2026-12-10
+fetched: 2026-12-14
 
 Wachttijden
 direct naar inhoud
+Landelijk onderhoud DigiD
+Door onderhoud bij DigiD kunt u op dit moment niet inloggen op het patiëntenportaal via www.mijnviecuri.nl . Inloggen met de HiX Patiënt app, als u die al geïnstalleerd heeft, lukt wel. Onderhoud bij DigiD Lees meer.
+Close
 Soms bent u eerder aan de beurt, bijvoorbeeld bij spoed, en soms iets later. Waarom iets langer duurt of juist sneller gaat, kan te maken hebben met uw medische situatie. Of omdat u door een bepaalde specialist geholpen moet of wilt worden. De planning van behandelingen gebeurt in goed overleg met medisch specialisten. Zij geven aan welke patiënten met de meeste urgentie ingepland moeten worden.
 Bekijkt u deze pagina op uw mobiel? Scroll naar rechts om de hele tabel te zien ->
 Specialisme

@@ -1,5 +1,5 @@
 source: https://www.frisiusmc.nl/patienten-en-bezoekers/naar-het-ziekenhuis/wachttijden
-fetched: 2026-12-10
+fetched: 2026-12-14
 
 Wachttijden › Frisius MC
 Spring naar inhoud
@@ -387,21 +387,33 @@ Wachttijden
 Orthopedie - Algemeen
 Frisius MC Heerenveen
 Wachttijd: 25 dagen 25 dagen
+Medisch Centrum Leeuwarden B.V.
+Wachttijd: 25 dagen 25 dagen
 Orthopedie - Heupklachten
 Frisius MC Heerenveen
 Wachttijd: 21 dagen 21 dagen
+Medisch Centrum Leeuwarden B.V.
+Wachttijd: 15 dagen 15 dagen
 Orthopedie - Knieklachten
 Frisius MC Heerenveen
+Wachttijd: 21 dagen 21 dagen
+Medisch Centrum Leeuwarden B.V.
 Wachttijd: 21 dagen 21 dagen
 Orthopedie - rugklachten
 Frisius MC Heerenveen
 Wachttijd: 21 dagen 21 dagen
+Medisch Centrum Leeuwarden B.V.
+Wachttijd: 15 dagen 15 dagen
 Orthopedie - Schouderklachten
 Frisius MC Heerenveen
+Wachttijd: 21 dagen 21 dagen
+Medisch Centrum Leeuwarden B.V.
 Wachttijd: 21 dagen 21 dagen
 Orthopedie - Voet en/of enkelklachten
 Frisius MC Heerenveen
 Wachttijd: 71 dagen 71 dagen
+Medisch Centrum Leeuwarden B.V.
+Wachttijd: 15 dagen 15 dagen
 Overige
 Polikliniekbezoek
 Wachttijden
@@ -423,6 +435,14 @@ Wachttijd: 208 dagen 208 dagen
 Triggerfingerrelease
 Medisch Centrum Leeuwarden B.V.
 Wachttijd: 54 dagen 54 dagen
+Polikliniekbezoek
+Wachttijden
+Plastische Chirurgie - Algemeen
+Medisch Centrum Leeuwarden B.V.
+Wachttijd: 45 dagen 45 dagen
+Plastische Chirurgie - Oncologie
+Medisch Centrum Leeuwarden B.V.
+Wachttijd: 45 dagen 45 dagen
 r
 Radiologie
 Diagnostiek
@@ -475,6 +495,8 @@ Wachttijden
 Reumatologie - Algemeen
 Frisius MC Heerenveen
 Wachttijd: 120 dagen 120 dagen
+Medisch Centrum Leeuwarden B.V.
+Wachttijd: 85 dagen 85 dagen
 u
 Urologie
 Behandeling
@@ -494,6 +516,8 @@ Polikliniekbezoek
 Wachttijden
 Urologie - algemeen
 Frisius MC Heerenveen
+Wachttijd: 60 dagen 60 dagen
+Medisch Centrum Leeuwarden B.V.
 Wachttijd: 60 dagen 60 dagen
 Deel deze pagina
 Deel deze pagina op Facebook

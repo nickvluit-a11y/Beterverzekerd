@@ -1,5 +1,5 @@
 source: https://www.amphia.nl/kwaliteit/wachttijden
-fetched: 2026-12-10
+fetched: 2026-12-14
 
 Wachttijden | Amphia ziekenhuis
 Oh nee, IE...
@@ -181,23 +181,23 @@ Hartcentrum
 Polikliniek
 Toegangstijd in dagen
 Spreekuur Cardiologie
-45
+52
 Hartlong poli
 60
 Atriumfibrilleren
-45
+52
 Cardio-vasculair risico/screening
-45
+52
 Extrasystolie/ventriculaire tachycardie
-45
+52
 Hartfalen
-45
+52
 Klepafwijking
-45
+52
 Pijn op de borst/angina pectoris
-45
+52
 Overige hartritmestoornissen
-45
+52
 Behandeling
 Wachttijd in dagen
 Ablatie (behandeling bij hartritmestoornissen)

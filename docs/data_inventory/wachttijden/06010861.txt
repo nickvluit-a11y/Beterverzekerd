@@ -1,5 +1,5 @@
 source: https://www.maasstadziekenhuis.nl/wachttijden/wachttijd-behandelingen
-fetched: 2026-12-10
+fetched: 2026-12-14
 
 Wachttijd behandelingen Maasstad Ziekenhuis
 Wachttijden

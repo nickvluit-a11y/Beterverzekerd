@@ -2,9 +2,9 @@
 
 ## cz_zorgvinder
 
-482 locaties in de zorgzoeker, 188 gekoppeld aan onze locaties, 134 organisaties met een status.
+480 locaties in de zorgzoeker, 189 gekoppeld aan onze locaties, 135 organisaties met een status.
 
-Status per organisatie: gecontracteerd 69, vergoed_als_contract 44, in_onderhandeling 21
+Status per organisatie: gecontracteerd 74, vergoed_als_contract 41, in_onderhandeling 20
 
 Niet gekoppeld (eerste 40):
 
@@ -22,7 +22,7 @@ Niet gekoppeld (eerste 40):
 - Sint Maartenskliniek Woerden, Polanerbaan 2, Woerden (gecontracteerd)
 - St. Antonius Ziekenhuis Locatie Woerden, Polanerbaan 2, Woerden (vergoed_als_contract)
 - St. Antonius Ziekenhuis, spatadercentrum Woerden, Polanerbaan 2, Woerden (vergoed_als_contract)
-- Barbara Polikliniek, Elisabethdreef 4, Culemborg (vergoed_als_contract)
+- Barbara Polikliniek, Elisabethdreef 4, Culemborg (gecontracteerd)
 - Diakonessenhuis, loc. Doorn, Bergweg 2, Doorn (vergoed_als_contract)
 - Meander Medisch Centrum Locatie Baarn, Baarnsche dijk 8, Baarn (gecontracteerd)
 - Stichting Tergooi (Blaricum), Rijksstraatweg 1, Blaricum (vergoed_als_contract)
@@ -51,9 +51,9 @@ Niet gekoppeld (eerste 40):
 
 ## vgz_zorgzoeker
 
-876 locaties in de zorgzoeker, 321 gekoppeld aan onze locaties, 170 organisaties met een status.
+875 locaties in de zorgzoeker, 321 gekoppeld aan onze locaties, 170 organisaties met een status.
 
-Status per organisatie: in_onderhandeling 119, gecontracteerd 51
+Status per organisatie: in_onderhandeling 112, gecontracteerd 58
 
 Niet gekoppeld (eerste 40):
 
@@ -102,7 +102,7 @@ Niet gekoppeld (eerste 40):
 
 1023 locaties in de zorgzoeker, 268 gekoppeld aan onze locaties, 167 organisaties met een status.
 
-Status per organisatie: in_onderhandeling 78, gecontracteerd 54, vergoed_als_contract 35
+Status per organisatie: in_onderhandeling 71, gecontracteerd 61, vergoed_als_contract 35
 
 Niet gekoppeld (eerste 40):
 

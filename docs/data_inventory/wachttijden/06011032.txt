@@ -1,5 +1,5 @@
 source: https://www.bernhoven.nl/wachttijden/
-fetched: 2026-12-10
+fetched: 2026-12-14
 
 Wachttijden - Bernhoven
 Skip to Content
@@ -131,7 +131,7 @@ Eerste bezoek poli kindergeneeskunde | polikliniekbezoek
 KNO-heelkunde
 Wachttijd
 Eerste bezoek poli KNO | polikliniekbezoek
-120 dagen (Uden) 120 dagen (Oss)
+7 dagen (Uden) 7 dagen (Oss)
 Buisjes plaatsen kind | operatie
 2 - 4 weken
 Verwijderen van de keelamandelen kind op OK | operatie

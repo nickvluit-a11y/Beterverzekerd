@@ -150,19 +150,19 @@ in onderhandeling
 CZ
 CZ
 contract
-in onderhandeling
+contract
 CZdirect
 contract
-in onderhandeling
+contract
 Just
 contract
-in onderhandeling
+contract
 Nationale-Nederlanden
 contract
-in onderhandeling
+contract
 OHRA
 contract
-in onderhandeling
+contract
 EUcare
 Aevitae
 contract
@@ -233,7 +233,7 @@ in onderhandeling
 Zorg en Zekerheid
 contract
 in onderhandeling
-Deze tabel wordt tweewekelijks bijgewerkt. Laatste update: 27 november 2026
+Deze tabel wordt tweewekelijks bijgewerkt. Laatste update: 11 december 2026
 Bijzondere Tandheelkunde
 Lijst Gecontracteerde zorgverzekeraars CBT 2016-2018 20180312.pdf Gecontracteerde zorgverzekeraars Bijzondere Tandheelkunde >
 Gecontracteerde zorgverzekeraars

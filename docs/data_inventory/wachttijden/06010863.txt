@@ -1,5 +1,5 @@
 source: https://www.spijkenissemc.nl/patienten/wachttijden/
-fetched: 2026-12-10
+fetched: 2026-12-14
 
 Wachttijden - Spijkenisse Medisch Centrum
 oEmbed (JSON) oEmbed (XML)
@@ -11,71 +11,71 @@ De wachttijden worden elke twee weken bijgewerkt, op dinsdag in de even weken. D
 Wachttijden polikliniek
 Hieronder vindt u de wachttijd voor een eerste afspraak op de polikliniek. De wachttijd kan verschillen per persoon en per reden van verwijzing. Als u de wachttijd te lang vindt, kunt u contact met ons opnemen of uw zorgverzekeraar vragen om wachtlijstbemiddeling.
 Cardiologie
-38 dagen
+36 dagen
 Chirurgie
-10 dagen
+7 dagen
 Dermatologie
 80 dagen
 Geriatrie
-11 dagen
+9 dagen
 Geriatrie Geheugenpoli
-11 dagen
+9 dagen
 Gynaecologie
-45 dagen
+38 dagen
 Interne Geneeskunde
-16 dagen
-Kaakchirurgie
 8 dagen
+Kaakchirurgie
+0 dagen
 Keel-, Neus-, Oorheelkunde
-33 dagen
+30 dagen
 Longgeneeskunde
-12 dagen
+16 dagen
 Maag-, Darm-, Leverziekten
 50 dagen
 Neurologie
-71 dagen
+66 dagen
 Neurologie Geheugenpoli
-32 dagen
+31 dagen
 Oncologie
 6 dagen
 Oogheelkunde
-30 dagen
+24 dagen
 Oogheelkunde CBR keuring
-32 dagen
+28 dagen
 Orthopedie
-12 dagen
+17 dagen
 Pijncentrum
 120 dagen
 Plastische Chirurgie
 10 dagen
 Traumachirurgie
-9 dagen
+1 dag
 Urologie
-57 dagen
+50 dagen
 Wachttijden diagnostiek
 Hieronder vindt u de wachttijd voor de meest voorkomende onderzoeken. De wachttijd hangt af van het soort onderzoek.
 Botdichtheidsmeting DEXA
-39 dagen
+36 dagen
 Colonscopie met sedatie
-40 dagen
+37 dagen
 CT- scan
-38 dagen
+32 dagen
 Echografie
-23 dagen
+22 dagen
 Gastroscopie
-17 dagen
+9 dagen
 Mammografie
-5 dagen
+2 dagen
 MRI hersenen
-52 dagen
+50 dagen
 MRI heup(en)/ onderste extremiteiten
-52 dagen
+51 dagen
 MRI nek
 50 dagen
 MRI rug
 50 dagen
 MRI schouder(s)/ bovenste extremiteiten
-52 dagen
+51 dagen
 Wachttijden behandelingen
 Hieronder vindt u de wachttijd voor de meest voorkomende operaties en behandelingen. De wachttijd start zodra uw arts heeft besloten dat u een operatie nodig heeft en loopt tot de dag van opname of operatie.
 Ingrepen op de operatiekamer

@@ -22,9 +22,9 @@ Aantal locaties met metingen per ingreep en verslagjaar:
 
 ## Contracten
 
-- zorgzoekers verzekeraars (directe hoofdbron): 548 organisatie-rijen, 764 locatie-rijen
+- zorgzoekers verzekeraars (directe hoofdbron): 549 organisatie-rijen, 765 locatie-rijen
 - ziekenhuizen in `hospitals.csv` met AGB die ook in Zorginzicht staat: 9/9 (100%)
-- contractkandidaten uit ziekenhuispagina's (alleen ter controle, niet live): 571
+- contractkandidaten uit ziekenhuispagina's (alleen ter controle, niet live): 561
 - handmatig gecontroleerde contracten (`contracts.csv`): 0
 
 ## Wachttijden (NZa)

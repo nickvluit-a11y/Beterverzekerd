@@ -1,5 +1,5 @@
 source: https://www.wza.nl/wachttijden/
-fetched: 2026-12-10
+fetched: 2026-12-14
 
 Wachttijden | Wilhelmina Ziekenhuis Assen
 Naar hoofdinhoud
