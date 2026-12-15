@@ -11,15 +11,8 @@ Zorg
 Over ons
 Service & Contact
 Inloggen
-Mijn zorgverzekering
-Mijn declaratieoverzicht
-Mijn vergoedingen
-Mijn eigen risico
-Mijn facturen
-Mijn postvak
-Mijn gegevens
-Declaratie indienen
 Inloggen
+Download de app
  Home   Zorg   Zorgverlener zoeken
 Terug
 Zoeken
@@ -36,22 +29,22 @@ Straal
 Toon meer
 Contractstatus
 Gecontracteerd
-(95)
+(122)
 In onderhandeling
-(252)
+(225)
 Niet gecontracteerd
-(305)
+(304)
 Behandelingen
 Alles
 (347)
 Allergologie
 (20)
 Cardiologie
-(77)
+(78)
 Chirurgie
-(114)
+(115)
 Dermatologie
-(139)
+(140)
 Toon meer
 Soort locatie
 Kliniek
@@ -114,7 +107,7 @@ Contract: vergoed
 Let op: hier is een omzetplafond
 
 8.9
-888 waarderingen
+947 waarderingen
 Meer informatie
 Diakonessenhuis, loc. Utrecht
 Bosboomstraat 1, 3582KE UTRECHT(1,9km)
@@ -135,7 +128,7 @@ Ziekenhuis
 Nog geen contract: een deel niet vergoed
 
 9.2
-337 waarderingen
+346 waarderingen
 Voor sommige zorg werken we met aangewezen medewerkers. Dat is bijvoorbeeld zo bij alternatieve zorg. Als het om aangewezen zorg gaat kun je bij de genoemde medewerkers terecht.
 Meer informatie
 Bergman Clinics- Huid & Vaten- Utrecht
@@ -146,7 +139,7 @@ Ziekenhuis
 Nog geen contract: een deel niet vergoed
 
 9.2
-337 waarderingen
+346 waarderingen
 Voor sommige zorg werken we met aangewezen medewerkers. Dat is bijvoorbeeld zo bij alternatieve zorg. Als het om aangewezen zorg gaat kun je bij de genoemde medewerkers terecht.
 Meer informatie
 Mauritskliniek, loc. Utrecht
@@ -204,7 +197,8 @@ Jan Cornelisz Maylaan 6, 3526GV UTRECHT(5,1km)
  020 312 1680
 Ziekenhuis
 
-Nog geen contract: een deel niet vergoed
+Contract: vergoed
+Let op: hier is een omzetplafond
 
 Er is tijdelijk geen informatie beschikbaar van ZorgkaartNederland
 Voor sommige zorg werken we met aangewezen medewerkers. Dat is bijvoorbeeld zo bij alternatieve zorg. Als het om aangewezen zorg gaat kun je bij de genoemde medewerkers terecht.
@@ -237,7 +231,7 @@ Ziekenhuis
 Nog geen contract: een deel niet vergoed
 
 8.9
-425 waarderingen
+431 waarderingen
 Meer informatie
 Gender Clinic, loc. Bosch en Duin
 Biltseweg 14, 3735ME BOSCH EN DUIN(6,5km)
@@ -316,10 +310,9 @@ Nog geen contract: een deel niet vergoed
 Er is tijdelijk geen informatie beschikbaar van ZorgkaartNederland
 Voor sommige zorg werken we met aangewezen medewerkers. Dat is bijvoorbeeld zo bij alternatieve zorg. Als het om aangewezen zorg gaat kun je bij de genoemde medewerkers terecht.
 Meer informatie
-Duurt het lang voordat je terecht kunt?
+Ben je op zoek naar een zorgverlener die past bij jouw situatie?
 
-
-Onze zorgadviseurs kijken graag met je mee of je ergens anders eerder terecht kunt. Dit kan bij ziekenhuiszorg vanaf een wachttijd van 4 weken of bij GGZ vanaf 13 weken.
+Onze zorgadviseurs helpen je graag. Geef in ons online formulier aan waar je naar op zoek bent. Dan nemen we binnen 3 werkdagen contact met je op.
 
 Neem contact op
 Footer

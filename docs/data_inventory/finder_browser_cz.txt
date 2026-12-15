@@ -77,10 +77,6 @@ Alle reviews
 
 6 of hoger
 
-Ga goed voorbereid het gesprek in
-
-Van huisarts- tot ziekenhuisbezoek. Stel de juiste vragen met het spiekbriefje. Kies je spiekbriefje
-
 Actieve filters:
 Met contract
 Met omzetplafond
@@ -97,7 +93,7 @@ Voorwaarden
 Een kaartfout rapporteren
 2026
 2027
-304 zorgverleners
+307 zorgverleners
 Sorteer op
 afstand
 
@@ -348,7 +344,7 @@ Elisabethdreef 4
 16,5 kilometer van je locatie
 Culemborg, Elisabethdreef 4
 
-(Nog) geen contract: wel vergoed
+Contract: vergoed
 
 Met omzetplafond
 

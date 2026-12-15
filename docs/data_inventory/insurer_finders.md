@@ -1,11 +1,11 @@
 # Zorgzoekers van verzekeraars (verkenning)
 
-Run: 2026-12-07. Alleen kijken, niets massaal ophalen.
+Run: 2026-12-15. Alleen kijken, niets massaal ophalen.
 
 ## CZ
 
 - URL: https://zorgvinder.cz.nl/resultaten/ziekenhuis/utrecht?afstand=10&jaar=2027
-- status: 200, eind-URL: https://zorgvinder.cz.nl/resultaten/ziekenhuis/utrecht?afstand=10&jaar=2027&naam=&patientervaring=0&sortering=2&vergoedbv=ja%2Cinclafsp, 230,846 tekens HTML
+- status: 200, eind-URL: https://zorgvinder.cz.nl/resultaten/ziekenhuis/utrecht?afstand=10&jaar=2027&naam=&patientervaring=0&sortering=2&vergoedbv=ja%2Cinclafsp, 231,645 tekens HTML
 - zichtbare tekst (begin): Ziekenhuis - Utrecht - Vind de beste zorg voor jou - CZ Ga naar de inhoud Ga naar het einde Menu Mijn CZ Zoeken Consument Zakelijk ZZP Zorgaanbieder Over CZ Mijn CZ Consument Zorgverzekering Alle verzekeringen Basisverzekeringen Aanvullende verzekeringen Tandartsverzekeringen Mijn verzekering Zorgverzekering kiezen Collectieve verzekering CZdirect verzekeringen Zorg in het buitenland Zorgverzekeri
 
 Mogelijke data-endpoints:
@@ -16,30 +16,31 @@ Mogelijke data-endpoints:
 
 Scripts:
 
-- /_next/static/chunks/09smm07pviqm9.js
+- /_next/static/chunks/09z7oov2owurf.js
 - /_next/static/chunks/0cz1d0mv5g_q7.js
-- /_next/static/chunks/0dkp8cq0_5aw8.js
-- /_next/static/chunks/0e1kuwed9dc0q.js
-- /_next/static/chunks/0gtnb6shki3ry.js
-- /_next/static/chunks/0wdoqj-7sqdry.js
-- /_next/static/chunks/1-6cc2tbyqbch.js
-- /_next/static/chunks/13qi4l3xnr5sp.js
-- /_next/static/chunks/1tx1w_vwiq0y6.js
-- /_next/static/chunks/1wdjju-7cbmxw.js
-- /_next/static/chunks/25c6ks4rb_7a-.js
-- /_next/static/chunks/2cfjzhe8t7xpn.js
-- /_next/static/chunks/2hoi73vy1wqpo.js
-- /_next/static/chunks/3c7ni1_5znvx4.js
-- /_next/static/chunks/3j9w61fuvk6_e.js
-- /_next/static/chunks/3n_-o1_enr9mb.js
-- /_next/static/chunks/3nh3ztb7u00wg.js
-- /_next/static/chunks/44wji8gt1afuj.js
-- /_next/static/chunks/turbopack-2c3mg3r-05n1w.js
+- /_next/static/chunks/0g2xs6ok55jzf.js
+- /_next/static/chunks/0jod4ysebbtip.js
+- /_next/static/chunks/0rmelkmau1anm.js
+- /_next/static/chunks/11x4rxpfndfy5.js
+- /_next/static/chunks/1gjo9z-yohvq9.js
+- /_next/static/chunks/232e59vxz1516.js
+- /_next/static/chunks/2dy8grfuklmdu.js
+- /_next/static/chunks/2gxraxs0eq74x.js
+- /_next/static/chunks/2qacwh9h2_06a.js
+- /_next/static/chunks/2vdclrb2wce5s.js
+- /_next/static/chunks/3-3syy2juw_uw.js
+- /_next/static/chunks/3aeh6lagv5vdf.js
+- /_next/static/chunks/3byqfliszhffs.js
+- /_next/static/chunks/3ipxiule2pdr6.js
+- /_next/static/chunks/3j5kpe_34f67u.js
+- /_next/static/chunks/3pc1204g65xkp.js
+- /_next/static/chunks/3wj-gfv9c1b3l.js
+- /_next/static/chunks/turbopack-077hmtqrhcoji.js
 
 ## VGZ
 
 - URL: https://www.vgz.nl/zorg-regelen/zorgzoeker
-- status: 200, eind-URL: https://www.vgz.nl/zorg-regelen/zorgzoeker, 195,025 tekens HTML
+- status: 200, eind-URL: https://www.vgz.nl/zorg-regelen/zorgzoeker, 195,027 tekens HTML
 - zichtbare tekst (begin): Zorgzoeker VGZ | Vind een zorgverlener bij jou in de buurt - VGZ Werkgevers Zorgaanbieders Bewindvoerders English Zorgverzekering Verzekerd bij VGZ Zorgverzekeringen Zorgverzekeringen Informatie over Alle zorgverzekeringen Basisverzekeringen Aanvullende verzekeringen Tandartsverzekeringen Collectieve verzekeringen Direct regelen Mijn zorgverzekering Zorgverzekering aanvragen Verzekering aanpassen 
 
 Mogelijke data-endpoints:
@@ -72,7 +73,7 @@ Scripts:
 - //1bkfbphn10.kameleoon.io/engine.js
 - //cdn.evgnet.com/beacon/vgzzorgverzekeraarnv/prod/scripts/evergage.min.js
 - //cdn.vgz.nl/sc/-/media/themes/websites/shared/scripts/element-creator.js
-- /ruxitagentjs_ICA15789NPRTUVXfqrux_10349261020121938.js
+- /ruxitagentjs_ICA15789NPRTUVXfqrux_10351261123132658.js
 - https://cdn.vgz.nl/chatbot-sc/20261123-1/browser/main.js
 - https://cdn.vgz.nl/chatbot-sc/20261123-1/browser/polyfills.js
 - https://cdn.vgz.nl/clf-orienteren-zoeken/main.js
@@ -86,7 +87,7 @@ Scripts:
 ## Zilveren Kruis
 
 - URL: https://www.zilverenkruis.nl/consumenten/zorgzoeker
-- status: 200, eind-URL: https://www.zilverenkruis.nl/consumenten/zorgzoeker, 375,424 tekens HTML
+- status: 200, eind-URL: https://www.zilverenkruis.nl/consumenten/zorgzoeker, 379,085 tekens HTML
 - zichtbare tekst (begin): Zorgzoeker - Zilveren Kruis Abroad accessibility Achmea additional-insurance Address home Aeroplane alert-questionmark Alternative Health app-store apple arrow-down arrow-left arrow-right arrow-up Avatar average Ballpoint icons/rich/96/basic-insurance bijeenkomst Binoculars blind bones brain Calculator calender care-use Chat chaticon-zoe Checklist cheering chevron-right circle-cross Icon clock Ico
 
 Mogelijke data-endpoints:
@@ -96,8 +97,8 @@ Mogelijke data-endpoints:
 Scripts:
 
 - /assets/common/js/jquery/dist/jquery-3.5.1.min.js?v=thqm4taNIbNUa1tBi_Dpww2
-- /assets/common/js/vue/main.js?v=tk2MFhDLD4ApmvAIk9R6rQ2
-- /assets/zilverenkruis/js/zilverenkruis.js?v=olIW_CKgVYYmptHEOhBGSA2
+- /assets/common/js/vue/main.js?v=LwlvlUkQb0WcFTtftoOJww2
+- /assets/zilverenkruis/js/zilverenkruis.js?v=jzFdwaEee0f609ZiPvNOjg2
 
 ## Menzis
 
