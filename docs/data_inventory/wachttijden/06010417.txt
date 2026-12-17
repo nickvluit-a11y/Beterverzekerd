@@ -1,5 +1,5 @@
 source: https://www.dz.nl/patient/wachttijden
-fetched: 2026-12-14
+fetched: 2026-12-17
 
 Wachttijden
 Laat de tekst voorlezen met ReadSpeaker webReader
@@ -26,7 +26,7 @@ Vindt u de wachttijd te lang? Neem dan contact op met uw zorgverzekeraar en vraa
 Ziekenhuischeck
 Op Ziekenhuischeck.nl kunt u informatie over ziekenhuizen bekijken en vergelijken. Bijvoorbeeld over wachttijden, kwaliteit en behandelresultaten.
 Deze pagina is op
-9 december 2026
+15 december 2026
 voor het laatst geactualiseerd.
 Borstcentrum
 Omschrijving
@@ -62,7 +62,7 @@ Wachttijd tot
 Omschrijving
 Dermatologie
 Wachttijd
-85 dagen
+82 dagen
 Type
 Polikliniek
 Wachttijd tot
@@ -70,7 +70,7 @@ Eerste afspraak
 Omschrijving
 Spataderen
 Wachttijd
-67 dagen
+55 dagen
 Type
 Behandeling
 Wachttijd tot
@@ -83,7 +83,7 @@ Wachttijd tot
 Omschrijving
 Geriatrie
 Wachttijd
-44 dagen
+33 dagen
 Type
 Polikliniek
 Wachttijd tot
@@ -162,7 +162,7 @@ Eerste behandeling
 Omschrijving
 Galblaas
 Wachttijd
-52 dagen
+68 dagen
 Type
 Behandeling
 Wachttijd tot
@@ -177,7 +177,7 @@ Eerste afspraak
 Omschrijving
 Heelkunde - vaatpoli
 Wachttijd
-38 dagen
+36 dagen
 Type
 Polikliniek
 Wachttijd tot
@@ -185,14 +185,14 @@ Eerste afspraak
 Omschrijving
 Liesbreuk
 Wachttijd
-60 dagen
+64 dagen
 Type
 Behandeling
 Wachttijd tot
 Omschrijving
 Spataderen
 Wachttijd
-62 dagen
+55 dagen
 Type
 Behandeling
 Wachttijd tot
@@ -205,7 +205,7 @@ Wachttijd tot
 Omschrijving
 Interne geneeskunde
 Wachttijd
-5 dagen
+11 dagen
 Type
 Polikliniek
 Wachttijd tot
@@ -226,7 +226,7 @@ Wachttijd tot
 Omschrijving
 KNO - Heelkunde
 Wachttijd
-10 dagen
+15 dagen
 Type
 Polikliniek
 Wachttijd tot
@@ -234,7 +234,7 @@ Eerste afspraak
 Omschrijving
 Neus- en/of keelamandelen
 Wachttijd
-22 dagen
+24 dagen
 Type
 Behandeling
 Wachttijd tot
@@ -249,7 +249,7 @@ Eerste behandeling
 Omschrijving
 Oorbuisjes
 Wachttijd
-16 dagen
+12 dagen
 Type
 Behandeling
 Wachttijd tot
@@ -274,7 +274,7 @@ Wachttijd tot
 Omschrijving
 Kindergeneeskunde
 Wachttijd
-43 dagen
+38 dagen
 Type
 Polikliniek
 Wachttijd tot
@@ -287,7 +287,7 @@ Wachttijd tot
 Omschrijving
 Longgeneeskunde
 Wachttijd
-37 dagen
+38 dagen
 Type
 Polikliniek
 Wachttijd tot
@@ -308,7 +308,7 @@ Wachttijd tot
 Omschrijving
 Coloscopie
 Wachttijd
-26 dagen
+45 dagen
 Type
 Onderzoek
 Wachttijd tot
@@ -316,7 +316,7 @@ Eerste onderzoek
 Omschrijving
 Gastroscopie
 Wachttijd
-30 dagen
+36 dagen
 Type
 Onderzoek
 Wachttijd tot
@@ -366,7 +366,7 @@ Wachttijd tot
 Omschrijving
 Neurologie
 Wachttijd
-81 dagen
+89 dagen
 Type
 Polikliniek
 Wachttijd tot
@@ -400,7 +400,7 @@ Wachttijd tot
 Omschrijving
 Een nieuwe knie
 Wachttijd
-104 dagen
+107 dagen
 Type
 Behandeling
 Wachttijd tot
@@ -408,7 +408,7 @@ De eerste behandeling
 Omschrijving
 Kijkoperatie van de knie
 Wachttijd
-85 dagen
+69 dagen
 Type
 Behandeling
 Wachttijd tot
@@ -437,7 +437,7 @@ Wachttijd tot
 Omschrijving
 Pijncentrum Oost-Nederland
 Wachttijd
-22 dagen
+25 dagen
 Type
 Polikliniek
 Wachttijd tot
@@ -458,7 +458,7 @@ Eerste behandeling
 Omschrijving
 Plastische chirurgie
 Wachttijd
-25 dagen
+23 dagen
 Type
 Polikliniek
 Wachttijd tot
@@ -478,7 +478,7 @@ Wachttijd tot
 Omschrijving
 CT-onderzoek
 Wachttijd
-44 dagen
+39 dagen
 Type
 Onderzoek
 Wachttijd tot
@@ -508,7 +508,7 @@ Eerste onderzoek
 Omschrijving
 MRI nek
 Wachttijd
-57 dagen
+58 dagen
 Type
 Onderzoek
 Wachttijd tot
@@ -530,7 +530,7 @@ Wachttijd tot
 Omschrijving
 Röntgen
 Wachttijd
-11 dagen
+4 dagen
 Type
 Onderzoek
 Wachttijd tot
@@ -556,7 +556,7 @@ Wachttijd tot
 Omschrijving
 Revalidatiecentrum
 Wachttijd
-44 dagen
+39 dagen
 Type
 Polikliniek
 Wachttijd tot
@@ -569,7 +569,7 @@ Wachttijd tot
 Omschrijving
 Sportgeneeskunde
 Wachttijd
-73 dagen
+59 dagen
 Type
 Polikliniek
 Wachttijd tot
@@ -577,7 +577,7 @@ Eerste afspraak
 Omschrijving
 Sportgeneeskunde
 Wachttijd
-60 dagen
+59 dagen
 Type
 Onderzoek
 Wachttijd tot
@@ -597,7 +597,7 @@ Wachttijd tot
 Omschrijving
 Prostaatoperatie
 Wachttijd
-60 dagen
+63 dagen
 Type
 Behandeling
 Wachttijd tot

@@ -1,5 +1,5 @@
 source: https://www.bernhoven.nl/wachttijden/
-fetched: 2026-12-14
+fetched: 2026-12-17
 
 Wachttijden - Bernhoven
 Skip to Content
@@ -178,9 +178,9 @@ Eerste bezoek poli neurochirurgie | polikliniekbezoek
 Behandeling beknelde zenuw (neurolyse), waaronder carpaletunnelsyndroom | behandeling
 28 dagen
 Rugoperatie | operatie
-4- 6 weken
-Polsoperatie | operatie
 4 - 6 weken
+Polsoperatie | operatie
+8-12 weken
 Operatie aan een hernia of vernauwing in de rug (kanaalstenose) | behandeling
 90 dagen
 Neurologie
@@ -205,9 +205,9 @@ Voet- en/of enkelklachten | polikliniekbezoek
 Heupklachten | polikliniekbezoek
 20 dagen
 Heupprothese | operatie
-12 - 26 weken
+8 - 24 weken
 Knieprothese | operatie
-14 - 26 weken
+14 - 28 weken
 Kijkoperatie van de knie | operatie
 4 - 6 weken
 Schouderoperatie | operatie

@@ -1,5 +1,5 @@
 source: https://flevoziekenhuis.nl/opname-bezoek/wachttijden
-fetched: 2026-12-14
+fetched: 2026-12-17
 
 Wachttijden - Flevoziekenhuis Almere
 Wachttijden

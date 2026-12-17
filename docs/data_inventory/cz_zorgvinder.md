@@ -1,6 +1,6 @@
 # Zorgvinder CZ (contracten 2027)
 
-Run: 2026-12-14.
+Run: 2026-12-17.
 
 Per plaats (25 km) de ziekenhuizen; de zoeker toont er 30 per lijst. Daarna elke kwaliteitslocatie die nog ontbreekt gericht op naam in haar eigen plaats.
 
@@ -67,8 +67,8 @@ Per plaats (25 km) de ziekenhuizen; de zoeker toont er 30 per lijst. Daarna elke
 | ziekenhuis | dokkum | 2 | 2 | 1  |
 | ziekenhuis | emmeloord | 4 | 4 | 1  |
 
-- tijdslimiet bereikt na 75 gevonden locaties; de rest volgt bij de volgende run
-- gericht op naam gezocht: 176 locaties, 75 met resultaat
-- uit een eerdere run bewaard (met hun eigen datum): 55 locaties
+- tijdslimiet bereikt na 30 gevonden locaties; de rest volgt bij de volgende run
+- gericht op naam gezocht: 124 locaties, 30 met resultaat
+- uit een eerdere run bewaard (met hun eigen datum): 138 locaties
 
-Totaal: 480 unieke locaties; status: gecontracteerd 208, vergoed_als_contract 169, in_onderhandeling 103.
+Totaal: 478 unieke locaties; status: gecontracteerd 221, vergoed_als_contract 158, in_onderhandeling 99.

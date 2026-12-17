@@ -1,5 +1,5 @@
 source: https://sjgweert.nl/home/patientenzorg/wachttijden-en-kosten
-fetched: 2026-12-14
+fetched: 2026-12-17
 
 Wachttijden en kosten | SJG Weert
 Overslaan en naar de inhoud gaan

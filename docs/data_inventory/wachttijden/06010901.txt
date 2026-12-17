@@ -1,5 +1,5 @@
 source: https://www.adrz.nl/opname-en-bezoek/wachttijden-adrz/
-fetched: 2026-12-14
+fetched: 2026-12-17
 
 Adrz - Wachttijden Adrz
 oEmbed (JSON)

@@ -1,5 +1,5 @@
 source: https://www.spijkenissemc.nl/patienten/wachttijden/
-fetched: 2026-12-14
+fetched: 2026-12-17
 
 Wachttijden - Spijkenisse Medisch Centrum
 oEmbed (JSON) oEmbed (XML)
@@ -23,9 +23,9 @@ Geriatrie Geheugenpoli
 Gynaecologie
 38 dagen
 Interne Geneeskunde
-8 dagen
+28 dagen
 Kaakchirurgie
-0 dagen
+23 dagen
 Keel-, Neus-, Oorheelkunde
 30 dagen
 Longgeneeskunde

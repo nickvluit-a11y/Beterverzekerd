@@ -1,5 +1,5 @@
 source: https://www.avl.nl/voorbereiding-afspraak/wachttijden/
-fetched: 2026-12-14
+fetched: 2026-12-17
 
 Wachttijden
 Zoeken
@@ -37,7 +37,6 @@ Naar het overzicht
 Treeknormen
 Zorgaanbieders en zorgverzekeraars hebben met elkaar afgesproken wat redelijke wachttijden zijn in de zorg. Deze redelijke wachttijden noemen we treeknormen. De treeknorm voor de wachttijd voor de toegang tot de polikliniek en diagnostiek is 4 weken, voor behandeling 7 weken. Soms kan een behandeling of operatie maar door enkele specialisten uitgevoerd worden en is er daardoor een langere wachttijd. Onze wachttijden zijn momenteel langer dan we zouden willen. Onze artsen houden nauwlettend in de gaten of een langere wachttijd, gezien de situatie en de conditie van u als de patiënt, verantwoord is. De wachttijd kan dan ook per patiënt verschillen als daar aanleiding voor is.
 Als u langer moet wachten dan de gestelde treeknormen kunt u dit bespreken met uw behandelend arts of kunt u contact opnemen met uw zorgverzekeraar en informeren naar de mogelijkheden voor zorgbemiddeling elders. De wachttijden binnen het Antoni van Leeuwenhoek zijn niet afhankelijk van waar u verzekerd bent.
-onload
 Deze website maakt gebruik van cookies
 Het Antoni van Leeuwenhoek plaatst functionele cookies en analytische cookies met zeer geringe of geen privacygevolgen, tenzij u toestemming geeft voor andere cookies (zoals hieronder weergegeven). Meer informatie kunt u vinden in onze cookieverklaring onderaan deze pagina.
 Functioneel en analytisch

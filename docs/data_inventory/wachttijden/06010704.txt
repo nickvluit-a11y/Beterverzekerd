@@ -1,5 +1,5 @@
 source: https://www.ziekenhuisamstelland.nl/patienten-bezoekers/wachttijden/
-fetched: 2026-12-14
+fetched: 2026-12-17
 
 Wachttijden - Ziekenhuis Amstelland
 Patiënten & bezoekers
@@ -99,10 +99,10 @@ Proctologie (chirurgische behandeling rond de anus) op ok
 Verwijdering deel dikke darm
 35 dagen
 Liesbreukoperatie
-1 dag
+4 dagen
 21 dagen
 (Vaat)chirurgische beh. Spataderen
-29 dagen
+17 dagen
 21 dagen
 Navelbreuk volwassenen
 21 dagen
@@ -181,7 +181,7 @@ Neurochirurgie
 –
 30 dagen
 Orthopedie
-13 dagen
+2 dagen
 –
 Nieuwe heup
 28 dagen
@@ -203,8 +203,8 @@ Pijnbestrijding/Anesthesiologie
 18 dagen
 –
 Urologie
-13 dagen
-34 dagen
+15 dagen
+15 dagen
 Blaasgezwel/-tumor
 27 dagen
 Prostaatoperatie bij vergrote prostaat

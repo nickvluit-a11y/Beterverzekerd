@@ -1,5 +1,5 @@
 source: https://www.jeroenboschziekenhuis.nl/afdelingen/orthopedie/wachttijden-orthopedie
-fetched: 2026-12-14
+fetched: 2026-12-17
 
 Wachttijden Orthopedie | Jeroen Bosch Ziekenhuis
 Overslaan en naar de inhoud gaan
@@ -32,29 +32,29 @@ Wachttijd in dagen
 Kind
 87
 Klachten aan de elleboog
-52
+49
 Klachten aan de heup
 44
 Klachten aan de knie
-37
+30
 Klachten aan de pols en/of hand
-50
+44
 Klachten aan de rug
-55
+48
 Klachten aan de schouder
-37
+30
 Klachten aan de voet en/of enkel
-49
+44
 Behandeling
 Wachttijd in dagen
 Heupvervanging
-130
+171
 Kijkoperatie van de knie
-73
+62
 Knievervanging
 214
-Bijgewerkt op: 10 december 2026
+Bijgewerkt op: 15 december 2026
 Snel naar:
 Het overzicht van alle wachttijden
 Afdeling Orthopedie
-Laatste revisie: 11 december 2026 - 13:44
+Laatste revisie: 15 december 2026 - 16:05

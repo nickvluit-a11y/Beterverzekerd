@@ -1,6 +1,6 @@
 # Controle premies 2027 op de eigen site van de verzekeraar
 
-Run: 2026-12-14. 33 van 40 polissen bevestigd.
+Run: 2026-12-17. 33 van 40 polissen bevestigd.
 
 | label | polis | premie | bevestigd op |
 |---|---|---|---|
@@ -34,7 +34,7 @@ Run: 2026-12-14. 33 van 40 polissen bevestigd.
 | Univé | Univé Zorg Uitgebreid | 189.7 | https://www.unive.nl/actueel/cooperatie-unive-maakt-zorgpremies-2027-bekend |
 | CZ | Zorgbewustpolis | 176.25 | https://www.cz.nl/en/zorgverzekering |
 | CZ | Zorg-op-maatpolis | 177.25 | https://www.cz.nl/en/zorgverzekering |
-| CZ | Zorgvariatiepolis | 202.5 | https://www.cz.nl/en/zorgverzekering |
+| CZ | Zorgvariatiepolis | 202.5 | https://www.cz.nl/en/zorgverzekering/zorgpremie |
 | OHRA | OHRA Zorgverzekering (basis) | 177.35 | https://www.ohra.nl/zorgverzekering/premie |
 | Nationale-Nederlanden | Zorg Voordelig | 164.45 | https://www.nn.nl/Particulier/Zorgverzekering.htm |
 | Nationale-Nederlanden | Zorg Vrij | 178.85 | https://www.nn.nl/Particulier/Zorgverzekering.htm |

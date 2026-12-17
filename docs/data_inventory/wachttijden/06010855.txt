@@ -1,5 +1,5 @@
 source: https://www.ghz.nl/wachttijden/
-fetched: 2026-12-14
+fetched: 2026-12-17
 
 Wachttijden - Het Groene Hart Ziekenhuis
 Zorgaanbieders zoals de apotheek of huisartsenpost, hebben soms uw medische gegevens nodig van het ziekenhuis. Heeft u hier al toestemming voor gegeven?

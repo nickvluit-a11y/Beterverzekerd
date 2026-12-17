@@ -1,5 +1,5 @@
 source: https://www.slingeland.nl/wachttijden
-fetched: 2026-12-14
+fetched: 2026-12-17
 
 Wachttijden - Slingeland Ziekenhuis
 Zoeken

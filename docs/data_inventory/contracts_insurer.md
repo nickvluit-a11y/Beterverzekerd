@@ -2,9 +2,9 @@
 
 ## cz_zorgvinder
 
-480 locaties in de zorgzoeker, 189 gekoppeld aan onze locaties, 135 organisaties met een status.
+478 locaties in de zorgzoeker, 189 gekoppeld aan onze locaties, 135 organisaties met een status.
 
-Status per organisatie: gecontracteerd 74, vergoed_als_contract 41, in_onderhandeling 20
+Status per organisatie: gecontracteerd 79, vergoed_als_contract 39, in_onderhandeling 17
 
 Niet gekoppeld (eerste 40):
 
@@ -53,56 +53,56 @@ Niet gekoppeld (eerste 40):
 
 875 locaties in de zorgzoeker, 321 gekoppeld aan onze locaties, 170 organisaties met een status.
 
-Status per organisatie: in_onderhandeling 112, gecontracteerd 58
+Status per organisatie: vergoed_als_contract 81, gecontracteerd 65, in_onderhandeling 24
 
 Niet gekoppeld (eerste 40):
 
-- UMC Utrecht, loc. Wilhelmina Kinderziekenhuis (WKZ), Lundlaan 6, Utrecht (in_onderhandeling)
+- UMC Utrecht, loc. Wilhelmina Kinderziekenhuis (WKZ), Lundlaan 6, Utrecht (vergoed_als_contract)
 - Prinses Maxima Centrum voor Kinderoncologie, Heidelberglaan 25, Utrecht (gecontracteerd)
 - Revalidatie-Centrum De Hoogstraat, Rembrandtkade 10, Utrecht (in_onderhandeling)
 - Cardiologie Centrum, loc. Utrecht, Herculesplein 379, Utrecht (gecontracteerd)
 - Stichting ZIZ, Utrecht, Smakkelaarshoek 18, Utrecht (gecontracteerd)
-- Stg ZBC Eyescan loc. Utrecht, Koningin Wilhelminalaan 5, Utrecht (in_onderhandeling)
-- St. Antonius Ziekenhuis, loc. polikliniek Utrecht Overvecht, Neckardreef 6, Utrecht (in_onderhandeling)
+- Stg ZBC Eyescan loc. Utrecht, Koningin Wilhelminalaan 5, Utrecht (vergoed_als_contract)
+- St. Antonius Ziekenhuis, loc. polikliniek Utrecht Overvecht, Neckardreef 6, Utrecht (vergoed_als_contract)
 - TopzorgGroep Utrecht, Jan Cornelisz Maylaan 6, Utrecht (gecontracteerd)
 - Medical Park (Proctos Kliniek), loc. Bosch en Duin, Biltseweg 14, Bosch En Duin (in_onderhandeling)
-- St. Antonius Ziekenhuis, loc. polikliniek Houten, Hofspoor 2, Houten (in_onderhandeling)
-- Diak Clinic, Jagersingel 1, Zeist (in_onderhandeling)
-- Diakonessenhuis, loc. Zeist, Jagersingel 1, Zeist (in_onderhandeling)
-- Liesbreukcentrum Nederland, Jagersingel 1, Zeist (in_onderhandeling)
+- St. Antonius Ziekenhuis, loc. polikliniek Houten, Hofspoor 2, Houten (vergoed_als_contract)
+- Diak Clinic, Jagersingel 1, Zeist (vergoed_als_contract)
+- Diakonessenhuis, loc. Zeist, Jagersingel 1, Zeist (vergoed_als_contract)
+- Liesbreukcentrum Nederland, Jagersingel 1, Zeist (vergoed_als_contract)
 - Ceulen Klinieken, loc. Utrecht, Grauwaartsingel 476, Utrecht (gecontracteerd)
 - Het Expertisecentrum - Dr. Brinkmann Kliniek, loc. Nieuwegein, Edisonbaan 22, Nieuwegein (gecontracteerd)
-- St. Antonius Ziekenhuis, loc. Utrecht, Soestwetering 1, Utrecht (in_onderhandeling)
-- Nederlands Astmacentrum Davos, Transferteam, Professor Bronkhorstlaan 10, Bilthoven (in_onderhandeling)
-- UMC Utrecht, loc. Alexander Monro Ziekenhuis, Professor Bronkhorstlaan 10, Bilthoven (in_onderhandeling)
-- Bergman Clinics, loc. Bilthoven, Professor Bronkhorstlaan 10, Bilthoven (in_onderhandeling)
+- St. Antonius Ziekenhuis, loc. Utrecht, Soestwetering 1, Utrecht (vergoed_als_contract)
+- Nederlands Astmacentrum Davos, Transferteam, Professor Bronkhorstlaan 10, Bilthoven (gecontracteerd)
+- UMC Utrecht, loc. Alexander Monro Ziekenhuis, Professor Bronkhorstlaan 10, Bilthoven (vergoed_als_contract)
+- Bergman Clinics, loc. Bilthoven, Professor Bronkhorstlaan 10, Bilthoven (vergoed_als_contract)
 - Proctos Kliniek, loc. Bilthoven, Professor Bronkhorstlaan 10, Bilthoven (in_onderhandeling)
 - Nederlandse Obesitas Kliniek, loc. Nieuwegein, Zoomstede 17, Nieuwegein (gecontracteerd)
 - TopzorgGroep Nieuwegein, Lierseschans 10, Nieuwegein (gecontracteerd)
-- St. Antonius Ziekenhuis, spatadercentrum De Meern, Van Lawick van Pabstlaan 12, De Meern (in_onderhandeling)
+- St. Antonius Ziekenhuis, spatadercentrum De Meern, Van Lawick van Pabstlaan 12, De Meern (vergoed_als_contract)
 - Instituut voor Hyperbare Geneeskunde, loc. Utrecht, Nijverheidsweg 17, Maarssen (in_onderhandeling)
 - MKA Kliniek, loc. Utrecht, Nieuwe Vaart 1, Vleuten (in_onderhandeling)
 - Militair Revalidatiecentrum Aardenburg, Korte Molenweg 3, Doorn (gecontracteerd)
-- Diakonessenhuis, loc. Doorn, Bergweg 2, Doorn (in_onderhandeling)
-- Velthuis kliniek, loc. Hilversum, Marathon 6, Hilversum (in_onderhandeling)
-- Xpert Clinics | Oogzorg, loc. Hilversum, Marathon 2, Hilversum (in_onderhandeling)
-- Ziekenhuis Rivierenland, loc. Barbara polikliniek, Elisabethdreef 4, Culemborg (in_onderhandeling)
+- Diakonessenhuis, loc. Doorn, Bergweg 2, Doorn (vergoed_als_contract)
+- Velthuis kliniek, loc. Hilversum, Marathon 6, Hilversum (vergoed_als_contract)
+- Xpert Clinics | Oogzorg, loc. Hilversum, Marathon 2, Hilversum (vergoed_als_contract)
+- Ziekenhuis Rivierenland, loc. Barbara polikliniek, Elisabethdreef 4, Culemborg (vergoed_als_contract)
 - Andros Blaascentrum (onderdeel van Xpert Clinics), loc. Baarn, Hermesweg 15, Baarn (in_onderhandeling)
 - Andros Clinics (onderdeel van Xpert Clinics), loc. Baarn, Hermesweg 15, Baarn (in_onderhandeling)
 - Eurocept Clinics, loc. Amersfoort, Maatweg 3, Amersfoort (in_onderhandeling)
-- Meander Medisch Centrum, loc. Baarn, Baarnsche Dijk 8, Baarn (in_onderhandeling)
-- Daan Theeuwes Centrum, Polanerbaan 3, Woerden (in_onderhandeling)
+- Meander Medisch Centrum, loc. Baarn, Baarnsche Dijk 8, Baarn (vergoed_als_contract)
+- Daan Theeuwes Centrum, Polanerbaan 3, Woerden (gecontracteerd)
 - Sint Maartenskliniek, loc. Woerden, Polanerbaan 2, Woerden (gecontracteerd)
-- St. Antonius Ziekenhuis, loc. spatadercentrum Woerden, Polanerbaan 2, Woerden (in_onderhandeling)
-- St. Antonius Ziekenhuis, loc. Woerden, Polanerbaan 2, Woerden (in_onderhandeling)
-- Meander Medisch Centrum, loc. Leusden, De Mulderij 2, Leusden (in_onderhandeling)
-- Xpert Clinics, loc. Amersfoort, De Brand 20, Amersfoort (in_onderhandeling)
+- St. Antonius Ziekenhuis, loc. spatadercentrum Woerden, Polanerbaan 2, Woerden (vergoed_als_contract)
+- St. Antonius Ziekenhuis, loc. Woerden, Polanerbaan 2, Woerden (vergoed_als_contract)
+- Meander Medisch Centrum, loc. Leusden, De Mulderij 2, Leusden (vergoed_als_contract)
+- Xpert Clinics, loc. Amersfoort, De Brand 20, Amersfoort (vergoed_als_contract)
 
 ## menzis_zorgvinder
 
 1023 locaties in de zorgzoeker, 268 gekoppeld aan onze locaties, 167 organisaties met een status.
 
-Status per organisatie: in_onderhandeling 71, gecontracteerd 61, vergoed_als_contract 35
+Status per organisatie: in_onderhandeling 69, gecontracteerd 64, vergoed_als_contract 34
 
 Niet gekoppeld (eerste 40):
 
@@ -125,11 +125,10 @@ Niet gekoppeld (eerste 40):
 - St. Antonius Ziekenhuis, loc. polikliniek Houten, Hofspoor 2, Houten (in_onderhandeling)
 - STICHTING PENTO, Burgemeester Verderlaan 15, Utrecht (vergoed_als_contract)
 - Bergman Clinics, loc. Bilthoven, Professor Bronkhorstlaan 10, Bilthoven (in_onderhandeling)
-- Nederlands Astmacentrum Davos, Transferteam, Professor Bronkhorstlaan 10, Bilthoven (in_onderhandeling)
 - Proctos Kliniek, loc. Bilthoven, Professor Bronkhorstlaan 10, Bilthoven (in_onderhandeling)
 - Ceulen Klinieken, loc. Utrecht, Grauwaartsingel 476, Utrecht (gecontracteerd)
 - Het Expertisecentrum - Chirurgisch Expertisecentrum, loc. Nieuwegein, Edisonbaan 22, Nieuwegein (in_onderhandeling)
-- Het Expertisecentrum - Dr. Brinkmann Kliniek, loc. Nieuwegein, Edisonbaan 22, Nieuwegein (in_onderhandeling)
+- Het Expertisecentrum - Dr. Brinkmann Kliniek, loc. Nieuwegein, Edisonbaan 22, Nieuwegein (gecontracteerd)
 - St. Antonius Ziekenhuis, loc. Utrecht, Soestwetering 1, Utrecht (in_onderhandeling)
 - Nederlandse Obesitas Kliniek, loc. Nieuwegein, Zoomstede 17, Nieuwegein (in_onderhandeling)
 - PoliDirect, loc. Nieuwegein, Weverstedehof 6, Nieuwegein (in_onderhandeling)
@@ -146,6 +145,7 @@ Niet gekoppeld (eerste 40):
 - Specialistisch Behandelcentrum Zandheuvelweg (SBZ), Nieuwenoordlaan 12, Baarn (gecontracteerd)
 - Eurocept Clinics, loc. Amersfoort, Maatweg 3, Amersfoort (in_onderhandeling)
 - Andros Blaascentrum (onderdeel van Xpert Clinics), loc. Baarn, Hermesweg 15, Baarn (in_onderhandeling)
+- Andros Clinics (onderdeel van Xpert Clinics), loc. Baarn, Hermesweg 15, Baarn (in_onderhandeling)
 
 ## zk_zorgzoeker
 

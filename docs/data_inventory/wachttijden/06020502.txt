@@ -1,8 +1,8 @@
 source: https://www.radboudumc.nl/patientenzorg/uw-afspraak/meer-informatie/praktische-informatie/wachttijden
-fetched: 2026-12-14
+fetched: 2026-12-17
 
 Wachttijden en toegangstijden - Radboudumc
-Wachttijden - Radboudumc
+Wachttijden en toegangstijden - Radboudumc
 Radboudumc logo
 Patiëntenzorg
 Uw afspraak
@@ -11,12 +11,11 @@ Wachttijden en toegangstijden
 Over wachttijden en toegangstijden
 U hebt van uw huisarts of behandelend specialist een verwijzing gekregen voor een afspraak, onderzoek of behandeling in het Radboudumc. Het duurt vaak even voordat u terecht kunt. Het Radboudumc informeert u graag over de actuele wachttijden.
 lees meer
-Over wachttijden en toegangstijden - Radboudumc
+Over wachttijden en toegangstijden
 print pagina
 deel pagina
 Sluiten
-Deze pagina voorlezen
-Voorlezen
+Deze pagina voorlezen Voorlezen
 Over wachttijden en toegangstijden
 U hebt van uw huisarts of behandelend specialist een verwijzing gekregen voor een afspraak, onderzoek of behandeling in het Radboudumc. Het duurt vaak even voordat u terecht kunt. Het Radboudumc informeert u graag over de actuele wachttijden.
 Het Radboudumc wil graag kwalitatieve, innovatieve, betaalbare en toegankelijke zorg leveren. Het Radboudumc is een universitair medisch centrum waar zeer specialistische zorg geboden wordt. Hierdoor zijn de wachttijden voor de behandeling van eenvoudige en veelvoorkomende aandoeningen, dit noemen we basiszorg, vaak langer dan in algemene ziekenhuizen in de omgeving. Bij spoedgevallen gelden de wachttijden niet. Heeft u direct zorg nodig, dan wordt u meteen geholpen.
@@ -32,12 +31,11 @@ Wanneer u de wachttijd te lang vindt, kunt u altijd contact met ons opnemen, of 
 Wat zijn wachttijden?
 Bij elk ziekenhuis gelden wachttijden, maar deze verschillen per ziekenhuis. Alle ziekenhuizen gebruiken dezelfde definities. Zo kunnen patiënten de wachttijden in verschillende ziekenhuizen vergelijken.
 lees meer
-Wat zijn wachttijden? - Radboudumc
+Wat zijn wachttijden?
 print pagina
 deel pagina
 Sluiten
-Deze pagina voorlezen
-Voorlezen
+Deze pagina voorlezen Voorlezen
 Wat zijn wachttijden?
 Bij elk ziekenhuis gelden wachttijden, maar deze verschillen per ziekenhuis. Alle ziekenhuizen gebruiken dezelfde definities. Zo kunnen patiënten de wachttijden in de verschillende ziekenhuizen goed met elkaar vergelijken.
 Toegangstijd polikliniek
@@ -54,12 +52,11 @@ naar pagina
 Wachttijden behandelingen
 Naast de toegangstijden voor de polikliniek publiceren we ook de wachttijden voor de behandelingen, deze kunt u per specialisme terugvinden.
 lees meer
-Wachttijden behandelingen - Radboudumc
+Wachttijden behandelingen
 print pagina
 deel pagina
 Sluiten
-Deze pagina voorlezen
-Voorlezen
+Deze pagina voorlezen Voorlezen
 Wachttijden behandelingen
 Wij publiceren de doorlooptijd van de wachttijden. Met de doorlooptijd van de wachttijd wordt de tijd tussen de start van het zorgtraject en het moment van de ingreep bedoeld. Hiervoor worden data uit het ziekenhuissysteem opgehaald. De mediaan van de wachttijden wordt weergegeven in dagen.
 Over de wachttijden
@@ -115,12 +112,11 @@ Triggerfingerrelease (plastische chirurgie)
 Wachttijden diagnostiek
 Naast de toegangstijden voor de polikliniek publiceren we ook de wachttijden voor bepaalde diagnostische verrichtingen.
 lees meer
-Wachttijden diagnostiek - Radboudumc
+Wachttijden diagnostiek
 print pagina
 deel pagina
 Sluiten
-Deze pagina voorlezen
-Voorlezen
+Deze pagina voorlezen Voorlezen
 Wachttijden diagnostiek
 De gepubliceerde wachttijden zijn altijd een indicatie. Afhankelijk van het specifieke onderzoek dat uw behandelend arts heeft aangevraagd kan de wachttijd langer of korter zijn. De wachttijd is ook afhankelijk van uw specifieke medische situatie. Op grond van uw verwijzing en uw situatie bepaalt de specialist hoe snel u gezien zult worden. Hebt u direct zorg nodig, dan wordt u meteen geholpen.
 7 december 2026
@@ -152,10 +148,7 @@ Botdichtheidsmeting DEXA meting
 Baarmoederhalsafwijkingen uitstrijkje
 14
 Persoonlijk account
-
-
-radboud.myaccount.close
-Vorige pagina
-Het menu Sluiten
-Open het Menu
-Open mijn Radboud
+ga terug naar vorige stap
+het menu
+sluit
+open
