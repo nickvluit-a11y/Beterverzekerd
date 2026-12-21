@@ -1,5 +1,5 @@
 source: https://www.bovenij.nl/praktische-informatie/wachttijden
-fetched: 2026-12-17
+fetched: 2026-12-21
 
 Wachttijden - BovenIJ
 Naar hoofdinhoud
@@ -113,6 +113,13 @@ Wachttijd
 Trommelvliesbuisjes plaatsen bij kinderen
 Wachttijd
 7 dagen
+Onderzoek
+Slaapapneu onderzoek
+Wachttijd
+44 dagen
+Slaaponderzoek (polygrafie)
+Wachttijd
+78 dagen
 Kindergeneeskunde
 Afdeling
 Kinderpolikliniek
@@ -170,6 +177,9 @@ Onderzoek
 Slaapapneu onderzoek
 Wachttijd
 44 dagen
+Slaaponderzoek (polygrafie)
+Wachttijd
+78 dagen
 o
 Oncologie: Oncologisch Centrum Amsterdam
 Afdeling

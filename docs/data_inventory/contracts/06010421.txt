@@ -12,7 +12,8 @@ De meeste zorg in ZGT valt onder de basisverzekering en wordt vergoed door je zo
 Sommige zorg wordt niet vergoed, zoals cosmetische (plastische) chirurgie en sterilisatie. Deze kosten betaal je zelf, tenzij je aanvullend verzekerd bent. Dan kan het zijn dat de zorg deels of volledig wordt vergoed*. Controleer je polis vóór je eerste afspraak, zodat je niet voor verrassingen komt te staan.
 *Op medische handelingen in het ziekenhuis wordt geen btw gerekend.
 Controleer je eigen risico
-Het verplichte eigen risico is € 385. Heb je gekozen voor een vrijwillig hoger eigen risico? Dan betaal je mogelijk meer zelf. In je zorgpolis zie je hoe hoog jouw eigen risico is. Je kunt dit ook navragen bij je zorgverzekeraar. Controleer dit vóór je eerste afspraak.
+Het verplichte eigen risico is € 385*. Heb je gekozen voor een vrijwillig hoger eigen risico? Dan betaal je mogelijk meer zelf. In je zorgpolis zie je hoe hoog jouw eigen risico is. Je kunt dit ook navragen bij je zorgverzekeraar. Controleer dit vóór je eerste afspraak.
+*het eigen risico wordt in 2027 € 400.
 Neem je verwijsbrief mee
 Voor je eerste afspraak heb je een verwijsbrief nodig van een verwijzer die door je zorgverzekeraar is erkend. Heb je geen verwijsbrief of ga je rechtstreeks naar een afdeling? Dan moet je de kosten van de behandeling zelf betalen.
 Neem een geldig legitimatiebewijs mee
@@ -30,7 +31,6 @@ Twijfel je of je zorg bij ZGT (volledig) wordt vergoed? Neem dan contact op met 
 Contracten 2026
 Voor 2026 heeft ZGT contracten met alle zorgverzekeraars.
 ZGT heeft met sommige zorgverzekeraars afspraken die langer doorlopen dan één jaar.
-Laatste update: 24 december 2025
 Contracten 2027 en 2028
 ZGT maakt met zorgverzekeraars afspraken over de zorg die we willen leveren. We vinden het belangrijk dat jij ook in 2027 bij ZGT terechtkunt voor de zorg die je nodig hebt.
 Met een aantal zorgverzekeraars hebben we inmiddels afspraken gemaakt. Met andere zorgverzekeraars zijn we nog in gesprek. Hieronder zie je hoever we zijn met jouw zorgverzekeraar.
@@ -41,18 +41,35 @@ DSW - overeenkomst t/m 2028
 VGZ - overeenkomst t/m 2027
 Zorg en Zekerheid - overeenkomst t/m 2028
 Salland - overeenkomst t/m 2027
-Bijna overeenstemming
 CZ
 Menzis
-In gesprek
+Nog geen contract
 Zilveren Kruis
-Wat betekent dit voor jou?
-Ook als er nog geen overeenkomst is met jouw zorgverzekeraar, kunnen de gesprekken alsnog leiden tot een contract voor 2027. Zodra er meer duidelijkheid is, werken we dit overzicht bij.
 Controleer altijd je polisvoorwaarden of neem bij vragen over de vergoeding van jouw behandeling contact op met je zorgverzekeraar.
-Laatste update: 16 december 2026
+Laatste update: 18 december 2026
+Welke zorgverzekeringen horen bij welke zorgverzekeraar?
+Zorgverzekeraars bieden zorgverzekeringen aan onder verschillende namen (labels). Hieronder zie je welke labels bij welke zorgverzekeraar horen.
+a.s.r.
+a.s.r., Ik kies zelf van a.s.r.
+Caresq
+Aevitae (EUCARE), Care4Life
+DSW
+DSW, Stad Holland
+VGZ
+VGZ, VGZbewuzt, IZA, UMC Zorgverzekering, Univé, UnitedConsumers, ONVZ, IZZ
+Zorg en Zekerheid
+Zorg en Zekerheid, AZVZ
+Salland
+Salland, HollandZorg
+CZ
+CZ, CZdirect, Just, OHRA, Nationale-Nederlanden, IZZ
+Menzis
+Menzis, VinkVink
+Zilveren Kruis
+Zilveren Kruis, De Friesland, FBTO, Interpolis, De christelijke zorgverzekeraar, Ziezo
 Andere zorgverzekeringen
 ZGT heeft geen contract met OOM. OOM is geen reguliere Nederlandse basiszorgverzekeraar. Ben je verzekerd bij OOM of heb je een andere internationale zorgverzekering? Controleer dan vóór je behandeling bij je verzekeraar of de kosten van je behandeling bij ZGT worden vergoed.
-Contracten Zorgverzekeraars 16 Dec 2026 Afspraken zorgverzekeraars 16 december 2026
+Contracten Zorgverzekeraars 18 12 Nog Geen Contract Contracten zorgverzekeraars 2027
 Diagnose Behandel Combinatie (DBC)
 Het ziekenhuis rekent de kosten van je behandeling via een Diagnose Behandel Combinatie (DBC). Alle ziekenhuizen in Nederland gebruiken dit landelijke systeem.
 Wat is een DBC?

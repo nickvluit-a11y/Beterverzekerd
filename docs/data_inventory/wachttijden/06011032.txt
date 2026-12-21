@@ -1,5 +1,5 @@
 source: https://www.bernhoven.nl/wachttijden/
-fetched: 2026-12-17
+fetched: 2026-12-21
 
 Wachttijden - Bernhoven
 Skip to Content

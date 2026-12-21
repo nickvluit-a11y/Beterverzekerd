@@ -74,7 +74,7 @@ Zorgverzekering: eigen risico, aanvullende verzekering, contract ziekenhuis-zorg
 Tarieven: hoe komt de prijs tot stand, wat kost de behandeling, prijslijst.
 Factuur: wie krijgt de rekening, betalingsvoorwaarden, de zorgnota, vragen over de rekening.
 Algemene betalingsvoorwaarden in de Algemene voorwaarden Ziekenhuis Amstelland
-Medisch inhoudelijk consult op afstand (telefonisch, per e-mail of via mijn ZHA )
+Medisc Pagina Content h inhoudelijk consult op afstand (telefonisch, per e-mail of via mijn ZHA )
 Telemonitoring
 Heeft u nog vragen?
 U kunt contact opnemen met de DOT Office per e-mail: [email protected] of bel ons tijdens het spreekuur op dinsdag- en donderdagochtend tussen 09.00 en 11.30 uur op nummer 020-7557125.
@@ -96,10 +96,6 @@ Aanvullende verzekering
 Sommige ziekenhuiszorg valt niet (helemaal) onder de basisverzekering. Dat betekent dat u (een deel van) de rekening zelf moet betalen. U kunt zich hiervoor aanvullend verzekeren. Of uw behandeling uit de aanvullende verzekering wordt vergoed, hangt af van de verzekeringsvoorwaarden. Lees daarom de overeenkomst met uw zorgverzekeraar goed door om te weten of u een beroep kunt doen op de aanvullende verzekering. Heeft u geen aanvullende verzekering? Dan moet u de kosten voor ziekenhuiszorg die niet onder de basisverzekering vallen, volledig zelf betalen. Het ziekenhuis stuurt deze rekening rechtstreeks naar u toe.
 Contract ziekenhuis-zorgverzekeraar
 Als het ziekenhuis geen contract heeft met uw zorgverzekeraar, dan moet u een deel van de kosten zelf betalen. Het ziekenhuis brengt dan de zogenaamde passantenprijs in rekening, aan u als patiënt of aan de zorgverzekeraar.
-ZHA is geselecteerd als ziekenhuis waar patiënten met een budgetpolis naar toe kunnen en de zorg 100% vergoed krijgen. Het gaat alleen om de volgende polissen:
-Zilveren Kruis Basis Budget Polis
-Avéro Achmea Zorg Plan polis
-Heeft u een budgetpolis afgesloten bij een andere verzekeraar, dan worden de kosten van een behandeling in ons ziekenhuis niet vergoed. Neemt u in dat geval contact op met uw verzekeraar om te kijken bij welk ziekenhuis u behandeld kunt worden.
 Geen medische noodzaak
 Zorg zonder medische noodzaak (bijvoorbeeld cosmetische chirurgie) wordt nooit vergoed uit de basisverzekering. Deze zorg betaalt u dus zelf.
 Spoedeisende hulp en huisartsenpost
@@ -141,10 +137,9 @@ Op de standaardprijslijst (passantenprijslijst) staan de prijzen die Ziekenhuis 
 Pas als de diagnose en de exacte inhoud van het behandeltraject bekend zijn, kan het juiste DBC zorgproduct met de daarbij behorende prijs worden bepaald. Dat betekent dat bij aanvang van de behandeling vaak niet exact bepaald kan worden welk bedrag uiteindelijk in rekening zal worden gebracht. Er kan wel een indicatie worden gegeven van de prijs; deze kunt u hieronder in de passantenprijslijst vinden aan de hand van de zorgproductcode. Voor een nauwkeurige prijsopgaaf is het in elk geval noodzakelijk dat de medisch specialist u eerst heeft onderzocht, een diagnose heeft gesteld en een behandeling heeft voorgesteld.
 Passantenprijslijst
 De datum waarop de DBC door uw specialist geopend wordt, bepaalt welke prijslijst van toepassing is:
+Passantenprijslijst 2027
 Passantenprijslijst 2026
 Passantenprijslijst 2025
-Passantenprijslijst 2024
-Passantenprijslijst 2023
 Hoe zoekt u de prijs van de behandeling op?
 Om de juiste prijs voor de behandeling in deze lijst te kunnen vinden heeft u een zorgproductcode nodig. Uw medisch specialist of het secretariaat van het betreffende specialisme kan u deze code geven. U opent het bestand passantenprijslijst. Toets CTRL+F. Boven in beeld verschijnt de zoekbalk. Hierin kunt u de zorgproductcode invoeren en zoeken.
 De passantenprijzen zijn onder voorbehoud. Landelijke of interne ontwikkelingen kunnen leiden tot aanpassingen.

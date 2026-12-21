@@ -1,6 +1,6 @@
 # Controle premies 2027 op de eigen site van de verzekeraar
 
-Run: 2026-12-17. 33 van 40 polissen bevestigd.
+Run: 2026-12-21. 34 van 40 polissen bevestigd.
 
 | label | polis | premie | bevestigd op |
 |---|---|---|---|
@@ -15,10 +15,10 @@ Run: 2026-12-17. 33 van 40 polissen bevestigd.
 | De Friesland | Alles Verzorgd Polis | 164.95 | https://www.defriesland.nl/zorgverzekering |
 | ZieZo | ZieZo Basis | 164.95 | https://www.zilverenkruis.nl/ziezo/zorgverzekering/premie |
 | De christelijke zorgverzekeraar | Principe Polis | 160.95 | nan |
-| VGZ | VGZ Basis Keuze | 167.4 | https://www.vgz.nl/ |
+| VGZ | VGZ Basis Keuze | 167.4 | https://www.vgz.nl/zorgverzekering/18-jaar |
 | VGZ | VGZ Ruime Keuze | 170.75 | https://www.vgz.nl/zorgverzekering/basisverzekering/ruime-keuze |
 | VGZ | VGZ Eigen Keuze | 188.15 | https://www.vgz.nl/zorgverzekering/premie-overzicht |
-| Bewuzt | VGZbewuzt Basis (Bewuste Keuze) | 165.4 | nan |
+| Bewuzt | VGZbewuzt Basis (Bewuste Keuze) | 165.4 | https://www.vgzbewuzt.nl/ |
 | IZA | IZA Basis Keuze | 166.4 | https://www.iza.nl/collectieve-zorgverzekering/premie-overzicht |
 | IZA | IZA Ruime Keuze | 170.15 | https://www.iza.nl/collectieve-zorgverzekering/premie-overzicht |
 | IZA | IZA Eigen Keuze | 177.45 | https://www.iza.nl/collectieve-zorgverzekering/premie-overzicht |
@@ -34,7 +34,7 @@ Run: 2026-12-17. 33 van 40 polissen bevestigd.
 | Univé | Univé Zorg Uitgebreid | 189.7 | https://www.unive.nl/actueel/cooperatie-unive-maakt-zorgpremies-2027-bekend |
 | CZ | Zorgbewustpolis | 176.25 | https://www.cz.nl/en/zorgverzekering |
 | CZ | Zorg-op-maatpolis | 177.25 | https://www.cz.nl/en/zorgverzekering |
-| CZ | Zorgvariatiepolis | 202.5 | https://www.cz.nl/en/zorgverzekering/zorgpremie |
+| CZ | Zorgvariatiepolis | 202.5 | https://www.cz.nl/en/zorgverzekering |
 | OHRA | OHRA Zorgverzekering (basis) | 177.35 | https://www.ohra.nl/zorgverzekering/premie |
 | Nationale-Nederlanden | Zorg Voordelig | 164.45 | https://www.nn.nl/Particulier/Zorgverzekering.htm |
 | Nationale-Nederlanden | Zorg Vrij | 178.85 | https://www.nn.nl/Particulier/Zorgverzekering.htm |

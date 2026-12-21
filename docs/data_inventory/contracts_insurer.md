@@ -53,13 +53,13 @@ Niet gekoppeld (eerste 40):
 
 875 locaties in de zorgzoeker, 321 gekoppeld aan onze locaties, 170 organisaties met een status.
 
-Status per organisatie: vergoed_als_contract 81, gecontracteerd 65, in_onderhandeling 24
+Status per organisatie: gecontracteerd 83, vergoed_als_contract 68, in_onderhandeling 19
 
 Niet gekoppeld (eerste 40):
 
 - UMC Utrecht, loc. Wilhelmina Kinderziekenhuis (WKZ), Lundlaan 6, Utrecht (vergoed_als_contract)
 - Prinses Maxima Centrum voor Kinderoncologie, Heidelberglaan 25, Utrecht (gecontracteerd)
-- Revalidatie-Centrum De Hoogstraat, Rembrandtkade 10, Utrecht (in_onderhandeling)
+- Revalidatie-Centrum De Hoogstraat, Rembrandtkade 10, Utrecht (gecontracteerd)
 - Cardiologie Centrum, loc. Utrecht, Herculesplein 379, Utrecht (gecontracteerd)
 - Stichting ZIZ, Utrecht, Smakkelaarshoek 18, Utrecht (gecontracteerd)
 - Stg ZBC Eyescan loc. Utrecht, Koningin Wilhelminalaan 5, Utrecht (vergoed_als_contract)
@@ -86,35 +86,35 @@ Niet gekoppeld (eerste 40):
 - Diakonessenhuis, loc. Doorn, Bergweg 2, Doorn (vergoed_als_contract)
 - Velthuis kliniek, loc. Hilversum, Marathon 6, Hilversum (vergoed_als_contract)
 - Xpert Clinics | Oogzorg, loc. Hilversum, Marathon 2, Hilversum (vergoed_als_contract)
-- Ziekenhuis Rivierenland, loc. Barbara polikliniek, Elisabethdreef 4, Culemborg (vergoed_als_contract)
-- Andros Blaascentrum (onderdeel van Xpert Clinics), loc. Baarn, Hermesweg 15, Baarn (in_onderhandeling)
-- Andros Clinics (onderdeel van Xpert Clinics), loc. Baarn, Hermesweg 15, Baarn (in_onderhandeling)
+- Ziekenhuis Rivierenland, loc. Barbara polikliniek, Elisabethdreef 4, Culemborg (gecontracteerd)
+- Andros Blaascentrum (onderdeel van Xpert Clinics), loc. Baarn, Hermesweg 15, Baarn (vergoed_als_contract)
+- Andros Clinics (onderdeel van Xpert Clinics), loc. Baarn, Hermesweg 15, Baarn (vergoed_als_contract)
 - Eurocept Clinics, loc. Amersfoort, Maatweg 3, Amersfoort (in_onderhandeling)
-- Meander Medisch Centrum, loc. Baarn, Baarnsche Dijk 8, Baarn (vergoed_als_contract)
+- Meander Medisch Centrum, loc. Baarn, Baarnsche Dijk 8, Baarn (gecontracteerd)
 - Daan Theeuwes Centrum, Polanerbaan 3, Woerden (gecontracteerd)
 - Sint Maartenskliniek, loc. Woerden, Polanerbaan 2, Woerden (gecontracteerd)
 - St. Antonius Ziekenhuis, loc. spatadercentrum Woerden, Polanerbaan 2, Woerden (vergoed_als_contract)
 - St. Antonius Ziekenhuis, loc. Woerden, Polanerbaan 2, Woerden (vergoed_als_contract)
-- Meander Medisch Centrum, loc. Leusden, De Mulderij 2, Leusden (vergoed_als_contract)
+- Meander Medisch Centrum, loc. Leusden, De Mulderij 2, Leusden (gecontracteerd)
 - Xpert Clinics, loc. Amersfoort, De Brand 20, Amersfoort (vergoed_als_contract)
 
 ## menzis_zorgvinder
 
 1023 locaties in de zorgzoeker, 268 gekoppeld aan onze locaties, 167 organisaties met een status.
 
-Status per organisatie: in_onderhandeling 69, gecontracteerd 64, vergoed_als_contract 34
+Status per organisatie: gecontracteerd 71, in_onderhandeling 65, vergoed_als_contract 31
 
 Niet gekoppeld (eerste 40):
 
 - UMC Utrecht, loc. Wilhelmina Kinderziekenhuis (WKZ), Lundlaan 6, Utrecht (vergoed_als_contract)
 - Prinses Maxima Centrum voor Kinderoncologie, Heidelberglaan 25, Utrecht (gecontracteerd)
-- Medinello (TopzorgGroep), loc. Utrecht, Weg naar Rhijnauwen 3, Utrecht (in_onderhandeling)
+- Medinello (TopzorgGroep), loc. Utrecht, Weg naar Rhijnauwen 3, Utrecht (gecontracteerd)
 - De Hoogstraat Revalidatie, Rembrandtkade 10, Utrecht (in_onderhandeling)
-- Cardiologie Centrum, loc. Utrecht, Herculesplein 379, Utrecht (in_onderhandeling)
+- Cardiologie Centrum, loc. Utrecht, Herculesplein 379, Utrecht (gecontracteerd)
 - EERSTELIJNS BEHANDELCENTRA B.V., Herculesplein 28, Utrecht (vergoed_als_contract)
 - DIANET LOCATIE GEZONDHEIDSHUIS, Bosboomstraat 1, Utrecht (in_onderhandeling)
 - BARTIMEUS, Van Renesselaan 30, Zeist (gecontracteerd)
-- Medinello (TopzorgGroep), loc. Zeist, Badmeester Schenkpad 14, Zeist (in_onderhandeling)
+- Medinello (TopzorgGroep), loc. Zeist, Badmeester Schenkpad 14, Zeist (gecontracteerd)
 - St. Antonius Ziekenhuis, loc. polikliniek Utrecht Overvecht, Neckardreef 6, Utrecht (in_onderhandeling)
 - Diakonessenhuis, loc. Zeist, Jagersingel 1, Zeist (vergoed_als_contract)
 - CIR, loc. Zeist, Arnhemse Bovenweg 140, Zeist (gecontracteerd)
@@ -132,7 +132,7 @@ Niet gekoppeld (eerste 40):
 - St. Antonius Ziekenhuis, loc. Utrecht, Soestwetering 1, Utrecht (in_onderhandeling)
 - Nederlandse Obesitas Kliniek, loc. Nieuwegein, Zoomstede 17, Nieuwegein (in_onderhandeling)
 - PoliDirect, loc. Nieuwegein, Weverstedehof 6, Nieuwegein (in_onderhandeling)
-- OCA Zorg (TopzorgGroep), loc. Nieuwegein, Nevelgaarde 58, Nieuwegein (in_onderhandeling)
+- OCA Zorg (TopzorgGroep), loc. Nieuwegein, Nevelgaarde 58, Nieuwegein (gecontracteerd)
 - MKA Kliniek, loc. Utrecht, Nieuwe Vaart 1, Vleuten (gecontracteerd)
 - Militair revalidatiecentrum Aardenburg, Korte Molenweg 3, Doorn (gecontracteerd)
 - Stichting Telezorg/ Hartis, Herenweg 43, Breukeleveen (vergoed_als_contract)

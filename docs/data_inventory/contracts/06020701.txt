@@ -24,35 +24,45 @@ Wilt u weten of Amsterdam UMC een contract heeft met uw zorgverzekeraar? Amsterd
 Please note : The information on this page is in Dutch. For English content, see: Contracted health insurers
 Of uw behandeling volledig wordt vergoed, hangt onder andere af van uw zorgverzekering, uw polisvoorwaarden en de zorg die u ontvangt.
 Met welke zorgverzekeraars heeft Amsterdam UMC een contract?
-Bekijk hieronder de contractstatus van uw zorgverzekeraar. De afspraken kunnen per jaar en per soort zorg verschillen. Voor meer informatie vanuit uw verzekeraar over het contract tussen hen en Amsterdam UMC, kijk op https://www.zn.nl/de-nederlandse-zorgverzekeraars/de-vergoeding-van-uw-zorg/ Zorgverzekeraars Nederland .
+Bekijk hieronder de contractstatus van uw zorgverzekeraar. De afspraken kunnen per jaar en per soort zorg verschillen.
 Contractafspraken voor 2027
 De gesprekken met de verzekeraars voor het jaar 2027 zijn gestart. Op onderstaande lijst ziet u de huidige status van deze gesprekken. Als uw zorgverzekeraar geen contract heeft met Amsterdam UMC, dan brengt Amsterdam UMC de Passantenprijslijst passantenprijslijst in rekening.
 De passantenprijzen zijn te vinden op Passantenprijslijst passantenprijslijst . U kunt de rekening vervolgens bij uw zorgverzekeraar declareren. Uw zorgverzekeraar vergoedt dan mogelijk (een gedeelte van) de rekening. Informeert u daarom altijd van tevoren bij uw zorgverzekeraar op welke zorg u aanspraak heeft en of deze zorg in Amsterdam UMC vergoed wordt.
 Medisch-specialistische zorg (MSZ)
 Medisch-specialistische zorg is zorg die u in het ziekenhuis krijgt van een medisch specialist, bijvoorbeeld voor onderzoek of behandeling. In de onderstaande tabellen ziet u met welke zorgverzekeraars Amsterdam UMC contractafspraken heeft voor deze zorg.
 2027
-Zorgverzekeraar
+Zorgverzekeringsconcern
+Zorgverzekeraars binnen concern
 Status (MSZ) 2027
 a.s.r.
+a.s.r., Ik kies zelf van a.s.r. (voorheen Ditzo)
 Gecontracteerd
 CZ
-In onderhandeling
+CZ, CZdirect, Just, OHRA, Nationale-Nederlanden, PZP
+Gecontracteerd
 DSW Zorgverzekeraar
+DSW, Stad Holland
 Gecontracteerd
 EUCARE
-In onderhandeling
-Menzis
-In onderhandeling
+Aevitae, Care4Life
+Gecontracteerd
 Salland
-In onderhandeling
+Salland Zorgverzekeringen, HollandZorg
+Gecontracteerd
 VGZ
+VGZ, Univé, VGZbewuzt, IZA, IZZ, UMC, Zorgzaam, UnitedConsumers, MVJP, ZEKUR, ONVZ
 Gecontracteerd
 Zorg & Zekerheid
+Zorg en Zekerheid, AZVZ
 Gecontracteerd
 Zilveren Kruis
+Zilveren Kruis, De christelijke zorgverzekeraar, ZieZo, FBTO, Interpolis, De Friesland
 Geen contract, geen uitzicht op een contract | Meer informatie Meer informatie
+Menzis
+Menzis, VinkVink, Studenten Goed Verzekerd
+In onderhandeling
 2026
-Zorgverzekeraar
+Zorgverzekeringsconcern
 Status (MSZ) 2026
 a.s.r.
 Gecontracteerd
@@ -77,28 +87,38 @@ Gecontracteerd
 Geestelijke gezondheidszorg (GGZ)
 Geestelijke gezondheidszorg is zorg voor mensen met psychische of psychiatrische klachten. In de onderstaande tabellen ziet u met welke zorgverzekeraars Amsterdam UMC contractafspraken heeft voor deze zorg.
 2027
-Zorgverzekeraar
+Zorgverzekeringsconcern
+Zorgverzekeraars binnen concern
 Status (GGZ) 2027
 a.s.r.
+a.s.r., Ik kies zelf van a.s.r. (voorheen Ditzo)
 Gecontracteerd
 CZ
+CZ, CZdirect, Just, OHRA, Nationale-Nederlanden, PZP
 In onderhandeling
-DSW Zorgverzekeraar
+DSW
+DSW, Stad Holland
 Gecontracteerd
 EUCARE
-In onderhandeling
+Aevitae, Care4Life
+Gecontracteerd
 Menzis
+Menzis, VinkVink, Studenten Goed Verzekerd
 Gecontracteerd
 Salland
+Salland Zorgverzekeringen, HollandZorg
 Gecontracteerd
 VGZ
+VGZ, Univé, VGZbewuzt, IZA, IZZ, UMC, Zorgzaam, UnitedConsumers, MVJP, ZEKUR, ONVZ
 Gecontracteerd
-Zilveren Kruis
+Zilveren Kruis - Achmea
+Zilveren Kruis, De christelijke zorgverzekeraar, ZieZo, FBTO, Interpolis, De Friesland
 In onderhandeling
 Zorg & Zekerheid
+Zorg en Zekerheid, AZVZ
 Gecontracteerd
 2026
-Zorgverzekeraar
+Concern
 Status (GGZ) 2026
 a.s.r.
 Gecontracteerd
@@ -127,12 +147,12 @@ Of uw behandeling bij Amsterdam UMC wordt vergoed, hangt af van uw zorgverzekeri
 Heeft Amsterdam UMC een contract met uw zorgverzekeraar? Dan wordt de zorg die onder uw verzekering valt volgens de geldende polisvoorwaarden vergoed. U kunt wel te maken krijgen met het eigen risico of een eigen bijdrage.
 Heeft Amsterdam UMC geen contract met uw zorgverzekeraar? Dan kan het zijn dat u een deel van de kosten of de volledige behandeling zelf moet betalen.
 Controleer daarom bij twijfel vóór uw behandeling bij uw zorgverzekeraar of uw zorg bij Amsterdam UMC wordt vergoed. Zo voorkomt u onverwachte kosten.
-Hoe controleert u de vergoeding van uw zorg?
-U kunt bij uw zorgverzekeraar nagaan of uw behandeling bij Amsterdam UMC wordt vergoed.
-Ga naar de website van uw zorgverzekeraar.
-Zoek de online zorgzoeker en vul 'Amsterdam UMC' in.
-Controleer of uw behandeling wordt vergoed en welke voorwaarden gelden.
-Via https://www.zn.nl/ Zorgverzekeraars Nederland vindt u meer informatie over zorgverzekeraars. U kunt ook rechtstreeks contact opnemen met uw zorgverzekeraar.
+De vergoeding van uw zorg
+Wilt u weten wat de afspraken tussen uw zorgverzekeraar en uw zorgverlener betekenen voor uw vergoeding?
+Kijk in de online zorgzoeker van uw zorgverzekeraar.
+Vul daar de naam van uw zorgverlener in.
+De links naar de zorgzoekers van alle zorgverzekeraars vindt u hier .
+Wilt u meer weten? Kijk dan op de website van uw zorgverzekeraar of bel uw zorgverzekeraar.
 Eigen risico en eigen bijdrage
 Ook als Amsterdam UMC een contract heeft met uw zorgverzekeraar, kan het zijn dat u een deel van de zorgkosten zelf moet betalen.
 Eigen risico

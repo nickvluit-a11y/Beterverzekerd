@@ -1,5 +1,5 @@
 source: https://www.amphia.nl/kwaliteit/wachttijden
-fetched: 2026-12-17
+fetched: 2026-12-21
 
 Wachttijden | Amphia ziekenhuis
 Oh nee, IE...

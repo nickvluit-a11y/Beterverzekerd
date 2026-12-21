@@ -1,6 +1,6 @@
 # Contractpagina's ophalen
 
-Laatste run: 2026-12-17.
+Laatste run: 2026-12-21.
 
 | AGB | resultaat | URL |
 |---|---|---|
@@ -14,6 +14,8 @@ Laatste run: 2026-12-17.
 | 06010535 | fout: 403 Client Error: Forbidden for url: https://www.rijnstate.nl/praktische-informatie/zorgkosten-en-vergoedingen/contracte | https://www.rijnstate.nl/praktische-informatie/zorgkosten-en-vergoedingen/contracten-en-tarieven/ |
 | 06010107 | fout: 403 Client Error: Forbidden for url: https://www.martiniziekenhuis.nl/praktische-informatie/kosten-en-vergoedingen/contr | https://www.martiniziekenhuis.nl/praktische-informatie/kosten-en-vergoedingen/contracten-met-verzekeraars-2027/ |
 | 06020101 | fout: 403 Client Error: Forbidden for url: https://www.umcg.nl/-/kosten-zorg/contracten-zorgverzekeraars | https://www.umcg.nl/-/kosten-zorg/contracten-zorgverzekeraars |
+| 06010205 | fout: 404 Client Error: Not Found for url: https://www.frisiusmc.nl/patienten-en-bezoekers/afspraak-en-opname/kosten-en-verzek | https://www.frisiusmc.nl/patienten-en-bezoekers/afspraak-en-opname/kosten-en-verzekeringen/$11538/$11759/Gecontracteerde%20zorgverzekeraars%202026.pdf |
+| 06010210 | fout: 404 Client Error: Not Found for url: https://www.frisiusmc.nl/patienten-en-bezoekers/afspraak-en-opname/kosten-en-verzek | https://www.frisiusmc.nl/patienten-en-bezoekers/afspraak-en-opname/kosten-en-verzekeringen/$11538/$11759/Gecontracteerde%20zorgverzekeraars%202026.pdf |
 | 06010110 | fout: not fetching https://www.ommelanderziekenhuis.nl/een-behandeling/kosten-ziekenhuiszorg/welke-zorgverzekeraars-hebben-een | https://www.ommelanderziekenhuis.nl/een-behandeling/kosten-ziekenhuiszorg/welke-zorgverzekeraars-hebben-een-contract-met-ons-ziekenhuis |
 | 06010620 | ok (html, 22 tabellen) | https://www.antoniusziekenhuis.nl/kosten-en-zorgverzekering/contracten-met-zorgverzekeraars |
 | 06080701 | ok (pdf, 1 tabellen) | https://www.avl.nl/media/m0lbs1su/avl_contracten-zorgverzekeraars-2027-versie-3-november-2026.pdf |
@@ -61,9 +63,7 @@ Laatste run: 2026-12-17.
 | 06011113 | ok (html, 1 tabellen) | https://sjgweert.nl/contracten-zorgverzekeraars-2026 |
 | 06010301 | ok (html, 1 tabellen) | https://www.wza.nl/patient/tarieven-en-vergoedingen/ |
 | 06010202 | ok (html, 2 tabellen) | https://www.nijsmellinghe.nl/over-nij-smellinghe/tarieven-en-vergoedingen/contracten-zorgverzekeraars-2026 |
-| 06010205 | ok (pdf, 1 tabellen) | https://www.frisiusmc.nl/patienten-en-bezoekers/afspraak-en-opname/kosten-en-verzekeringen/$11538/$11759/Gecontracteerde%20zorgverzekeraars%202026.pdf |
-| 06010210 | ok (pdf, 1 tabellen) | https://www.frisiusmc.nl/patienten-en-bezoekers/afspraak-en-opname/kosten-en-verzekeringen/$11538/$11759/Gecontracteerde%20zorgverzekeraars%202026.pdf |
-| 06011036 | ok (html, 3 tabellen) | https://www.bravis.nl/met-welke-zorgverzekeraars-werkt-het-bravis-samen |
+| 06011036 | ok (html, 1 tabellen) | https://www.bravis.nl/met-welke-zorgverzekeraars-werkt-het-bravis-samen |
 | 06010901 | ok (html, 13 tabellen) | https://www.adrz.nl/kosten-en-verzekering/veelgestelde-vragen/?catID=214 |
 | 06010304 | ok (html, 0 tabellen) | https://www.treant.nl/afspraak-bezoek/praktische-informatie/contracten-met-zorgverzekeraars/contracten-met-zorgverzekeraars-ziekenhuiszorg |
 | 06010755 | ok (html, 1 tabellen) | https://www.rkz.nl/informatie/kosten-en-vergoeding/ |

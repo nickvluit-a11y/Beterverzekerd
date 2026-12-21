@@ -7,7 +7,7 @@ In het overzicht hieronder zie je of jouw zorgverzekeraar al afspraken heeft met
 Verzekeraar
 Contract 2027
 ASR
-Nee, gesprekken lopen
+(Nog) geen contract: wel vergoed
 Caresq
 Ja
 CZ
@@ -21,9 +21,9 @@ Nee, gesprekken lopen
 Salland
 Nee, gesprekken lopen
 VGZ
-Nee, gesprekken lopen
+(Nog) geen contract: wel vergoed
 Zilveren Kruis
-Nee, gesprekken lopen
+(Nog) geen contract: wel vergoed
 Zorg en Zekerheid
 Ja
 De vergoeding van jouw zorg
@@ -48,7 +48,7 @@ Close
 3. Select the language you prefer.
 4. You can read and/or listen to the translated text (by Google).
 
-[linked document: https://www.annaziekenhuis.nl/media/wrund40h/contracten-met-zorgverzekeraars-2025.pdf]
+[linked document: https://www.annaziekenhuis.nl/media/wrund40h/overeenkomsten-met-verzekering-2025.pdf]
 Contract 2025 ja/nee/nog in onderhandeling
 Contractpartner Naam Ziekenhuis (Medisch Specialistische Zorg) Opmerkingen
 Achmea De Friesland Zorgverzekeraar Ja

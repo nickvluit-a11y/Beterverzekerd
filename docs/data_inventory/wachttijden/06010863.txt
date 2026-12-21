@@ -1,5 +1,5 @@
 source: https://www.spijkenissemc.nl/patienten/wachttijden/
-fetched: 2026-12-17
+fetched: 2026-12-21
 
 Wachttijden - Spijkenisse Medisch Centrum
 oEmbed (JSON) oEmbed (XML)
@@ -11,135 +11,135 @@ De wachttijden worden elke twee weken bijgewerkt, op dinsdag in de even weken. D
 Wachttijden polikliniek
 Hieronder vindt u de wachttijd voor een eerste afspraak op de polikliniek. De wachttijd kan verschillen per persoon en per reden van verwijzing. Als u de wachttijd te lang vindt, kunt u contact met ons opnemen of uw zorgverzekeraar vragen om wachtlijstbemiddeling.
 Cardiologie
-36 dagen
+30 dagen
 Chirurgie
-7 dagen
+1 dag
 Dermatologie
 80 dagen
 Geriatrie
-9 dagen
+10 dagen
 Geriatrie Geheugenpoli
-9 dagen
+10 dagen
 Gynaecologie
-38 dagen
+37 dagen
 Interne Geneeskunde
-28 dagen
+25 dagen
 Kaakchirurgie
-23 dagen
+8 dagen
 Keel-, Neus-, Oorheelkunde
-30 dagen
+18 dagen
 Longgeneeskunde
-16 dagen
+21 dagen
 Maag-, Darm-, Leverziekten
 50 dagen
 Neurologie
-66 dagen
+65 dagen
 Neurologie Geheugenpoli
 31 dagen
 Oncologie
 6 dagen
 Oogheelkunde
-24 dagen
+22 dagen
 Oogheelkunde CBR keuring
-28 dagen
+21 dagen
 Orthopedie
 17 dagen
 Pijncentrum
 120 dagen
 Plastische Chirurgie
-10 dagen
+16 dagen
 Traumachirurgie
-1 dag
+8 dagen
 Urologie
-50 dagen
+49 dagen
 Wachttijden diagnostiek
 Hieronder vindt u de wachttijd voor de meest voorkomende onderzoeken. De wachttijd hangt af van het soort onderzoek.
 Botdichtheidsmeting DEXA
-36 dagen
+38 dagen
 Colonscopie met sedatie
-37 dagen
+35 dagen
 CT- scan
-32 dagen
+42 dagen
 Echografie
-22 dagen
+1 dag
 Gastroscopie
-9 dagen
+16 dagen
 Mammografie
-2 dagen
+9 dagen
 MRI hersenen
-50 dagen
-MRI heup(en)/ onderste extremiteiten
 51 dagen
+MRI heup(en)/ onderste extremiteiten
+60 dagen
 MRI nek
 50 dagen
 MRI rug
 50 dagen
 MRI schouder(s)/ bovenste extremiteiten
-51 dagen
+60 dagen
 Wachttijden behandelingen
 Hieronder vindt u de wachttijd voor de meest voorkomende operaties en behandelingen. De wachttijd start zodra uw arts heeft besloten dat u een operatie nodig heeft en loopt tot de dag van opname of operatie.
 Ingrepen op de operatiekamer
 Baarmoederverwijdering
-42 dagen
+49 dagen
 Borstbesparende operatie
-14 dagen
+21 dagen
 Carpaal Tunnel Syndroom -zenuwbehandeling
-14 dagen
+21 dagen
 Galblaasverwijdering
-28 dagen
+21 dagen
 Incontinentie vrouw
-42 dagen
+49 dagen
 Kijkoperatie knie
-23 dagen
+35 dagen
 Liesbreukoperatie
-28 dagen
+24 dagen
 Meniscusoperatie en/of voorste kniebanden
 56 dagen
 Navelbreukoperatie
-14 dagen
+21 dagen
 Neus- en/of keelamandelen verwijderen (bij kinderen)
-44 dagen
+49 dagen
 Neustussenschotcorrectie
-60 dagen
+42 dagen
 Pterygium oog (vliesje)
 35 dagen
 Rughernia operatie
-15 dagen
+14 dagen
 Scheelzien operatie (strabismus)
 35 dagen
 Spataderoperatie
-35 dagen
-Staaroperatie
-46 dagen
-Sterilisatie vrouw
 42 dagen
+Staaroperatie
+42 dagen
+Sterilisatie vrouw
+49 dagen
 Totale heupoperatie
-56 dagen
+60 dagen
 Totale knieoperatie
 56 dagen
 Trommelvliesbuisjes plaatsen
-44 dagen
+49 dagen
 Vergrote prostaatoperatie
-35 dagen
+28 dagen
 Poliklinische ingrepen
 Besnijdenis volwassenen
-41 dagen
+45 dagen
 Carpaal Tunnel Syndroom
-7 dagen
+42 dagen
 Extractie gebitselement(en) zonder algehele verdoving
 8 dagen
 Goedaardige aandoeningen van/rondom de anus
-28 dagen
+26 dagen
 Spataderen
-55 dagen
+35 dagen
 Sterilisatie man
 365 dagen
 Triggerfingerrelease
-7 dagen
-Vergruizen niersteen
-9 dagen
-Wortelpuntbehandeling (apex)
 21 dagen
+Vergruizen niersteen
+8 dagen
+Wortelpuntbehandeling (apex)
+26 dagen
 GDPR cookie banner
 Spijkenisse Medisch Centrum gebruikt noodzakelijke cookies om de website goed te laten werken. Met jouw toestemming gebruiken we ook cookies voor statistieken en de vertaalfunctie. Je kunt alles accepteren, optionele cookies weigeren of je voorkeuren instellen. Lees meer in onze privacyverklaring .
 Alles accepteren Alles accepteren

@@ -3,7 +3,7 @@ source: https://www.nwz.nl/algemene-informatie/kosten-en-vergoedingen/gecontract
 Gecontracteerde zorgverzekeraars Noordwest Ziekenhuisgroep
 Kosten en vergoedingen Kosten en vergoedingen Gecontracteerde zorgverzekeraars
 Intro tekst Tekst 2027
-Noordwest Ziekenhuisgroep is momenteel in gesprek met zorgverzekeraars over de contracten voor 2027. Met een groot aantal zorgverzekeraars hebben wij inmiddels overeenstemming bereikt. Met enkele zorgverzekeraars lopen de onderhandelingen nog. Bekijk de actuele stand van zaken in het nieuwsbericht .
+Nu ook met Zilveren Kruis een akkoord is bereikt over 2027, heeft Noordwest Ziekenhuisgroep met alle zorgverzekeraars contractafspraken gemaakt voor het komende jaar. Bekijk het nieuwsbericht voor meer informatie .
 Veelgestelde vragen Bekijk het actuele overzicht van 2027 Bekijk het actuele overzicht van 2027
 Tekst Zorgverzekeraar
 Label
@@ -27,15 +27,15 @@ ONVZ
 Ja
 Zilveren Kruis
 FBTO
-Nee, nog in onderhandeling
+Ja
 De Friesland
-Nee, nog in onderhandeling
+Ja
 De christelijke zorgverzekeraar
-Nee, nog in onderhandeling
+Ja
 ZieZo
-Nee, nog in onderhandeling
+Ja
 Interpolis
-Nee, nog in onderhandeling
+Ja
 CZ
 CZdirect
 Ja
@@ -161,4 +161,4 @@ een behandeling bij kinderen tot 18 jaar
 een verwijzing door een specialist in een ander ziekenhuis (tertiaire verwijzing)
 Geestelijke Gezondheidszorg (GGZ); een behandeling op de afdeling Psychiatrie
 bevolkingsonderzoek darmkanker
-20261215.3
+20261221.3

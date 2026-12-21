@@ -1,5 +1,5 @@
 source: https://www.haaglandenmc.nl/voorbereiden-op/afspraak-op-de-polikliniek/wachttijden/
-fetched: 2026-12-17
+fetched: 2026-12-21
 
 Overzicht wachttijden per specialisme | HMC
 HMC » feed
@@ -90,40 +90,40 @@ HMC Bronovo
 HMC Westeinde
 Algemeen
 10 dagen Laatste update: 14 december 2026
-2 dagen Laatste update: 4 december 2026
-2 dagen Laatste update: 4 december 2026
+2 dagen Laatste update: 21 december 2026
+2 dagen Laatste update: 21 december 2026
 Liesbreuk
 10 dagen Laatste update: 14 december 2026
-2 dagen Laatste update: 4 december 2026
-2 dagen Laatste update: 4 december 2026
+2 dagen Laatste update: 21 december 2026
+2 dagen Laatste update: 21 december 2026
 Proctologie
-45 dagen Laatste update: 23 november 2026
+45 dagen Laatste update: 21 december 2026
 Mammapoli / Borstonderzoek
 1 dagen Laatste update: 14 december 2026
 Vaatchirurgie
-7 dagen Laatste update: 4 december 2026
-7 dagen Laatste update: 4 december 2026
+7 dagen Laatste update: 21 december 2026
+7 dagen Laatste update: 21 december 2026
 Behandeling
 HMC Antoniushove
 HMC Bronovo
 HMC Westeinde
 Operatieve behandeling navelbreuk (hernia umbilicalis) bij volwassenen
 90 dagen Laatste update: 14 december 2026
-30 dagen Laatste update: 4 december 2026
+30 dagen Laatste update: 21 december 2026
 Operatieve behandeling goedaardige aandoeningen van/rondom de anus
-60 dagen Laatste update: 4 december 2026
+60 dagen Laatste update: 21 december 2026
 Operatieve behandeling liesbreuk (hernia inguinalis/ hernia femoralis)
 90 dagen Laatste update: 14 december 2026
-90 dagen Laatste update: 4 december 2026
+90 dagen Laatste update: 21 december 2026
 Galblaasverwijdering
 90 dagen Laatste update: 14 december 2026
-90 dagen Laatste update: 4 december 2026
+90 dagen Laatste update: 21 december 2026
 (Vaat)chirurgische behandeling spataderen
-30 dagen Laatste update: 4 december 2026
+30 dagen Laatste update: 21 december 2026
 Aorta-aneurysmaoperatie *
-14 dagen Laatste update: 4 december 2026
+14 dagen Laatste update: 21 december 2026
 Halsslagader operatie *
-10 dagen Laatste update: 4 december 2026
+10 dagen Laatste update: 21 december 2026
 Dikke darmkankeroperatie *
 28 dagen Laatste update: 14 december 2026
 Dermatologie
@@ -153,50 +153,50 @@ HMC Antoniushove
 HMC Bronovo
 HMC Westeinde
 Algemeen
-50 dagen Laatste update: 1 december 2026
-100 dagen Laatste update: 3 december 2026
-100 dagen Laatste update: 3 december 2026
+50 dagen Laatste update: 17 december 2026
+90 dagen Laatste update: 17 december 2026
+90 dagen Laatste update: 17 december 2026
 Fertiliteit
-55 dagen Laatste update: 3 december 2026
-55 dagen Laatste update: 3 december 2026
+90 dagen Laatste update: 17 december 2026
+90 dagen Laatste update: 17 december 2026
 Incontinentie voor de vrouw
 Bekkenbodemcentrum *
-90 dagen Laatste update: 1 december 2026
-43 dagen Laatste update: 3 december 2026
-67 dagen Laatste update: 3 december 2026
+90 dagen Laatste update: 17 december 2026
+46 dagen Laatste update: 17 december 2026
+53 dagen Laatste update: 17 december 2026
 Endometriosecentrum *
-70 dagen Laatste update: 3 december 2026
+70 dagen Laatste update: 17 december 2026
 Onderzoek
 HMC Antoniushove
 HMC Bronovo
 HMC Westeinde
 Baarmoederhalsafwijkingen uitstrijkje
-40 dagen Laatste update: 1 december 2026
-90 dagen Laatste update: 3 december 2026
-39 dagen Laatste update: 3 december 2026
+40 dagen Laatste update: 17 december 2026
+90 dagen Laatste update: 17 december 2026
+39 dagen Laatste update: 17 december 2026
 Behandeling
 HMC Antoniushove
 HMC Bronovo
 HMC Westeinde
 IVF/ICSI
-90 dagen Laatste update: 3 december 2026
+90 dagen Laatste update: 17 december 2026
 Geïsoleerde/ op zichzelf staande baarmoederverwijdering
-80 dagen Laatste update: 1 december 2026
-90 dagen Laatste update: 3 december 2026
+80 dagen Laatste update: 17 december 2026
+90 dagen Laatste update: 17 december 2026
 Operatieve behandeling urine-incontinentie en/of verzakking bij vrouw
-80 dagen Laatste update: 1 december 2026
-90 dagen Laatste update: 3 december 2026
+80 dagen Laatste update: 17 december 2026
+90 dagen Laatste update: 17 december 2026
 Sterilisatie vrouw als zelfstandige verrichting
-90 dagen Laatste update: 1 december 2026
-90 dagen Laatste update: 3 december 2026
+90 dagen Laatste update: 17 december 2026
+90 dagen Laatste update: 17 december 2026
 Curettage *
-14 dagen Laatste update: 3 december 2026
+14 dagen Laatste update: 17 december 2026
 Laparoscopie *
-90 dagen Laatste update: 1 december 2026
-90 dagen Laatste update: 3 december 2026
+90 dagen Laatste update: 17 december 2026
+90 dagen Laatste update: 17 december 2026
 Laparoscopische baarmoederverwijdering *
-90 dagen Laatste update: 1 december 2026
-90 dagen Laatste update: 3 december 2026
+90 dagen Laatste update: 17 december 2026
+90 dagen Laatste update: 17 december 2026
 Interne Geneeskunde
 Polikliniek
 HMC Antoniushove
@@ -238,20 +238,20 @@ HMC Antoniushove
 HMC Bronovo
 HMC Westeinde
 Algemeen
-73 dagen Laatste update: 26 oktober 2026
-59 dagen Laatste update: 26 oktober 2026
+28 dagen Laatste update: 21 december 2026
+58 dagen Laatste update: 21 december 2026
 Oncologie *
-2 dagen Laatste update: 26 oktober 2026
+2 dagen Laatste update: 21 december 2026
 Behandeling
 HMC Antoniushove
 HMC Bronovo
 HMC Westeinde
 Extractie gebitselement(en)
-119 dagen Laatste update: 26 oktober 2026
-59 dagen Laatste update: 26 oktober 2026
+116 dagen Laatste update: 21 december 2026
+149 dagen Laatste update: 21 december 2026
 Apexresectie(s)
-78 dagen Laatste update: 26 oktober 2026
-65 dagen Laatste update: 26 oktober 2026
+39 dagen Laatste update: 21 december 2026
+65 dagen Laatste update: 21 december 2026
 Keel-, Neus- en Oorheelkunde (KNO)
 Polikliniek
 HMC Antoniushove
@@ -329,8 +329,8 @@ Colonscopie
 35 dagen Laatste update: 11 december 2023
 39 dagen Laatste update: 11 december 2023
 Gastroscopie
-45 dagen Laatste update: 15 december 2026
-49 dagen Laatste update: 15 december 2026
+43 dagen Laatste update: 21 december 2026
+47 dagen Laatste update: 21 december 2026
 Neurochirurgie
 Polikliniek
 HMC Antoniushove
@@ -481,42 +481,42 @@ HMC Antoniushove
 HMC Bronovo
 HMC Westeinde
 CT
-39 dagen Laatste update: 14 december 2026
-39 dagen Laatste update: 14 december 2026
-44 dagen Laatste update: 14 december 2026
+39 dagen Laatste update: 21 december 2026
+40 dagen Laatste update: 21 december 2026
+45 dagen Laatste update: 21 december 2026
 MRI hersenen
-15 dagen Laatste update: 14 december 2026
-32 dagen Laatste update: 14 december 2026
-30 dagen Laatste update: 14 december 2026
+38 dagen Laatste update: 21 december 2026
+40 dagen Laatste update: 21 december 2026
+33 dagen Laatste update: 21 december 2026
 MRI heup(en)/ onderste extremiteit(en)
-57 dagen Laatste update: 14 december 2026
-32 dagen Laatste update: 14 december 2026
-30 dagen Laatste update: 14 december 2026
+57 dagen Laatste update: 21 december 2026
+40 dagen Laatste update: 21 december 2026
+33 dagen Laatste update: 21 december 2026
 MRI nek
-27 dagen Laatste update: 14 december 2026
-43 dagen Laatste update: 14 december 2026
-30 dagen Laatste update: 14 december 2026
+34 dagen Laatste update: 21 december 2026
+60 dagen Laatste update: 21 december 2026
+30 dagen Laatste update: 21 december 2026
 MRI rug
-34 dagen Laatste update: 14 december 2026
-37 dagen Laatste update: 14 december 2026
-28 dagen Laatste update: 14 december 2026
+42 dagen Laatste update: 21 december 2026
+37 dagen Laatste update: 21 december 2026
+34 dagen Laatste update: 21 december 2026
 MRI schouder(s)/ bovenste extremiteit(en)
-40 dagen Laatste update: 14 december 2026
-36 dagen Laatste update: 14 december 2026
-28 dagen Laatste update: 14 december 2026
+42 dagen Laatste update: 21 december 2026
+37 dagen Laatste update: 21 december 2026
+34 dagen Laatste update: 21 december 2026
 Mammografie
-10 dagen Laatste update: 14 december 2026
-18 dagen Laatste update: 14 december 2026
+11 dagen Laatste update: 21 december 2026
+18 dagen Laatste update: 21 december 2026
 Echografie
-42 dagen Laatste update: 14 december 2026
-36 dagen Laatste update: 14 december 2026
-64 dagen Laatste update: 14 december 2026
+43 dagen Laatste update: 21 december 2026
+37 dagen Laatste update: 21 december 2026
+79 dagen Laatste update: 21 december 2026
 Röntgen
-1 dagen Laatste update: 14 december 2026
-1 dagen Laatste update: 14 december 2026
-10 dagen Laatste update: 14 december 2026
+1 dagen Laatste update: 21 december 2026
+1 dagen Laatste update: 21 december 2026
+11 dagen Laatste update: 21 december 2026
 Botdichtheidsmeting DEXA meting
-94 dagen Laatste update: 14 december 2026
+95 dagen Laatste update: 21 december 2026
 Radiotherapie
 Behandeling
 HMC Antoniushove

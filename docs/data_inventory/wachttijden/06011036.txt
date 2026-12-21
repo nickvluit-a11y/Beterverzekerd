@@ -1,5 +1,5 @@
 source: https://www.bravis.nl/wachttijden
-fetched: 2026-12-17
+fetched: 2026-12-21
 
 Wachttijden | Bravis
 Markdown version Ga naar hoofdinhoud
@@ -23,7 +23,7 @@ Wachttijd actueel
 Wachttijd voor behandeling waarbij rekening gehouden wordt met diverse (interne) factoren, zoals bijvoorbeeld vakanties van medisch specialisten of extra inzet medewerkers.
 Polikliniekbezoek
 Polikliniek
-65
+60
 -
 Bariatrische chirurgie
 Omschrijving
@@ -35,7 +35,7 @@ Wachttijd actueel
 Wachttijd voor behandeling waarbij rekening gehouden wordt met diverse (interne) factoren, zoals bijvoorbeeld vakanties van medisch specialisten of extra inzet medewerkers.
 Polikliniekbezoek
 Polikliniek
-20
+14
 -
 Cardiologie
 Omschrijving
@@ -47,7 +47,7 @@ Wachttijd actueel
 Wachttijd voor behandeling waarbij rekening gehouden wordt met diverse (interne) factoren, zoals bijvoorbeeld vakanties van medisch specialisten of extra inzet medewerkers.
 Polikliniekbezoek
 Polikliniek
-23
+25
 -
 Chirurgie
 Omschrijving
@@ -59,7 +59,7 @@ Wachttijd actueel
 Wachttijd voor behandeling waarbij rekening gehouden wordt met diverse (interne) factoren, zoals bijvoorbeeld vakanties van medisch specialisten of extra inzet medewerkers.
 Polikliniekbezoek
 Polikliniek
-32
+24
 17
 Operatie aorta
 Behandeling
@@ -115,7 +115,7 @@ Wachttijd actueel
 Wachttijd voor behandeling waarbij rekening gehouden wordt met diverse (interne) factoren, zoals bijvoorbeeld vakanties van medisch specialisten of extra inzet medewerkers.
 Polikliniekbezoek
 Polikliniek
-29
+28
 -
 Spataderen
 Behandeling
@@ -135,7 +135,7 @@ Wachttijd actueel
 Wachttijd voor behandeling waarbij rekening gehouden wordt met diverse (interne) factoren, zoals bijvoorbeeld vakanties van medisch specialisten of extra inzet medewerkers.
 Polikliniekbezoek
 Polikliniek
-29
+34
 -
 Gynaecologie
 Omschrijving
@@ -147,7 +147,7 @@ Wachttijd actueel
 Wachttijd voor behandeling waarbij rekening gehouden wordt met diverse (interne) factoren, zoals bijvoorbeeld vakanties van medisch specialisten of extra inzet medewerkers.
 Polikliniekbezoek
 Polikliniek
-120
+118
 -
 Baarmoederverwijdering
 Behandeling
@@ -186,7 +186,7 @@ Wachttijd actueel
 Wachttijd voor behandeling waarbij rekening gehouden wordt met diverse (interne) factoren, zoals bijvoorbeeld vakanties van medisch specialisten of extra inzet medewerkers.
 Polikliniekbezoek
 Polikliniek
-35
+31
 -
 Keel-, Neus en Oorheelkunde (KNO)
 Omschrijving
@@ -222,7 +222,7 @@ Wachttijd actueel
 Wachttijd voor behandeling waarbij rekening gehouden wordt met diverse (interne) factoren, zoals bijvoorbeeld vakanties van medisch specialisten of extra inzet medewerkers.
 Polikliniekbezoek
 Polikliniek
-39
+28
 -
 Longgeneeskunde
 Omschrijving
@@ -234,7 +234,7 @@ Wachttijd actueel
 Wachttijd voor behandeling waarbij rekening gehouden wordt met diverse (interne) factoren, zoals bijvoorbeeld vakanties van medisch specialisten of extra inzet medewerkers.
 Polikliniekbezoek
 Polikliniek
-15
+12
 -
 Maag-, darm-, leverziekten
 Omschrijving
@@ -246,19 +246,19 @@ Wachttijd actueel
 Wachttijd voor behandeling waarbij rekening gehouden wordt met diverse (interne) factoren, zoals bijvoorbeeld vakanties van medisch specialisten of extra inzet medewerkers.
 Polikliniekbezoek
 Polikliniek
-140
+119
 -
 Gastroduodenoscopie
 Diagnostiek
-45
+56
 -
 Coloscopie
 Diagnostiek
-77
+100
 -
 Rectosigmoïdoscopie
 Diagnostiek
-42
+72
 -
 Neurologie
 Omschrijving
@@ -270,7 +270,7 @@ Wachttijd actueel
 Wachttijd voor behandeling waarbij rekening gehouden wordt met diverse (interne) factoren, zoals bijvoorbeeld vakanties van medisch specialisten of extra inzet medewerkers.
 Polikliniekbezoek
 Polikliniek
-73
+67
 -
 Neurochirurgie: herniaoperatie
 Behandeling
@@ -312,7 +312,7 @@ Wachttijd actueel
 Wachttijd voor behandeling waarbij rekening gehouden wordt met diverse (interne) factoren, zoals bijvoorbeeld vakanties van medisch specialisten of extra inzet medewerkers.
 Polikliniekbezoek
 Polikliniek
-20
+14
 -
 Totale heupoperatie
 Behandeling
@@ -360,7 +360,7 @@ Wachttijd actueel
 Wachttijd voor behandeling waarbij rekening gehouden wordt met diverse (interne) factoren, zoals bijvoorbeeld vakanties van medisch specialisten of extra inzet medewerkers.
 Polikliniekbezoek
 Polikliniek
-65
+60
 -
 Ruggenmerg- / neurostimulator
 -
@@ -379,7 +379,7 @@ Wachttijd actueel
 Wachttijd voor behandeling waarbij rekening gehouden wordt met diverse (interne) factoren, zoals bijvoorbeeld vakanties van medisch specialisten of extra inzet medewerkers.
 Polikliniekbezoek
 Polikliniek
-7
+24
 -
 Borstreconstructie
 -
@@ -420,34 +420,34 @@ Wachttijd actueel
 Wachttijd voor behandeling waarbij rekening gehouden wordt met diverse (interne) factoren, zoals bijvoorbeeld vakanties van medisch specialisten of extra inzet medewerkers.
 CT-scan
 Diagnostiek
-26
+29
 -
 DEXA-scan
 Diagnostiek
-45
+44
 -
 Mammografie
 Diagnostiek
-10
+8
 -
 Echografie
 Diagnostiek
-10
+16
 -
 Röntgenfoto
 -
 -
 MRI knie
 Diagnostiek
-28
+27
 -
 MRI rug
 Diagnostiek
-35
+40
 -
 Injectie onder echogeleide
 Diagnostiek
-11
+28
 -
 Reumatologie
 Omschrijving
@@ -459,7 +459,7 @@ Wachttijd actueel
 Wachttijd voor behandeling waarbij rekening gehouden wordt met diverse (interne) factoren, zoals bijvoorbeeld vakanties van medisch specialisten of extra inzet medewerkers.
 Polikliniekbezoek
 Polikliniek
-25
+29
 -
 Revalidatie
 Omschrijving
@@ -471,7 +471,7 @@ Wachttijd actueel
 Wachttijd voor behandeling waarbij rekening gehouden wordt met diverse (interne) factoren, zoals bijvoorbeeld vakanties van medisch specialisten of extra inzet medewerkers.
 Polikliniekbezoek
 Polikliniek
-38
+31
 -
 Slaapcentrum Bravis
 Omschrijving
