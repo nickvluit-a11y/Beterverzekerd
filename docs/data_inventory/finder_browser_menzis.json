@@ -4312,7 +4312,7 @@
     "zorgkaartNederlandId" : "3064143",
     "etalageInformatie" : [ ],
     "pakketten" : [ {
-      "contractStatus" : "IN_ONDERHANDELING",
+      "contractStatus" : "GECONTRACTEERD",
       "id" : "H231538222",
       "jaar" : 2027,
       "omzetplafond" : "ONBEKEND"
@@ -4560,7 +4560,8 @@
       }
     } ],
     "pakketten" : [ {
-      "contractStatus" : "IN_ONDERHANDELING",
+      "contractStatus" : "GECONTRACTEERD",
+      "opmerkingen" : "<h4>Plafond</h4> Wij hebben met deze zorgaanbieder een afspraak gemaakt over het maximale bedrag dat de zorgaanbieder per jaar bij ons in rekening mag brengen. Dit noemen we een omzetplafond. Heeft de zorgaanbieder het omzetplafond bereikt voor dat jaar? Dan kun je voor een nieuwe behandeling misschien niet meer naar deze zorgaanbieder. Neem dan contact op met onze afdeling Zorgadvies voor wachtlijstbemiddeling.",
       "id" : "H231538222",
       "jaar" : 2027,
       "omzetplafond" : "ONBEKEND"

@@ -1,4 +1,4 @@
-# Zorgzoeker zilveren_kruis (browser-verkenning 2026-12-15)
+# Zorgzoeker zilveren_kruis (browser-verkenning 2026-12-21)
 
 - start: https://www.zilverenkruis.nl/consumenten/zorgzoeker
 - zoekpagina: https://www.zilverenkruis.nl/consumenten/zorgzoeker
@@ -48,7 +48,7 @@ Plaats of postcode
 - #Basisverzekering-button: TimeoutError
 
 - na zoeken: https://www.zilverenkruis.nl/consumenten/zorgzoeker
-- zichtbare tekst: 2,391 tekens
+- zichtbare tekst: 2,483 tekens
 - JSON-antwoorden voor/na zoeken: 0/2
 
 ## JSON-antwoorden na het zoeken (grootste eerst)
