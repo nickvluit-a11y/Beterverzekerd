@@ -1,11 +1,12 @@
 # Contractpagina's ophalen
 
-Laatste run: 2026-12-21.
+Laatste run: 2026-12-24.
 
 | AGB | resultaat | URL |
 |---|---|---|
 | 06010619 | fout: not fetching https://www.meandermc.nl/praktische-informatie/kosten-en-vergoedingen/zorgverzekeraars-en-meander: robots.t | https://www.meandermc.nl/praktische-informatie/kosten-en-vergoedingen/zorgverzekeraars-en-meander |
 | 06020502 | fout: 404 Client Error: Not Found for url: https://www.radboudumc.nl/patientenzorg/uw-afspraak/zorgverzekering/kosten-van-zorg | https://www.radboudumc.nl/patientenzorg/uw-afspraak/zorgverzekering/kosten-van-zorg/wordt-mijn-behandeling-vergoed/heeft-uw-zorgverzekeraar-een-contract-met-het-radboudumc-voor-2026 |
+| 06010518 | fout: not fetching https://www.cwz.nl/naar-het-ziekenhuis/ziektekosten-en-rekeningen/wordt-mijn-zorg-vergoed: robots.txt disal | https://www.cwz.nl/naar-het-ziekenhuis/ziektekosten-en-rekeningen/wordt-mijn-zorg-vergoed |
 | 06010420 | fout: 403 Client Error: Forbidden for url: https://www.isala.nl/praktische-informatie/prijzen-rekening-en-uw-verzekering/contr | https://www.isala.nl/praktische-informatie/prijzen-rekening-en-uw-verzekering/contracten-met-zorgverzekeraars/ |
 | 06010534 | fout: not fetching https://www.geldersevallei.nl/over-zgv/onderhandelingen-zorgverzekeraars: robots.txt unreachable: SSLError | https://www.geldersevallei.nl/over-zgv/onderhandelingen-zorgverzekeraars |
 | 06010530 | fout: 404 Client Error: Not Found for url: https://www.skbwinterswijk.nl/afspraken-zorgverzekeraars-2026 | https://www.skbwinterswijk.nl/afspraken-zorgverzekeraars-2026 |
@@ -17,7 +18,7 @@ Laatste run: 2026-12-21.
 | 06010205 | fout: 404 Client Error: Not Found for url: https://www.frisiusmc.nl/patienten-en-bezoekers/afspraak-en-opname/kosten-en-verzek | https://www.frisiusmc.nl/patienten-en-bezoekers/afspraak-en-opname/kosten-en-verzekeringen/$11538/$11759/Gecontracteerde%20zorgverzekeraars%202026.pdf |
 | 06010210 | fout: 404 Client Error: Not Found for url: https://www.frisiusmc.nl/patienten-en-bezoekers/afspraak-en-opname/kosten-en-verzek | https://www.frisiusmc.nl/patienten-en-bezoekers/afspraak-en-opname/kosten-en-verzekeringen/$11538/$11759/Gecontracteerde%20zorgverzekeraars%202026.pdf |
 | 06010110 | fout: not fetching https://www.ommelanderziekenhuis.nl/een-behandeling/kosten-ziekenhuiszorg/welke-zorgverzekeraars-hebben-een | https://www.ommelanderziekenhuis.nl/een-behandeling/kosten-ziekenhuiszorg/welke-zorgverzekeraars-hebben-een-contract-met-ons-ziekenhuis |
-| 06010620 | ok (html, 22 tabellen) | https://www.antoniusziekenhuis.nl/kosten-en-zorgverzekering/contracten-met-zorgverzekeraars |
+| 06010620 | ok (html, 34 tabellen) | https://www.antoniusziekenhuis.nl/kosten-en-zorgverzekering/contracten-met-zorgverzekeraars |
 | 06080701 | ok (pdf, 1 tabellen) | https://www.avl.nl/media/m0lbs1su/avl_contracten-zorgverzekeraars-2027-versie-3-november-2026.pdf |
 | 06020602 | ok (html, 0 tabellen) | https://www.umcutrecht.nl/nl/budgetpolissen |
 | 06010618 | ok (html, 0 tabellen) | https://www.diakonessenhuis.nl/nieuws/stand-zaken-contracten-zorgverzekeraars-2027 |
@@ -26,7 +27,6 @@ Laatste run: 2026-12-21.
 | 06010855 | ok (html, 2 tabellen) | https://www.ghz.nl/uw-bezoek/patientenzaken/kosten-en-verzekeringen/zorgverzekeraars/gecontracteerde-verzekeraars-2026/ |
 | 06011032 | ok (html, 0 tabellen) | https://www.bernhoven.nl/kosten-en-zorgverzekering/contracten-met-zorgverzekeraars/ |
 | 06010509 | ok (html, 0 tabellen) | https://www.slingeland.nl/contracten-met-zorgverzekeraars-voor-2026 |
-| 06010518 | ok (html, 0 tabellen) | https://www.cwz.nl/naar-het-ziekenhuis/ziektekosten-en-rekeningen/wordt-mijn-zorg-vergoed |
 | 06010419 | ok (html, 2 tabellen) | https://www.mst.nl/zorgkosten/zorgverzekering-2027 |
 | 06010421 | ok (html, 0 tabellen) | https://www.zgt.nl/praktische-informatie/tarieven-en-zorgverzekeringen/zorgverzekeraars-en-overeenkomsten/ |
 | 06011002 | ok (html, 1 tabellen) | https://www.maasziekenhuispantein.nl/praktische-informatie/kosten-ziekenhuiszorg/contracten-met-zorgverzekeraars/ |

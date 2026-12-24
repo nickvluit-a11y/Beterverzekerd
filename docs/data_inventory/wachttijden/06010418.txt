@@ -1,5 +1,5 @@
 source: https://www.saxenburgh.nl/onze-zorg/wachttijden
-fetched: 2026-12-21
+fetched: 2026-12-24
 
 Wachttijden - Saxenburgh
 Wij, en derde partijen, maken op onze website gebruik van cookies.
@@ -40,6 +40,7 @@ Saxenburgh Polikliniek Westerhaar
 Dialysecentrum Hardenberg
 Open MRI Nederland
 Saxenburgh Revalidatiecentrum
+Saxenburgh Polikliniek Kaakchirurgie
 Binnen alle ouderenzorg locaties
 Aleida Kramer
 Marsch Kruserbrink
@@ -89,7 +90,7 @@ W
 X
 Y
 Z
-Wachttijden in dagen. Actuele wachttijden per 15 december 2026 .
+Wachttijden in dagen. Actuele wachttijden per 21 december 2026 .
 Anesthesiologie-pijngeneeskunde
 Omschrijving
 Hardenberg
@@ -109,26 +110,25 @@ Westerhaar
 Dedemsvaart
 Behandeling
 Hartkatheterisatie
-23
+17
 Pacemaker implantatie
-14
+15
 Diagnostiek
 Hartecho
-3
-2
+7
+23
 Hartfilm bij inspanning
 1
-2
 Hartfilm in rust
 0
-2
-1
+16
+14
 Polikliniek
 Cardiologie
-2
-24
-21
-45
+10
+16
+14
+38
 Pijn op de borst
 7
 Ritme- en geleidingsstoornissen (hartkloppingen)
@@ -144,47 +144,47 @@ Behandeling
 (vaat)chirurgische behandeling spataderen (heelkunde)
 23
 Galblaasverwijdering
-34
+30
 Operatieve behandeling goedaardige aandoeningen van/rondom de anus (heelkunde)
-34
+30
 Operatieve behandeling liesbreuk (hernia inguinalis/ hernia femoralis) (heelkunde)
-38
+37
 Operatieve behandeling navelbreuk (hernia umbilicalis) bij volwassenen (heelkunde)
-34
+30
 Operatieve verwijdering borstkanker
-34
+30
 Spataderbehandeling m.b.v. vnus
 23
 Diagnostiek
 Doppler
-2
+9
 Polikliniek
 Bariatrie
-52
+45
 Chirurgie
-14
+8
 Gespecialiseerde wondzorg
-3
-Kleine verrichting pok (poliklinische operatiekamer)
-28
-Liesbreuk
-14
-Mammapolikliniek
-4
-Proctologie
-28
-Prolaps/fecale incontinentie
 9
+Kleine verrichting pok (poliklinische operatiekamer)
+31
+Liesbreuk
+8
+Mammapolikliniek
+3
+Proctologie
+31
+Prolaps/fecale incontinentie
+17
 Schildklierproblemen
-63
+56
 Symptomatisch galsteenlijden
-14
+8
 Vaatchirurgie
-15
+25
 Varices/veneuze insufficiëntie
-77
+30
 Vasectomie
-28
+45
 Dermatologie
 Omschrijving
 Hardenberg
@@ -194,9 +194,9 @@ Westerhaar
 Dedemsvaart
 Polikliniek
 Dermatologie
-87
-87
-87
+88
+88
+88
 Dermatologie - oncologie (verdachte plek)
 7
 Diagnostiek
@@ -208,19 +208,19 @@ Westerhaar
 Dedemsvaart
 Diagnostiek
 Ct-scan (radiologie)
-10
-Dexa scan
 3
+Dexa scan
+22
 Duplex onderzoeken, dubbelzijdig
-23
-Duplex onderzoeken, enkelzijdig
-23
-Echografie
 16
+Duplex onderzoeken, enkelzijdig
+16
+Echografie
+15
 Mammografie (radiologie)
 3
 Mammografie normale groep
-4
+3
 Mri bekken
 23
 Mri hersenen
@@ -238,7 +238,7 @@ Röntgen (radiologie)
 0
 0
 Röntgen oesophagus
-10
+24
 Thorax/skelet onderzoeken
 0
 0
@@ -256,19 +256,19 @@ Westerhaar
 Dedemsvaart
 Polikliniek
 Geheugenpoli
-38
-44
-49
+28
+37
+50
 Geriatrie
-31
+24
 77
-10
+16
 Osteoporose
 43
 Polifarmacie
-31
+24
 Valpoli
-77
+80
 Gynaecologie
 Omschrijving
 Hardenberg
@@ -278,67 +278,67 @@ Westerhaar
 Dedemsvaart
 Behandeling
 Baarmoederverwijdering
-86
+80
 Baarmoederverwijdering met andere ingre(e)p(en)
-58
+52
 Intra uterine inseminatie
-88
+71
 Operatieve behandeling urine-incontinentie en/of verzakking bij vrouw (gynaecologie)
-86
+80
 Sterilisatie vrouw
-72
+64
 Diagnostiek
 Baarmoederhalsafwijkingen uitstrijkje (gynaecologie)
 14
 Polikliniek
 Buikpijn
-88
-85
-89
+71
+78
+79
 Endometriose
-67
-67
-67
+60
+60
+60
 Gynaecologie
-88
-85
-89
+71
+78
+79
 Gynaecologische echo
-88
-85
-89
+71
+78
+79
 Gynaecologische oncologie
 7
 7
 7
 Infertiliteit
-88
-85
-89
+71
+78
+79
 Menopauzale klachten
-108
-108
-108
+104
+104
+104
 Menstruatiestoornis
-88
-85
-89
+71
+78
+79
 Postmenopauzaal bloedverlies
-88
-85
-89
+71
+78
+79
 Prolaps en incontinentie voor de vrouw
-88
-85
-89
+71
+78
+79
 Spiraal plaatsen
-88
-85
-89
+71
+78
+79
 Verzakking bij de vrouw
-88
-85
-89
+71
+78
+79
 Interne geneeskunde
 Omschrijving
 Hardenberg
@@ -369,26 +369,26 @@ Westerhaar
 Dedemsvaart
 Diagnostiek
 Ecg bj kinderen <18 jaar
-28
+22
 37
 Polikliniek
 Ha ecg < 18 jaar
-28
+22
 37
 Kindergeneeskunde
-28
+22
 37
-38
+31
 Kindergeneeskunde - algemeen
-35
+56
 Kindergeneeskunde - cardiologie
-28
+22
 Kindergeneeskunde - interne geneeskunde
-28
+22
 Kindergeneeskunde - neurologie
-28
+22
 Kindergeneeskunde - orthopedie
-28
+22
 KNO-heelkunde
 Omschrijving
 Hardenberg
@@ -398,25 +398,25 @@ Westerhaar
 Dedemsvaart
 Behandeling
 Anti-snurkbehandeling (operatieve behandeling) (kno)
-83
+77
 Flapoorcorrecties
-83
+77
 Neustussenschotcorrectie
-83
+77
 Ooroperaties (overig)
-83
+77
 Operatie aan bijholten
-83
+77
 Stembandoperaties
-83
+77
 Tonsillectomie en/of adenotomie (kno)
-83
+84
 Trommelvliesbuisjes plaatsen
-34
+35
 Trommelvliessluiting
-97
+108
 Verwijdering van neus- en/of keelamandelen(kind)
-34
+35
 Polikliniek
 Aangezichtsverlamming
 1
@@ -425,33 +425,33 @@ Acuut ontstane enkelzijdige slechthorendheid
 1
 1
 Bloedneus
-21
-36
+31
+16
 Duizeligheid
-21
-36
+31
+16
 Keelklachten
-21
-36
+31
+16
 Kno
-21
-36
+31
+16
 Kno
-79
+80
 Kno - doofheid en gehoorverlies
-64
+71
 Kno aandoeningen kind
-21
-36
+31
+16
 Neuspassageklachten
-21
-36
+31
+16
 Snurken
-21
-36
+31
+16
 Toonspraakaudiometrie consult kno
-79
-64
+80
+71
 Longziekten
 Omschrijving
 Hardenberg
@@ -461,48 +461,48 @@ Westerhaar
 Dedemsvaart
 Behandeling
 Anti-snurkbehandeling (cpap)
-28
+23
 Diagnostiek
-22
+21
 Polygrafie
-3
+66
 Slaapapnoe diagnostisch onderzoek / screening
-28
+23
 Slaaponderzoek / polysomnografie (longgeneeskunde)
-28
+23
 Spirometrie
 1
-7
-21
+1
+14
 Spirometrie met medicatie
 1
 7
-21
+14
 Vo2-max
-36
+29
 Polikliniek
 Astma
-1
-1
-1
-1
+14
+14
+14
+14
 Bloed ophoesten,verdenking kanker
 1
 Kortademigheid/copd
-1
-1
-1
-1
+14
+14
+14
+14
 Longgeneeskunde
-1
-1
-1
+14
+14
+14
 Longgeneeskunde - algemeen
-1
+14
 Slaapapneu
-28
-28
-28
+23
+23
+23
 Verdenking maligniteit (afwijkende longfoto)
 1
 1
@@ -517,9 +517,9 @@ Westerhaar
 Dedemsvaart
 Diagnostiek
 Dikkedarmonderzoek met slaapmedicijnen
-9
+21
 Maagonderzoek met slaapmedicijnen
-14
+22
 Maagonderzoek op de polikliniek
 14
 Polikliniek
@@ -534,20 +534,20 @@ Westerhaar
 Dedemsvaart
 Diagnostiek
 Eeg
-4
+14
 Emg
-24
+17
 Polikliniek
 Geheugen poli
-227
+230
 Nazorgpoli cva patiënten
 9
 Neurologie
-227
-227
-227
+230
+230
+230
 Tia analyse
-3
+2
 Oogheelkunde
 Omschrijving
 Hardenberg
@@ -557,13 +557,13 @@ Westerhaar
 Dedemsvaart
 Behandeling
 Staaroperatie
-28
+29
 Polikliniek
 Oogheelkunde
 274
 274
 Verwijzing staar
-37
+39
 Orthopedie
 Omschrijving
 Hardenberg
@@ -573,20 +573,20 @@ Westerhaar
 Dedemsvaart
 Behandeling
 Kijkoperatie knie
-34
+46
 Operatie van de meniscus en/of kniebanden
-45
+46
 Totale heup operatie
-35
+46
 Totale knie operatie
-35
+46
 Polikliniek
 Acute letsels sportspreekuur
 0
 Chronisch letsel sportspreekuur
 14
 Heupdysplasie bij pasgeborene
-24
+25
 Knie- of heupprothese
 14
 14
@@ -601,7 +601,7 @@ Orthopedie
 14
 14
 Schouderpoli
-58
+59
 Sportspreekuur
 14
 Plastische chirurgie
@@ -615,9 +615,9 @@ Behandeling
 Behandeling cts
 45
 Dupuytren
-42
+43
 Operatieve borstreconstructie (plastische chirurgie)
-42
+43
 Triggerfingerrelease (plastische chirurgie)
 45
 Polikliniek
@@ -648,7 +648,7 @@ Jicht/monoartritis
 Pmr(polymyalgia reumatica)/artritis temporalis (rca)
 14
 Polyartritis (ra/systeemziekten/artritis psoriatica)
-140
+30
 Reumatologie
 140
 Schouderproblematiek
@@ -671,15 +671,15 @@ Revalidatie na beroerte (revalidatiegeneeskunde)
 14
 Polikliniek
 Kinderrevalidatie
-77
-Revalidatie
-45
-38
-Schoenenspreekuur
-39
-52
-Technisch spreekuur
 70
+Revalidatie
+42
+52
+Schoenenspreekuur
+32
+73
+Technisch spreekuur
+63
 Sportgeneeskunde
 Omschrijving
 Hardenberg
@@ -689,11 +689,11 @@ Westerhaar
 Dedemsvaart
 Polikliniek
 Groot sportmedisch onderzoek sportgeneeskunde
-74
+69
 Sportgeneeskunde
-42
+39
 Sportrevalidatie na covid-19
-42
+39
 Urologie
 Omschrijving
 Hardenberg
@@ -703,34 +703,34 @@ Westerhaar
 Dedemsvaart
 Behandeling
 Besnijdenis als zelfstandige verrichting (urologie, heelkunde)
-31
+38
 Operatieve behandeling bij vergrote prostaat (urologie)
-31
+38
 Operatieve behandeling blaaskanker
-20
+25
 Operatieve behandeling urine-incontinentie en/of blaasverzakking bij man (urologie)
-59
+53
 Sterilisatie man als zelfstandige verrichting (urologie, heelkunde)
-364
+365
 Polikliniek
 Analyse afwijking balzak
-77
+64
 Hematurie macroscopisch
-28
+21
 Hematurie microscopisch
-98
+94
 Incontinentie
-105
+92
 Mictieklachten bij mannen/luts (lower urinary tract syptoms)
-100
+85
 Niet ingedaalde testis
-100
+85
 Recidiverende of chronische urineweginfecties
-98
+94
 Urologie
-100
+85
 Verdachte prostaat
-23
+17
 Verloskunde
 Omschrijving
 Hardenberg

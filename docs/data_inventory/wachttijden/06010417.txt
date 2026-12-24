@@ -1,5 +1,5 @@
 source: https://www.dz.nl/patient/wachttijden
-fetched: 2026-12-21
+fetched: 2026-12-24
 
 Wachttijden
 Laat de tekst voorlezen met ReadSpeaker webReader
@@ -26,7 +26,7 @@ Vindt u de wachttijd te lang? Neem dan contact op met uw zorgverzekeraar en vraa
 Ziekenhuischeck
 Op Ziekenhuischeck.nl kunt u informatie over ziekenhuizen bekijken en vergelijken. Bijvoorbeeld over wachttijden, kwaliteit en behandelresultaten.
 Deze pagina is op
-15 december 2026
+22 december 2026
 voor het laatst geactualiseerd.
 Borstcentrum
 Omschrijving
@@ -62,7 +62,7 @@ Wachttijd tot
 Omschrijving
 Dermatologie
 Wachttijd
-82 dagen
+71 dagen
 Type
 Polikliniek
 Wachttijd tot
@@ -83,7 +83,7 @@ Wachttijd tot
 Omschrijving
 Geriatrie
 Wachttijd
-33 dagen
+44 dagen
 Type
 Polikliniek
 Wachttijd tot
@@ -154,7 +154,7 @@ Wachttijd tot
 Omschrijving
 Carpaal tunnel syndroom
 Wachttijd
-50 dagen
+43 dagen
 Type
 Behandeling
 Wachttijd tot
@@ -162,14 +162,14 @@ Eerste behandeling
 Omschrijving
 Galblaas
 Wachttijd
-68 dagen
+80 dagen
 Type
 Behandeling
 Wachttijd tot
 Omschrijving
 Heelkunde
 Wachttijd
-5 dagen
+18 dagen
 Type
 Polikliniek
 Wachttijd tot
@@ -177,7 +177,7 @@ Eerste afspraak
 Omschrijving
 Heelkunde - vaatpoli
 Wachttijd
-36 dagen
+24 dagen
 Type
 Polikliniek
 Wachttijd tot
@@ -185,7 +185,7 @@ Eerste afspraak
 Omschrijving
 Liesbreuk
 Wachttijd
-64 dagen
+82 dagen
 Type
 Behandeling
 Wachttijd tot
@@ -205,7 +205,7 @@ Wachttijd tot
 Omschrijving
 Interne geneeskunde
 Wachttijd
-11 dagen
+23 dagen
 Type
 Polikliniek
 Wachttijd tot
@@ -249,7 +249,7 @@ Eerste behandeling
 Omschrijving
 Oorbuisjes
 Wachttijd
-12 dagen
+22 dagen
 Type
 Behandeling
 Wachttijd tot
@@ -274,7 +274,7 @@ Wachttijd tot
 Omschrijving
 Kindergeneeskunde
 Wachttijd
-38 dagen
+24 dagen
 Type
 Polikliniek
 Wachttijd tot
@@ -308,7 +308,7 @@ Wachttijd tot
 Omschrijving
 Coloscopie
 Wachttijd
-45 dagen
+25 dagen
 Type
 Onderzoek
 Wachttijd tot
@@ -316,7 +316,7 @@ Eerste onderzoek
 Omschrijving
 Gastroscopie
 Wachttijd
-36 dagen
+43 dagen
 Type
 Onderzoek
 Wachttijd tot
@@ -366,7 +366,7 @@ Wachttijd tot
 Omschrijving
 Neurologie
 Wachttijd
-89 dagen
+93 dagen
 Type
 Polikliniek
 Wachttijd tot
@@ -387,7 +387,7 @@ Eerste afspraak
 Omschrijving
 Staaroperatie
 Wachttijd
-78 dagen
+82 dagen
 Type
 Behandeling
 Wachttijd tot
@@ -400,7 +400,7 @@ Wachttijd tot
 Omschrijving
 Een nieuwe knie
 Wachttijd
-107 dagen
+114 dagen
 Type
 Behandeling
 Wachttijd tot
@@ -408,7 +408,7 @@ De eerste behandeling
 Omschrijving
 Kijkoperatie van de knie
 Wachttijd
-69 dagen
+77 dagen
 Type
 Behandeling
 Wachttijd tot
@@ -424,7 +424,7 @@ Eerste afspraak
 Omschrijving
 Totale heupoperatie
 Wachttijd
-80 dagen
+91 dagen
 Type
 Behandeling
 Wachttijd tot
@@ -437,7 +437,7 @@ Wachttijd tot
 Omschrijving
 Pijncentrum Oost-Nederland
 Wachttijd
-25 dagen
+30 dagen
 Type
 Polikliniek
 Wachttijd tot
@@ -466,7 +466,7 @@ Eerste afspraak
 Omschrijving
 Ziekte van Dupuytren
 Wachttijd
-63 dagen
+14 dagen
 Type
 Behandeling
 Wachttijd tot
@@ -478,7 +478,7 @@ Wachttijd tot
 Omschrijving
 CT-onderzoek
 Wachttijd
-39 dagen
+55 dagen
 Type
 Onderzoek
 Wachttijd tot
@@ -486,7 +486,7 @@ Eerste onderzoek
 Omschrijving
 Echografie
 Wachttijd
-43 dagen
+40 dagen
 Type
 Onderzoek
 Wachttijd tot
@@ -597,7 +597,7 @@ Wachttijd tot
 Omschrijving
 Prostaatoperatie
 Wachttijd
-63 dagen
+57 dagen
 Type
 Behandeling
 Wachttijd tot
@@ -612,7 +612,7 @@ Eerste behandeling
 Omschrijving
 Urologie
 Wachttijd
-72 dagen
+58 dagen
 Type
 Polikliniek
 Wachttijd tot

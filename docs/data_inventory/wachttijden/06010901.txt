@@ -1,5 +1,5 @@
 source: https://www.adrz.nl/opname-en-bezoek/wachttijden-adrz/
-fetched: 2026-12-21
+fetched: 2026-12-24
 
 Adrz - Wachttijden Adrz
 oEmbed (JSON)
@@ -16,7 +16,7 @@ Laat de tekst voorlezen met ReadSpeaker webReader
 Lees voor
 Wachttijden Adrz
 Het kan zijn dat u even moet wachten voor u in het ziekenhuis terecht kunt voor uw afspraak, behandeling of onderzoek. Op deze pagina ziet u hoeveel dagen deze wachttijd is. De aangegeven wachttijden zijn de gemiddelde tijden per specialisme. De wachttijd voor een specifieke specialist kan dus afwijken van de vermelde wachttijd.
-Het overzicht is voor het laatst bijgewerkt op: 9 december 2026.
+Het overzicht is voor het laatst bijgewerkt op: 23 december 2026.
 Wachttijd tot afspraak polikliniek
 Dit is het aantal dagen dat u moet wachten vanaf het moment dat u de afspraak maakt tot het moment dat u terecht kunt bij de betreffende polikliniek.
 Bekijk de gemiddelde wachttijd voor uw afspraak in de polikliniek
@@ -128,73 +128,73 @@ Zorgdomein
 Zorgverlenersportaal
 Mijn Adrz
 
-[linked document: https://www.adrz.nl/app/uploads/2026/12/Wachttijden_website_09-12-26.pdf]
+[linked document: https://www.adrz.nl/app/uploads/2026/12/Wachttijden_website_23-12-26.pdf]
 Wachtdagen polikliniek en diagnostiek
-Polikliniek 4-12-2026 04:52:45
+Polikliniek 21-12-2026 04:58:13
 Wachttijden Cardiologie Locatie Omschrijving Aantal wachtdagen
-ADRZ, locatie Spreekuur 20
+ADRZ, locatie Spreekuur 22
 Goes
-ADRZ, locatie Spreekuur 13
+ADRZ, locatie Spreekuur 16
 Vlissingen
 Wachttijden Chirurgie Locatie Omschrijving Aantal wachtdagen
-ADRZ, locatie Spreekuur 25
+ADRZ, locatie Spreekuur 16
 Goes
-ADRZ, locatie Spreekuur 6
+ADRZ, locatie Spreekuur 8
 Vlissingen
 Wachttijden Dermatologie Locatie Omschrijving Aantal wachtdagen
-ADRZ, locatie Spreekuur 19
+ADRZ, locatie Spreekuur 39
 Goes
 Wachttijden Geriatrie Locatie Omschrijving Aantal wachtdagen
-ADRZ, locatie Spreekuur 26
+ADRZ, locatie Spreekuur 57
 Goes
-ADRZ, locatie Spreekuur 33
+ADRZ, locatie Spreekuur 25
 Vlissingen
 Wachttijden Gynaecologie Locatie Omschrijving Aantal wachtdagen
-ADRZ, locatie Spreekuur 91
-Goes
-ADRZ, locatie Spreekuur 73
-Vlissingen
-Wachttijden Interne Geneeskunde Locatie Omschrijving Aantal wachtdagen
-ADRZ, locatie Spreekuur 46
-Goes
-ADRZ, locatie Spreekuur 54
-Vlissingen
-ADRZ, locatie Spreekuur 74
-Zierikzee
-Wachttijden Interne Geneeskunde Locatie Omschrijving Aantal wachtdagen
-hematologie/oncologie
-ADRZ, locatie Spreekuur 13
-Goes
-ADRZ, locatie Spreekuur 17
-Vlissingen
-Wachttijden Interne Geneeskunde Locatie Omschrijving Aantal wachtdagen
-nefrologie
-ADRZ, locatie Spreekuur 7
-Goes
-ADRZ, locatie Spreekuur 45
-Vlissingen
-Wachttijden Keel-Neus-Oor Heelkunde Locatie Omschrijving Aantal wachtdagen
-ADRZ, locatie Spreekuur 11
-Goes
-ADRZ, locatie Spreekuur 5
-Vlissingen
-Wachttijden Keel-Neus-Oor Heelkunde Locatie Omschrijving Aantal wachtdagen
-combinatieafspraak/kno/audiometrie
-ADRZ, locatie Spreekuur 6
-Goes
-ADRZ, locatie Spreekuur 4
-Vlissingen
-08 dec 2026 © ADRZ
-
-Wachttijden Kindergeneeskunde Locatie Omschrijving Aantal wachtdagen
-ADRZ, locatie Spreekuur 91
+ADRZ, locatie Spreekuur 84
 Goes
 ADRZ, locatie Spreekuur 56
 Vlissingen
-Wachttijden Longgeneeskunde Locatie Omschrijving Aantal wachtdagen
-ADRZ, locatie Spreekuur 31
+Wachttijden Interne Geneeskunde Locatie Omschrijving Aantal wachtdagen
+ADRZ, locatie Spreekuur 36
 Goes
-ADRZ, locatie Spreekuur 11
+ADRZ, locatie Spreekuur 59
+Vlissingen
+ADRZ, locatie Spreekuur 71
+Zierikzee
+Wachttijden Interne Geneeskunde Locatie Omschrijving Aantal wachtdagen
+hematologie/oncologie
+ADRZ, locatie Spreekuur 8
+Goes
+ADRZ, locatie Spreekuur 15
+Vlissingen
+Wachttijden Interne Geneeskunde Locatie Omschrijving Aantal wachtdagen
+nefrologie
+ADRZ, locatie Spreekuur 18
+Goes
+ADRZ, locatie Spreekuur 35
+Vlissingen
+Wachttijden Keel-Neus-Oor Heelkunde Locatie Omschrijving Aantal wachtdagen
+ADRZ, locatie Spreekuur 17
+Goes
+ADRZ, locatie Spreekuur 15
+Vlissingen
+Wachttijden Keel-Neus-Oor Heelkunde Locatie Omschrijving Aantal wachtdagen
+combinatieafspraak/kno/audiometrie
+ADRZ, locatie Spreekuur 8
+Goes
+ADRZ, locatie Spreekuur 14
+Vlissingen
+22 dec 2026 © ADRZ
+
+Wachttijden Kindergeneeskunde Locatie Omschrijving Aantal wachtdagen
+ADRZ, locatie Spreekuur 57
+Goes
+ADRZ, locatie Spreekuur 60
+Vlissingen
+Wachttijden Longgeneeskunde Locatie Omschrijving Aantal wachtdagen
+ADRZ, locatie Spreekuur 21
+Goes
+ADRZ, locatie Spreekuur 29
 Vlissingen
 Wachttijden Maag-, Darm- en Locatie Omschrijving Aantal wachtdagen
 Leverziekten
@@ -203,81 +203,81 @@ Goes
 ADRZ, locatie Spreekuur 91
 Vlissingen
 Wachttijden Neurochirurgie Locatie Omschrijving Aantal wachtdagen
-ADRZ, locatie Spreekuur 66
+ADRZ, locatie Spreekuur 70
 Goes
 ADRZ, locatie Spreekuur 91
 Vlissingen
 Wachttijden Neurologie Locatie Omschrijving Aantal wachtdagen
-ADRZ, locatie Spreekuur 17
+ADRZ, locatie Spreekuur 15
 Goes
-ADRZ, locatie Spreekuur 14
+ADRZ, locatie Spreekuur 18
 Vlissingen
-ADRZ, locatie Spreekuur 49
+ADRZ, locatie Spreekuur 32
 Zierikzee
 Wachttijden Oogheelkunde Locatie Omschrijving Aantal wachtdagen
 ADRZ, locatie Spreekuur 91
 Goes
-ADRZ, locatie Spreekuur 33
+ADRZ, locatie Spreekuur 17
 Vlissingen
 Wachttijden Oogheelkunde Locatie Omschrijving Aantal wachtdagen
 combinatieafspraak/cataract
-ADRZ, locatie Spreekuur 60
+ADRZ, locatie Spreekuur 16
 Goes
-ADRZ, locatie Spreekuur 41
+ADRZ, locatie Spreekuur 57
 Vlissingen
 Wachttijden Orthopedie Locatie Omschrijving Aantal wachtdagen
-ADRZ, locatie Spreekuur 11
-Goes
-ADRZ, locatie Spreekuur 4
-Vlissingen
-Wachttijden Pijngeneeskunde Locatie Omschrijving Aantal wachtdagen
-ADRZ, locatie Spreekuur 53
+ADRZ, locatie Spreekuur 22
 Goes
 ADRZ, locatie Spreekuur 14
 Vlissingen
+Wachttijden Pijngeneeskunde Locatie Omschrijving Aantal wachtdagen
+ADRZ, locatie Spreekuur 43
+Goes
+ADRZ, locatie Spreekuur 9
+Vlissingen
 Wachttijden Plastische chirurgie Locatie Omschrijving Aantal wachtdagen
-ADRZ, locatie Spreekuur 55
+ADRZ, locatie Spreekuur 44
 Goes
 Wachttijden Reumatologie Locatie Omschrijving Aantal wachtdagen
-ADRZ, locatie Spreekuur 10
+ADRZ, locatie Spreekuur 21
 Goes
-08 dec 2026 © ADRZ
+22 dec 2026 © ADRZ
 
-Wachttijden Reumatologie ADRZ, locatie Spreekuur 14
+Wachttijden Reumatologie ADRZ, locatie Spreekuur 18
 Vlissingen
 Wachttijden Sportgeneeskunde Locatie Omschrijving Aantal wachtdagen
 ADRZ, locatie Spreekuur 91
 Goes
 Wachttijden Urologie Locatie Omschrijving Aantal wachtdagen
-ADRZ, locatie Spreekuur 91
+ADRZ, locatie Spreekuur 56
 Goes
-ADRZ, locatie Spreekuur 19
+ADRZ, locatie Spreekuur 21
 Vlissingen
-Diagnostiek 8-12-2026 03:31:56
+Diagnostiek 22-12-2026 04:59:39
 Wachttijden Gastroscopie Locatie Omschrijving Aantal wachtdagen
-Goes Spreekuur 21
-Vlissingen Spreekuur 41
+Goes Spreekuur 22
+Vlissingen Spreekuur 34
 Wachttijden CT-scan(CT abdomen met Locatie Omschrijving Aantal wachtdagen
 contrast (A10))
-GOE Spreekuur 2
-VLI Spreekuur 3
+GOE Spreekuur 17
+VLI Spreekuur 30
 Wachttijden Dexa-scan(Dexa Scan) Locatie Omschrijving Aantal wachtdagen
-VLI Spreekuur 42
+VLI Spreekuur 37
 Wachttijden Echografie(Echo Locatie Omschrijving Aantal wachtdagen
 Bovenbuik)
-GOE Spreekuur 6
-VLI Spreekuur 8
+GOE Spreekuur 13
+VLI Spreekuur 14
 Wachttijden Mammografie Locatie Omschrijving Aantal wachtdagen
 (Mammografie Tomosynthese
-VLI Spreekuur 7
+VLI Spreekuur 9
 (Mammapoli) Links)
 Wachttijden MRI-scan(MR hersenen) Locatie Omschrijving Aantal wachtdagen
-GOE Spreekuur 4
-VLI Spreekuur 14
+GOE Spreekuur 17
+VLI Spreekuur 21
 Wachttijden MRI-scan(MR lwk) Locatie Omschrijving Aantal wachtdagen
-GOE Spreekuur 26
-VLI Spreekuur 16
+GOE Spreekuur 19
+VLI Spreekuur 20
 Wachttijden Röntgenfoto(Thorax) Locatie Omschrijving Aantal wachtdagen
 GOE Spreekuur 1
 VLI Spreekuur 1
-08 dec 2026 © ADRZ
+22 dec 2026 © ADRZ

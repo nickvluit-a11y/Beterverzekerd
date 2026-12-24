@@ -1,5 +1,5 @@
 source: https://www.maasstadziekenhuis.nl/wachttijden/wachttijd-behandelingen
-fetched: 2026-12-21
+fetched: 2026-12-24
 
 Wachttijd behandelingen Maasstad Ziekenhuis
 Wachttijden
@@ -35,71 +35,71 @@ Carpaal Tunnel Syndroom (Neurochirurgie)
 6
 38
 Carpaal Tunnel Syndroom (Orthopedie, Plastische Chirurgie)
-7
-44
+13
+85
 Dupuytren
-20
-136
+8
+53
 Galblaas
-5
-31
-Hernia
-9
-59
-Incontinentie vrouw
 7
-49
+43
+Hernia
+8
+54
+Incontinentie vrouw
+8
+54
 IUI Intra-Uteriene Inseminatie - Gynaecologie
 1
 4
 Kijkoperatie knie
-6
-42
+5
+30
 Liesbreuk
 8
-56
+55
 Meniscus en/of kniebanden
-7
-45
+6
+39
 Mohs chirurgie
-8
-54
+10
+67
 Neus-/keelamandelen (tonsillectomie/adenotomie)
 8
-52
+55
 Neustussenschot
+9
+61
+Oorbuisjes
 8
 51
-Oorbuisjes
-6
-41
 Prostaatoperatie
-5
-29
+7
+44
 Slokdarmverwijdering
 4
 24
 Spataderen (chirurgisch)
-7
-43
+10
+64
 Staar
-6
-36
+3
+21
 Sterilisatie man (Urologie)
 10
 70
 Sterilisatie vrouw - Gynaecologie
-10
-70
+7
+43
 Totale heup operatie
-7
-49
+5
+34
 Totale knie operatie
-7
-47
+6
+37
 Vaatchirurgie (PAOD)
-1
-4
+3
+17
 Volgens de richtlijnen van het Ministerie van Volksgezondheid, Welzijn en Sport wordt de wachttijd gepubliceerd in weken. De actuele wachttijd vindt u onder de kolom 'dagen'.
-Laatst gewijzigd: per 26 november 2026
+Laatst gewijzigd: per 24 december 2026
 20261215.9

@@ -1,5 +1,5 @@
 source: https://www.antoniusziekenhuis.nl/orthopedie/wachttijden-orthopedie
-fetched: 2026-12-21
+fetched: 2026-12-24
 
 Wachttijden Orthopedie | St. Antonius Ziekenhuis Overslaan en naar de inhoud gaan
 Orthopedie Wachttijden Orthopedie
@@ -19,13 +19,13 @@ Eerst beschikbare plek
 21
 Schouderklachten
 Eerst beschikbare plek
-21
+17
 Sport knie
 Eerst beschikbare plek
 21
 Artrose
 Eerst beschikbare plek
-2
+8
 Behandeling
 Locatie
 Actuele wachttijd in dagen
@@ -50,6 +50,6 @@ Ziekenhuis Utrecht
 Voorste kruisband
 Ziekenhuis Utrecht
 42
-De wachttijden worden maandelijks geactualiseerd. Laatst bijgewerkt op: 08-12-2026
+De wachttijden worden maandelijks geactualiseerd. Laatst bijgewerkt op: 22-12-2026
 .
 Terug naar boven

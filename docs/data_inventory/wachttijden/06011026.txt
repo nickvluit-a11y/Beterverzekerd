@@ -1,5 +1,5 @@
 source: https://www.elkerliek.nl/wachttijden
-fetched: 2026-12-21
+fetched: 2026-12-24
 
 Wachttijden
 Hier vindt u meer informatie over onze wachttijden.
@@ -7,11 +7,11 @@ Het Elkerliek ziekenhuis streeft naar korte wachttijden. Op deze pagina leest u 
 Polikliniek : de wachttijd tot een geplande afspraak op de polikliniek
 Diagnostiek : de wachttijd tot het geplande onderzoek (zoals een MRI, CT en echografie)
 Behandeling : de wachttijd tot een geplande behandeling (zoals een operatie)
-Bijgewerkt op: 8 december 2026
+Bijgewerkt op: 22 december 2026
 Tabs Polikliniekbezoek Diagnostiek Behandeling
 Anesthesiologie
 Anesthesiologie / Pijnbestrijding
-118
+116
 dagen
 Cardiologie
 Cardiologie - Algemeen
@@ -19,7 +19,7 @@ Cardiologie - Algemeen
 dagen
 Chirurgie (heelkunde)
 Chirurgie (heelkunde) - Algemeen
-7
+15
 dagen
 Dermatologie
 Dermatologie - Algemeen
@@ -27,7 +27,7 @@ Dermatologie - Algemeen
 dagen
 Geriatrie
 Klinische geriatrie
-15
+13
 dagen
 Gynaecologie
 Gynaecologie - Algemeen
@@ -35,7 +35,7 @@ Gynaecologie - Algemeen
 dagen
 Interne geneeskunde
 Interne geneeskunde - Algemeen
-50
+44
 dagen
 Kaakchirurgie
 Kaakchirurgie
@@ -55,7 +55,7 @@ Longgeneeskunde - Algemeen
 dagen
 Maag, darm en leverziekten
 Maag, darm en leverziekten - Algemeen
-92
+100
 dagen
 Neurochirurgie
 Neurochirurgie - Algemeen
@@ -75,7 +75,7 @@ Orthopedie - Algemeen
 dagen
 Plastische Chirurgie
 Plastische Chirurgie - Algemeen
-3
+7
 dagen
 Reumatologie
 Reumatologie - Algemeen
@@ -95,38 +95,38 @@ Urologie - algemeen
 dagen
 Maag, darm en leverziekten
 Colonscopie
-36
+31
 dagen
 Gastroscopie
 54
 dagen
 Radiologie
 Botdichtheidsmeting DEXA meting (radiologie)
-4
+29
 dagen
 CT
-15
+19
 dagen
 Echografie (radiologie)
-3
+7
 dagen
 Mammografie (radiologie)
 2
 dagen
 MRI hersenen
-22
+21
 dagen
 MRI heup(en)/ onderste extremiteit(en).
-28
+19
 dagen
 MRI nek
-22
+21
 dagen
 MRI rug
-22
+21
 dagen
 MRI schouder(s)/bovenste extremiteit(en
-16
+18
 dagen
 Röntgen (radiologie)
 1
@@ -189,10 +189,10 @@ Sterilisatie vrouw als zelfstandige verrichting (gynaecologie)
 dagen
 Kaakchirurgie
 Apexresectie(s) (kaakchirurgie)
-20
+24
 dagen
 Extractie gebitselement(en), niet in algehele anesthesie (kaakchirurgie)
-20
+24
 dagen
 KNO
 Plaatsen middenoorbeluchtingsbuisjes (kno)

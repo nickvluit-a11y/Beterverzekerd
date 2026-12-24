@@ -21,7 +21,7 @@ Select a different language
 Disclaimer
 These texts are translated on demand using Google Translate Services and may contain errors. Automated translations are not perfect and should not be considered a substitute for human translators. Máxima MC is not responsible for any translation errors. If you have any health-related questions, please always consult your doctor.
 Statusoverzicht Contractering 2026 en 2027
-Laatste update: 16 december 2026
+Laatste update: 22 december 2026
 In onderstaande tabel ziet u met welke zorgverzekeraars Máxima MC momenteel een overeenkomst heeft gesloten of in gesprek is voor zowel de medisch specialistische zorg (MSZ) als geestelijke gezondheidszorg (GGZ).
 Scrollbare tabel Verzekeraars
 Achmea
@@ -32,38 +32,38 @@ Achmea
 Zilveren Kruis – Basis Zeker
 Ja
 Ja
-In gesprek
-In gesprek
+Ja
+Ja
 Zilveren Kruis – Basis Exclusief
 Ja
 Ja
-In gesprek
-In gesprek
+Ja
+Ja
 Zilveren Kruis Ziezo
 Ja
 Ja
-In gesprek
-In gesprek
+Ja
+Ja
 Interpolis
 Ja
 Ja
-In gesprek
-In gesprek
+Ja
+Ja
 FBTO
 Ja
 Ja
-In gesprek
-In gesprek
+Ja
+Ja
 De Christelijke Zorgverzekeraar – Principe Polis
 Ja
 Ja
-In gesprek
-In gesprek
+Ja
+Ja
 De Friesland
 Ja
 Ja
-In gesprek
-In gesprek
+Ja
+Ja
 a.s.r.
 2026 MSZ
 2026 GGZ
@@ -197,12 +197,12 @@ Salland
 Salland Zorgverzekeringen
 Ja
 Ja
-In gesprek
+Ja
 Ja
 HollandZorg
 Ja
 Ja
-In gesprek
+Ja
 Ja
 VGZ
 2026 MSZ

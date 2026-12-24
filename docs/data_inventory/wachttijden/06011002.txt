@@ -1,5 +1,5 @@
 source: https://www.maasziekenhuispantein.nl/praktische-informatie/wachttijden/
-fetched: 2026-12-21
+fetched: 2026-12-24
 
 Korte wachttijden Maasziekenhuis Pantein Beugen / Boxmeer
 Naar inhoud
@@ -28,7 +28,7 @@ Radiologie
 Reumatologie
 Revalidatie
 Urologie
-De wachttijden zijn geactualiseerd op 15-12-2026.
+De wachttijden zijn geactualiseerd op 23-12-2026.
 Bij het Maasziekenhuis doen wij er alles aan om u zo snel mogelijk van dienst te zijn. Voor de meeste behandelingen geldt een korte wachttijd.
 C
 Cardiologie
@@ -41,7 +41,7 @@ Wachttijden voor Cardiologie
 Beschrijving wachttijd
 Wachttijd in aantal dagen
 Toegangstijd polikliniek
-65 dagen
+42 dagen
 U ziet hier de gemiddelde wachttijd. Afhankelijk van de behandelend specialist kan de wachttijd korter of langer zijn. Het aantal dagen dat genoemd wordt, geldt niet voor spoedpatiënten. Zij kunnen indien nodig, na overleg tussen huisarts en specialist, nog dezelfde dag gezien worden.
 Wachttijd ok
 n.v.t.
@@ -56,7 +56,7 @@ Wachttijden voor Chirurgie algemeen
 Beschrijving wachttijd
 Wachttijd in aantal dagen
 Toegangstijd polikliniek
-1 dag
+0 dagen
 U ziet hier de gemiddelde wachttijd. Afhankelijk van de behandelend specialist kan de wachttijd korter of langer zijn. Het aantal dagen dat genoemd wordt, geldt niet voor spoedpatiënten. Zij kunnen indien nodig, na overleg tussen huisarts en specialist, nog dezelfde dag gezien worden.
 Wachttijd ok
 n.v.t.
@@ -69,7 +69,7 @@ Wachttijden voor Galblaasverwijdering
 Beschrijving wachttijd
 Wachttijd in aantal dagen
 Toegangstijd polikliniek
-1 dag
+0 dagen
 U ziet hier de gemiddelde wachttijd. Afhankelijk van de behandelend specialist kan de wachttijd korter of langer zijn. Het aantal dagen dat genoemd wordt, geldt niet voor spoedpatiënten. Zij kunnen indien nodig, na overleg tussen huisarts en specialist, nog dezelfde dag gezien worden.
 Wachttijd ok
 49 dagen
@@ -95,7 +95,7 @@ Wachttijden voor Operatieve verwijdering kanker van de dikke darm
 Beschrijving wachttijd
 Wachttijd in aantal dagen
 Toegangstijd polikliniek
-3 dagen
+5 dagen
 U ziet hier de gemiddelde wachttijd. Afhankelijk van de behandelend specialist kan de wachttijd korter of langer zijn. Het aantal dagen dat genoemd wordt, geldt niet voor spoedpatiënten. Zij kunnen indien nodig, na overleg tussen huisarts en specialist, nog dezelfde dag gezien worden.
 Wachttijd ok
 U kunt contact opnemen met Bureau Opname 0485 - 845710 voor de actuele wachttijd in
@@ -108,7 +108,7 @@ Wachttijden voor Operatieve verwijdering van (deel van) dikke darm
 Beschrijving wachttijd
 Wachttijd in aantal dagen
 Toegangstijd polikliniek
-3 dagen
+7 dagen
 U ziet hier de gemiddelde wachttijd. Afhankelijk van de behandelend specialist kan de wachttijd korter of langer zijn. Het aantal dagen dat genoemd wordt, geldt niet voor spoedpatiënten. Zij kunnen indien nodig, na overleg tussen huisarts en specialist, nog dezelfde dag gezien worden.
 Wachttijd ok
 U kunt contact opnemen met Bureau Opname 0485 - 845710 voor de actuele wachttijd in
@@ -121,7 +121,7 @@ Wachttijden voor Poliklinische verrichtingen
 Beschrijving wachttijd
 Wachttijd in aantal dagen
 Toegangstijd polikliniek
-3 dagen
+2 dagen
 U ziet hier de gemiddelde wachttijd. Afhankelijk van de behandelend specialist kan de wachttijd korter of langer zijn. Het aantal dagen dat genoemd wordt, geldt niet voor spoedpatiënten. Zij kunnen indien nodig, na overleg tussen huisarts en specialist, nog dezelfde dag gezien worden.
 Wachttijd ok
 n.v.t.
@@ -134,7 +134,7 @@ Wachttijden voor Proctologische aandoeningen (bijv. aambeien)
 Beschrijving wachttijd
 Wachttijd in aantal dagen
 Toegangstijd polikliniek
-25 dagen
+22 dagen
 U ziet hier de gemiddelde wachttijd. Afhankelijk van de behandelend specialist kan de wachttijd korter of langer zijn. Het aantal dagen dat genoemd wordt, geldt niet voor spoedpatiënten. Zij kunnen indien nodig, na overleg tussen huisarts en specialist, nog dezelfde dag gezien worden.
 Wachttijd ok
 n.v.t.
@@ -160,7 +160,7 @@ Wachttijden voor Vaatchirurgie
 Beschrijving wachttijd
 Wachttijd in aantal dagen
 Toegangstijd polikliniek
-37 dagen
+23 dagen
 U ziet hier de gemiddelde wachttijd. Afhankelijk van de behandelend specialist kan de wachttijd korter of langer zijn. Het aantal dagen dat genoemd wordt, geldt niet voor spoedpatiënten. Zij kunnen indien nodig, na overleg tussen huisarts en specialist, nog dezelfde dag gezien worden.
 Wachttijd ok
 n.v.t.
@@ -242,7 +242,7 @@ Wachttijden voor Gynaecologische echo
 Beschrijving wachttijd
 Wachttijd in aantal dagen
 Toegangstijd polikliniek
-21 dagen
+24 dagen
 U ziet hier de gemiddelde wachttijd. Afhankelijk van de behandelend specialist kan de wachttijd korter of langer zijn. Het aantal dagen dat genoemd wordt, geldt niet voor spoedpatiënten. Zij kunnen indien nodig, na overleg tussen huisarts en specialist, nog dezelfde dag gezien worden.
 Wachttijd ok
 n.v.t.
@@ -389,7 +389,7 @@ Wachttijden voor Keel-, en neusamandelen
 Beschrijving wachttijd
 Wachttijd in aantal dagen
 Toegangstijd polikliniek
-2 dagen
+9 dagen
 U ziet hier de gemiddelde wachttijd. Afhankelijk van de behandelend specialist kan de wachttijd korter of langer zijn. Het aantal dagen dat genoemd wordt, geldt niet voor spoedpatiënten. Zij kunnen indien nodig, na overleg tussen huisarts en specialist, nog dezelfde dag gezien worden.
 Wachttijd ok
 48 dagen
@@ -402,7 +402,7 @@ Wachttijden voor Keel-, neus- en oorheelkunde algemeen
 Beschrijving wachttijd
 Wachttijd in aantal dagen
 Toegangstijd polikliniek
-2 dagen
+9 dagen
 U ziet hier de gemiddelde wachttijd. Afhankelijk van de behandelend specialist kan de wachttijd korter of langer zijn. Het aantal dagen dat genoemd wordt, geldt niet voor spoedpatiënten. Zij kunnen indien nodig, na overleg tussen huisarts en specialist, nog dezelfde dag gezien worden.
 Wachttijd ok
 n.v.t.
@@ -415,7 +415,7 @@ Wachttijden voor Neustussenschot
 Beschrijving wachttijd
 Wachttijd in aantal dagen
 Toegangstijd polikliniek
-2 dagen
+9 dagen
 U ziet hier de gemiddelde wachttijd. Afhankelijk van de behandelend specialist kan de wachttijd korter of langer zijn. Het aantal dagen dat genoemd wordt, geldt niet voor spoedpatiënten. Zij kunnen indien nodig, na overleg tussen huisarts en specialist, nog dezelfde dag gezien worden.
 Wachttijd ok
 U kunt contact opnemen met Bureau Opname 0485 - 845710 voor de actuele wachttijd in
@@ -429,7 +429,7 @@ Wachttijden voor Bo-KIT incontinentiespreekuur
 Beschrijving wachttijd
 Wachttijd in aantal dagen
 Toegangstijd polikliniek
-44 dagen
+58 dagen
 U ziet hier de gemiddelde wachttijd. Afhankelijk van de behandelend specialist kan de wachttijd korter of langer zijn. Het aantal dagen dat genoemd wordt, geldt niet voor spoedpatiënten. Zij kunnen indien nodig, na overleg tussen huisarts en specialist, nog dezelfde dag gezien worden.
 Wachttijd ok
 n.v.t.
@@ -442,7 +442,7 @@ Wachttijden voor Kindergeneeskunde
 Beschrijving wachttijd
 Wachttijd in aantal dagen
 Toegangstijd polikliniek
-10 dagen
+15 dagen
 U ziet hier de gemiddelde wachttijd. Afhankelijk van de behandelend specialist kan de wachttijd korter of langer zijn. Het aantal dagen dat genoemd wordt, geldt niet voor spoedpatiënten. Zij kunnen indien nodig, na overleg tussen huisarts en specialist, nog dezelfde dag gezien worden.
 Wachttijd ok
 n.v.t.
@@ -456,7 +456,7 @@ Wachttijden voor Klinische geriatrie
 Beschrijving wachttijd
 Wachttijd in aantal dagen
 Toegangstijd polikliniek
-50 dagen
+45 dagen
 U ziet hier de gemiddelde wachttijd. Afhankelijk van de behandelend specialist kan de wachttijd korter of langer zijn. Het aantal dagen dat genoemd wordt, geldt niet voor spoedpatiënten. Zij kunnen indien nodig, na overleg tussen huisarts en specialist, nog dezelfde dag gezien worden.
 Wachttijd ok
 n.v.t.
@@ -471,7 +471,7 @@ Wachttijden voor Astma/COPD
 Beschrijving wachttijd
 Wachttijd in aantal dagen
 Toegangstijd polikliniek
-23 dagen
+21 dagen
 U ziet hier de gemiddelde wachttijd. Afhankelijk van de behandelend specialist kan de wachttijd korter of langer zijn. Het aantal dagen dat genoemd wordt, geldt niet voor spoedpatiënten. Zij kunnen indien nodig, na overleg tussen huisarts en specialist, nog dezelfde dag gezien worden.
 Wachttijd ok
 n.v.t.
@@ -484,7 +484,7 @@ Wachttijden voor Longziekten
 Beschrijving wachttijd
 Wachttijd in aantal dagen
 Toegangstijd polikliniek
-23 dagen
+21 dagen
 U ziet hier de gemiddelde wachttijd. Afhankelijk van de behandelend specialist kan de wachttijd korter of langer zijn. Het aantal dagen dat genoemd wordt, geldt niet voor spoedpatiënten. Zij kunnen indien nodig, na overleg tussen huisarts en specialist, nog dezelfde dag gezien worden.
 Wachttijd ok
 n.v.t.
@@ -510,7 +510,7 @@ Wachttijden voor Snurkklachten/slaapapneu (OSAS)
 Beschrijving wachttijd
 Wachttijd in aantal dagen
 Toegangstijd polikliniek
-70 dagen
+50 dagen
 U ziet hier de gemiddelde wachttijd. Afhankelijk van de behandelend specialist kan de wachttijd korter of langer zijn. Het aantal dagen dat genoemd wordt, geldt niet voor spoedpatiënten. Zij kunnen indien nodig, na overleg tussen huisarts en specialist, nog dezelfde dag gezien worden.
 Wachttijd ok
 n.v.t.
@@ -594,7 +594,7 @@ Wachttijden voor Carpaal Tunnel Syndroom
 Beschrijving wachttijd
 Wachttijd in aantal dagen
 Toegangstijd polikliniek
-65 dagen
+66 dagen
 U ziet hier de gemiddelde wachttijd. Afhankelijk van de behandelend specialist kan de wachttijd korter of langer zijn. Het aantal dagen dat genoemd wordt, geldt niet voor spoedpatiënten. Zij kunnen indien nodig, na overleg tussen huisarts en specialist, nog dezelfde dag gezien worden.
 Wachttijd ok
 Zie website St. Maartenskliniek voor de wachttijd
@@ -607,7 +607,7 @@ Wachttijden voor Hernia-poli
 Beschrijving wachttijd
 Wachttijd in aantal dagen
 Toegangstijd polikliniek
-28 dagen
+32 dagen
 U ziet hier de gemiddelde wachttijd. Afhankelijk van de behandelend specialist kan de wachttijd korter of langer zijn. Het aantal dagen dat genoemd wordt, geldt niet voor spoedpatiënten. Zij kunnen indien nodig, na overleg tussen huisarts en specialist, nog dezelfde dag gezien worden.
 Wachttijd ok
 Zie website St. Maartenskliniek voor de wachttijd
@@ -620,7 +620,7 @@ Wachttijden voor Neurologie
 Beschrijving wachttijd
 Wachttijd in aantal dagen
 Toegangstijd polikliniek
-76 dagen
+77 dagen
 U ziet hier de gemiddelde wachttijd. Afhankelijk van de behandelend specialist kan de wachttijd korter of langer zijn. Het aantal dagen dat genoemd wordt, geldt niet voor spoedpatiënten. Zij kunnen indien nodig, na overleg tussen huisarts en specialist, nog dezelfde dag gezien worden.
 Wachttijd ok
 n.v.t.
@@ -648,7 +648,7 @@ Wachttijden voor Oogheelkunde algemeen
 Beschrijving wachttijd
 Wachttijd in aantal dagen
 Toegangstijd polikliniek
-23 dagen
+18 dagen
 U ziet hier de gemiddelde wachttijd. Afhankelijk van de behandelend specialist kan de wachttijd korter of langer zijn. Het aantal dagen dat genoemd wordt, geldt niet voor spoedpatiënten. Zij kunnen indien nodig, na overleg tussen huisarts en specialist, nog dezelfde dag gezien worden.
 Wachttijd ok
 n.v.t.
@@ -674,7 +674,7 @@ Wachttijden voor Staaroperatie
 Beschrijving wachttijd
 Wachttijd in aantal dagen
 Toegangstijd polikliniek
-23 dagen
+18 dagen
 U ziet hier de gemiddelde wachttijd. Afhankelijk van de behandelend specialist kan de wachttijd korter of langer zijn. Het aantal dagen dat genoemd wordt, geldt niet voor spoedpatiënten. Zij kunnen indien nodig, na overleg tussen huisarts en specialist, nog dezelfde dag gezien worden.
 Wachttijd ok
 41 dagen
@@ -689,7 +689,7 @@ Wachttijden voor Hand-, pols-, elleboog- schouderklachten
 Beschrijving wachttijd
 Wachttijd in aantal dagen
 Toegangstijd polikliniek
-Voor patiënten uit de regio geldt: 49
+Voor patiënten uit de regio geldt: 51
 U ziet hier de gemiddelde wachttijd. Afhankelijk van de behandelend specialist kan de wachttijd korter of langer zijn. Het aantal dagen dat genoemd wordt, geldt niet voor spoedpatiënten. Zij kunnen indien nodig, na overleg tussen huisarts en specialist, nog dezelfde dag gezien worden.
 Wachttijd ok
 n.v.t.
@@ -754,7 +754,7 @@ Wachttijden voor Voet- en enkelklachten
 Beschrijving wachttijd
 Wachttijd in aantal dagen
 Toegangstijd polikliniek
-Voor patiënten uit de regio geldt: 44
+Voor patiënten uit de regio geldt: 25
 U ziet hier de gemiddelde wachttijd. Afhankelijk van de behandelend specialist kan de wachttijd korter of langer zijn. Het aantal dagen dat genoemd wordt, geldt niet voor spoedpatiënten. Zij kunnen indien nodig, na overleg tussen huisarts en specialist, nog dezelfde dag gezien worden.
 Wachttijd ok
 n.v.t.
@@ -767,7 +767,7 @@ Wachttijden voor Wervelkolomklachten
 Beschrijving wachttijd
 Wachttijd in aantal dagen
 Toegangstijd polikliniek
-Na het invullen van de wervelkolom vragenlijst geldt voor patiënten uit de regio: 70
+Na het invullen van de wervelkolom vragenlijst geldt voor patiënten uit de regio: 85
 U ziet hier de gemiddelde wachttijd. Afhankelijk van de behandelend specialist kan de wachttijd korter of langer zijn. Het aantal dagen dat genoemd wordt, geldt niet voor spoedpatiënten. Zij kunnen indien nodig, na overleg tussen huisarts en specialist, nog dezelfde dag gezien worden.
 Wachttijd ok
 n.v.t.
@@ -782,7 +782,7 @@ Wachttijden voor ACNES-poli
 Beschrijving wachttijd
 Wachttijd in aantal dagen
 Toegangstijd polikliniek
-52 dagen
+59 dagen
 U ziet hier de gemiddelde wachttijd. Afhankelijk van de behandelend specialist kan de wachttijd korter of langer zijn. Het aantal dagen dat genoemd wordt, geldt niet voor spoedpatiënten. Zij kunnen indien nodig, na overleg tussen huisarts en specialist, nog dezelfde dag gezien worden.
 Wachttijd ok
 n.v.t.
@@ -795,7 +795,7 @@ Wachttijden voor Pijnpoli
 Beschrijving wachttijd
 Wachttijd in aantal dagen
 Toegangstijd polikliniek
-58 dagen
+59 dagen
 U ziet hier de gemiddelde wachttijd. Afhankelijk van de behandelend specialist kan de wachttijd korter of langer zijn. Het aantal dagen dat genoemd wordt, geldt niet voor spoedpatiënten. Zij kunnen indien nodig, na overleg tussen huisarts en specialist, nog dezelfde dag gezien worden.
 Wachttijd ok
 n.v.t.
@@ -810,7 +810,7 @@ Wachttijden voor CT
 Beschrijving wachttijd
 Wachttijd in aantal dagen
 Toegangstijd polikliniek
-2 dagen
+3 dagen
 U ziet hier de gemiddelde wachttijd. Afhankelijk van de behandelend specialist kan de wachttijd korter of langer zijn. Het aantal dagen dat genoemd wordt, geldt niet voor spoedpatiënten. Zij kunnen indien nodig, na overleg tussen huisarts en specialist, nog dezelfde dag gezien worden.
 Wachttijd ok
 n.v.t.
@@ -823,7 +823,7 @@ Wachttijden voor Dexa
 Beschrijving wachttijd
 Wachttijd in aantal dagen
 Toegangstijd polikliniek
-3 dagen
+14 dagen
 U ziet hier de gemiddelde wachttijd. Afhankelijk van de behandelend specialist kan de wachttijd korter of langer zijn. Het aantal dagen dat genoemd wordt, geldt niet voor spoedpatiënten. Zij kunnen indien nodig, na overleg tussen huisarts en specialist, nog dezelfde dag gezien worden.
 Wachttijd ok
 n.v.t.
@@ -892,7 +892,7 @@ Wachttijden voor Revalidatie
 Beschrijving wachttijd
 Wachttijd in aantal dagen
 Toegangstijd polikliniek
-28 dagen
+20 dagen
 U ziet hier de gemiddelde wachttijd. Afhankelijk van de behandelend specialist kan de wachttijd korter of langer zijn. Het aantal dagen dat genoemd wordt, geldt niet voor spoedpatiënten. Zij kunnen indien nodig, na overleg tussen huisarts en specialist, nog dezelfde dag gezien worden.
 Wachttijd ok
 n.v.t.

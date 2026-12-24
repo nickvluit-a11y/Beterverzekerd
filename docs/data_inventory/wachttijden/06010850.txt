@@ -1,5 +1,5 @@
 source: https://www.hagaziekenhuis.nl/wachttijden
-fetched: 2026-12-21
+fetched: 2026-12-24
 
 HagaZiekenhuis | Wachttijden
 HagaZiekenhuis
@@ -13,12 +13,12 @@ A
 Anesthesiologie
 Pijnbestrijding
 Zorgsoort Polikliniek
-Den Haag 150 werkdagen
+Den Haag 200 dagen
 JKZ Meer informatie
 Meer informatie Sluiten
 Juliana Kinderziekenhuis
 — Geen gegevens
-Zoetermeer 150 werkdagen
+Zoetermeer 200 dagen
 Zorgvraag
 Zorgsoort
 Den Haag
@@ -28,14 +28,14 @@ Juliana Kinderziekenhuis
 Zoetermeer
 Pijnbestrijding
 Polikliniek
-150 werkdagen
+200 dagen
 — Geen gegevens
-150 werkdagen
+200 dagen
 B
 Bijzondere tandheelkunde
 Angstbegeleiding
 Zorgsoort Polikliniek
-Den Haag 360 werkdagen
+Den Haag 360 dagen
 JKZ Meer informatie
 Meer informatie Sluiten
 Juliana Kinderziekenhuis
@@ -43,7 +43,7 @@ Juliana Kinderziekenhuis
 Zoetermeer — Geen gegevens
 Gehandicaptenzorg
 Zorgsoort Polikliniek
-Den Haag 360 werkdagen
+Den Haag 360 dagen
 JKZ Meer informatie
 Meer informatie Sluiten
 Juliana Kinderziekenhuis
@@ -51,7 +51,7 @@ Juliana Kinderziekenhuis
 Zoetermeer — Geen gegevens
 Kaakgewrichtsklachten (CMD of Gnathologie)
 Zorgsoort Polikliniek
-Den Haag 300 werkdagen
+Den Haag 300 dagen
 JKZ Meer informatie
 Meer informatie Sluiten
 Juliana Kinderziekenhuis
@@ -59,7 +59,7 @@ Juliana Kinderziekenhuis
 Zoetermeer — Geen gegevens
 Kindertandheelkunde
 Zorgsoort Polikliniek
-Den Haag 180 werkdagen
+Den Haag 180 dagen
 JKZ Meer informatie
 Meer informatie Sluiten
 Juliana Kinderziekenhuis
@@ -67,7 +67,7 @@ Juliana Kinderziekenhuis
 Zoetermeer — Geen gegevens
 Maxillo Faciale Problematiek (MFP)
 Zorgsoort Polikliniek
-Den Haag 300 werkdagen
+Den Haag 300 dagen
 JKZ Meer informatie
 Meer informatie Sluiten
 Juliana Kinderziekenhuis
@@ -82,42 +82,42 @@ Juliana Kinderziekenhuis
 Zoetermeer
 Angstbegeleiding
 Polikliniek
-360 werkdagen
+360 dagen
 — Geen gegevens
 — Geen gegevens
 Gehandicaptenzorg
 Polikliniek
-360 werkdagen
+360 dagen
 — Geen gegevens
 — Geen gegevens
 Kaakgewrichtsklachten (CMD of Gnathologie)
 Polikliniek
-300 werkdagen
+300 dagen
 — Geen gegevens
 — Geen gegevens
 Kindertandheelkunde
 Polikliniek
-180 werkdagen
+180 dagen
 — Geen gegevens
 — Geen gegevens
 Maxillo Faciale Problematiek (MFP)
 Polikliniek
-300 werkdagen
+300 dagen
 — Geen gegevens
 — Geen gegevens
 C
 Cardiologie
 Algemeen
 Zorgsoort Polikliniek
-Den Haag 28 werkdagen
+Den Haag 28 dagen
 JKZ Meer informatie
 Meer informatie Sluiten
 Juliana Kinderziekenhuis
 — Geen gegevens
-Zoetermeer 18 werkdagen
+Zoetermeer 18 dagen
 Ablatie
 Zorgsoort Behandeling
-Den Haag 94 werkdagen
+Den Haag 90 dagen
 JKZ Meer informatie
 Meer informatie Sluiten
 Juliana Kinderziekenhuis
@@ -125,7 +125,7 @@ Juliana Kinderziekenhuis
 Zoetermeer — Geen gegevens
 Dotterbehandeling Hart
 Zorgsoort Behandeling
-Den Haag 25 werkdagen
+Den Haag 15 dagen
 JKZ Meer informatie
 Meer informatie Sluiten
 Juliana Kinderziekenhuis
@@ -133,12 +133,12 @@ Juliana Kinderziekenhuis
 Zoetermeer — Geen gegevens
 Hartkatheterisatie
 Zorgsoort Behandeling
-Den Haag 30 werkdagen
+Den Haag 15 dagen
 JKZ Meer informatie
 Meer informatie Sluiten
 Juliana Kinderziekenhuis
 — Geen gegevens
-Zoetermeer 13 werkdagen
+Zoetermeer 13 dagen
 Zorgvraag
 Zorgsoort
 Den Haag
@@ -148,28 +148,28 @@ Juliana Kinderziekenhuis
 Zoetermeer
 Algemeen
 Polikliniek
-28 werkdagen
+28 dagen
 — Geen gegevens
-18 werkdagen
+18 dagen
 Ablatie
 Behandeling
-94 werkdagen
+90 dagen
 — Geen gegevens
 — Geen gegevens
 Dotterbehandeling Hart
 Behandeling
-25 werkdagen
+15 dagen
 — Geen gegevens
 — Geen gegevens
 Hartkatheterisatie
 Behandeling
-30 werkdagen
+15 dagen
 — Geen gegevens
-13 werkdagen
+13 dagen
 Cardiopulmonale chirurgie
 Bypassoperatie hart
 Zorgsoort Behandeling
-Den Haag 39 werkdagen
+Den Haag 39 dagen
 JKZ Meer informatie
 Meer informatie Sluiten
 Juliana Kinderziekenhuis
@@ -184,34 +184,34 @@ Juliana Kinderziekenhuis
 Zoetermeer
 Bypassoperatie hart
 Behandeling
-39 werkdagen
+39 dagen
 — Geen gegevens
 — Geen gegevens
 Chirurgie
 Algemeen
 Zorgsoort Polikliniek
-Den Haag 7 werkdagen
+Den Haag 1 dagen
 JKZ Meer informatie
 Meer informatie Sluiten
 Juliana Kinderziekenhuis
-12 werkdagen
-Zoetermeer 6 werkdagen
+13 dagen
+Zoetermeer 2 dagen
 Liesbreukpolikliniek
 Zorgsoort Polikliniek
-Den Haag 1 werkdagen
+Den Haag 1 dagen
 JKZ Meer informatie
 Meer informatie Sluiten
 Juliana Kinderziekenhuis
 — Geen gegevens
-Zoetermeer 1 werkdagen
+Zoetermeer 1 dagen
 Mammapolikliniek
 Zorgsoort Polikliniek
-Den Haag 7 werkdagen
+Den Haag 7 dagen
 JKZ Meer informatie
 Meer informatie Sluiten
 Juliana Kinderziekenhuis
 — Geen gegevens
-Zoetermeer 7 werkdagen
+Zoetermeer 7 dagen
 Pectus-polikliniek
 Zorgsoort Polikliniek
 Den Haag — Geen gegevens
@@ -222,7 +222,7 @@ n.n.t.b.
 Zoetermeer — Geen gegevens
 Proctologiepolikliniek (aandoeningen aan anus)
 Zorgsoort Polikliniek
-Den Haag 33 werkdagen
+Den Haag 55 dagen
 JKZ Meer informatie
 Meer informatie Sluiten
 Juliana Kinderziekenhuis
@@ -230,12 +230,12 @@ Juliana Kinderziekenhuis
 Zoetermeer n.n.t.b.
 Vaatpolikliniek
 Zorgsoort Polikliniek
-Den Haag 14 werkdagen
+Den Haag 12 dagen
 JKZ Meer informatie
 Meer informatie Sluiten
 Juliana Kinderziekenhuis
 — Geen gegevens
-Zoetermeer 69 werkdagen
+Zoetermeer 36 dagen
 Galblaasverwijdering
 Zorgsoort Behandeling
 Den Haag n.n.t.b.
@@ -246,12 +246,12 @@ Juliana Kinderziekenhuis
 Zoetermeer n.n.t.b.
 Goedaardige aandoeningen van/ rondom de anus
 Zorgsoort Behandeling
-Den Haag 81 werkdagen
+Den Haag 81 dagen
 JKZ Meer informatie
 Meer informatie Sluiten
 Juliana Kinderziekenhuis
 — Geen gegevens
-Zoetermeer 124 werkdagen
+Zoetermeer 124 dagen
 Liesbreukoperatie
 Zorgsoort Behandeling
 Den Haag n.n.t.b.
@@ -293,19 +293,19 @@ Juliana Kinderziekenhuis
 Zoetermeer
 Algemeen
 Polikliniek
-7 werkdagen
-12 werkdagen
-6 werkdagen
+1 dagen
+13 dagen
+2 dagen
 Liesbreukpolikliniek
 Polikliniek
-1 werkdagen
+1 dagen
 — Geen gegevens
-1 werkdagen
+1 dagen
 Mammapolikliniek
 Polikliniek
-7 werkdagen
+7 dagen
 — Geen gegevens
-7 werkdagen
+7 dagen
 Pectus-polikliniek
 Polikliniek
 — Geen gegevens
@@ -313,14 +313,14 @@ n.n.t.b.
 — Geen gegevens
 Proctologiepolikliniek (aandoeningen aan anus)
 Polikliniek
-33 werkdagen
+55 dagen
 — Geen gegevens
 n.n.t.b.
 Vaatpolikliniek
 Polikliniek
-14 werkdagen
+12 dagen
 — Geen gegevens
-69 werkdagen
+36 dagen
 Galblaasverwijdering
 Behandeling
 n.n.t.b.
@@ -328,9 +328,9 @@ n.n.t.b.
 n.n.t.b.
 Goedaardige aandoeningen van/ rondom de anus
 Behandeling
-81 werkdagen
+81 dagen
 — Geen gegevens
-124 werkdagen
+124 dagen
 Liesbreukoperatie
 Behandeling
 n.n.t.b.
@@ -355,12 +355,12 @@ D
 Dermatologie
 Algemeen
 Zorgsoort Polikliniek
-Den Haag 97 werkdagen
+Den Haag 102 dagen
 JKZ Meer informatie
 Meer informatie Sluiten
 Juliana Kinderziekenhuis
-7 werkdagen
-Zoetermeer 20 werkdagen
+42 dagen
+Zoetermeer 20 dagen
 Huidkliniek Waddinxveen
 Zorgsoort Polikliniek
 Den Haag — Geen gegevens
@@ -368,7 +368,7 @@ JKZ Meer informatie
 Meer informatie Sluiten
 Juliana Kinderziekenhuis
 — Geen gegevens
-Zoetermeer 18 werkdagen
+Zoetermeer 28 dagen
 Huidkliniek Wassenaar
 Zorgsoort Polikliniek
 Den Haag — Geen gegevens
@@ -376,15 +376,15 @@ JKZ Meer informatie
 Meer informatie Sluiten
 Juliana Kinderziekenhuis
 — Geen gegevens
-Zoetermeer 17 werkdagen
+Zoetermeer 22 dagen
 Oncologie (verdachte plek)
 Zorgsoort Polikliniek
-Den Haag 36 werkdagen
+Den Haag 31 dagen
 JKZ Meer informatie
 Meer informatie Sluiten
 Juliana Kinderziekenhuis
 — Geen gegevens
-Zoetermeer 20 werkdagen
+Zoetermeer 20 dagen
 Mohs-chirurgie
 Zorgsoort Behandeling
 Den Haag n.n.t.b.
@@ -392,7 +392,7 @@ JKZ Meer informatie
 Meer informatie Sluiten
 Juliana Kinderziekenhuis
 — Geen gegevens
-Zoetermeer 100 werkdagen
+Zoetermeer 100 dagen
 Zorgvraag
 Zorgsoort
 Den Haag
@@ -402,39 +402,39 @@ Juliana Kinderziekenhuis
 Zoetermeer
 Algemeen
 Polikliniek
-97 werkdagen
-7 werkdagen
-20 werkdagen
+102 dagen
+42 dagen
+20 dagen
 Huidkliniek Waddinxveen
 Polikliniek
 — Geen gegevens
 — Geen gegevens
-18 werkdagen
+28 dagen
 Huidkliniek Wassenaar
 Polikliniek
 — Geen gegevens
 — Geen gegevens
-17 werkdagen
+22 dagen
 Oncologie (verdachte plek)
 Polikliniek
-36 werkdagen
+31 dagen
 — Geen gegevens
-20 werkdagen
+20 dagen
 Mohs-chirurgie
 Behandeling
 n.n.t.b.
 — Geen gegevens
-100 werkdagen
+100 dagen
 G
 Geriatrie
 Algemeen
 Zorgsoort Polikliniek
-Den Haag 56 werkdagen
+Den Haag 58 dagen
 JKZ Meer informatie
 Meer informatie Sluiten
 Juliana Kinderziekenhuis
 — Geen gegevens
-Zoetermeer 15 werkdagen
+Zoetermeer 34 dagen
 Zorgvraag
 Zorgsoort
 Den Haag
@@ -444,45 +444,45 @@ Juliana Kinderziekenhuis
 Zoetermeer
 Algemeen
 Polikliniek
-56 werkdagen
+58 dagen
 — Geen gegevens
-15 werkdagen
+34 dagen
 Gynaecologie
 Algemeen
 Zorgsoort Polikliniek
-Den Haag 90 werkdagen
+Den Haag 90 dagen
 JKZ Meer informatie
 Meer informatie Sluiten
 Juliana Kinderziekenhuis
 — Geen gegevens
-Zoetermeer 75 werkdagen
+Zoetermeer 75 dagen
 Bekkenbodemcentrum (incontinentie bij de vrouw)
 Zorgsoort Polikliniek
-Den Haag 47 werkdagen
+Den Haag 57 dagen
 JKZ Meer informatie
 Meer informatie Sluiten
 Juliana Kinderziekenhuis
 — Geen gegevens
-Zoetermeer 45 werkdagen
+Zoetermeer 49 dagen
 Infertiliteit
 Zorgsoort Polikliniek
-Den Haag 57 werkdagen
+Den Haag 90 dagen
 JKZ Meer informatie
 Meer informatie Sluiten
 Juliana Kinderziekenhuis
 — Geen gegevens
-Zoetermeer 65 werkdagen
+Zoetermeer 65 dagen
 Verloskunde
 Zorgsoort Polikliniek
-Den Haag 0 werkdagen
+Den Haag 0 dagen
 JKZ Meer informatie
 Meer informatie Sluiten
 Juliana Kinderziekenhuis
 — Geen gegevens
-Zoetermeer 0 werkdagen
+Zoetermeer 0 dagen
 Baarmoederhalsafwijkingen (uitstrijkje)
 Zorgsoort Diagnostiek
-Den Haag 60 werkdagen
+Den Haag 90 dagen
 JKZ Meer informatie
 Meer informatie Sluiten
 Juliana Kinderziekenhuis
@@ -490,12 +490,12 @@ Juliana Kinderziekenhuis
 Zoetermeer n.n.t.b.
 Baarmoederverwijdering
 Zorgsoort Behandeling
-Den Haag 62 werkdagen
+Den Haag 62 dagen
 JKZ Meer informatie
 Meer informatie Sluiten
 Juliana Kinderziekenhuis
 — Geen gegevens
-Zoetermeer 37 werkdagen
+Zoetermeer 37 dagen
 IUI
 Zorgsoort Behandeling
 Den Haag n.n.t.b.
@@ -514,12 +514,12 @@ Juliana Kinderziekenhuis
 Zoetermeer — Geen gegevens
 Operatieve behandeling urine-incontinentie of verzakking bij de vrouw
 Zorgsoort Behandeling
-Den Haag 78 werkdagen
+Den Haag 78 dagen
 JKZ Meer informatie
 Meer informatie Sluiten
 Juliana Kinderziekenhuis
 — Geen gegevens
-Zoetermeer 141 werkdagen
+Zoetermeer 141 dagen
 Sterilisatie vrouw (als zelfstandige verrichting)
 Zorgsoort Behandeling
 Den Haag n.n.t.b.
@@ -537,34 +537,34 @@ Juliana Kinderziekenhuis
 Zoetermeer
 Algemeen
 Polikliniek
-90 werkdagen
+90 dagen
 — Geen gegevens
-75 werkdagen
+75 dagen
 Bekkenbodemcentrum (incontinentie bij de vrouw)
 Polikliniek
-47 werkdagen
+57 dagen
 — Geen gegevens
-45 werkdagen
+49 dagen
 Infertiliteit
 Polikliniek
-57 werkdagen
+90 dagen
 — Geen gegevens
-65 werkdagen
+65 dagen
 Verloskunde
 Polikliniek
-0 werkdagen
+0 dagen
 — Geen gegevens
-0 werkdagen
+0 dagen
 Baarmoederhalsafwijkingen (uitstrijkje)
 Diagnostiek
-60 werkdagen
+90 dagen
 — Geen gegevens
 n.n.t.b.
 Baarmoederverwijdering
 Behandeling
-62 werkdagen
+62 dagen
 — Geen gegevens
-37 werkdagen
+37 dagen
 IUI
 Behandeling
 n.n.t.b.
@@ -577,9 +577,9 @@ n.n.t.b.
 — Geen gegevens
 Operatieve behandeling urine-incontinentie of verzakking bij de vrouw
 Behandeling
-78 werkdagen
+78 dagen
 — Geen gegevens
-141 werkdagen
+141 dagen
 Sterilisatie vrouw (als zelfstandige verrichting)
 Behandeling
 n.n.t.b.
@@ -589,12 +589,12 @@ H
 Hematologie
 Algemeen
 Zorgsoort Polikliniek
-Den Haag 14 werkdagen
+Den Haag 14 dagen
 JKZ Meer informatie
 Meer informatie Sluiten
 Juliana Kinderziekenhuis
 — Geen gegevens
-Zoetermeer 42 werkdagen
+Zoetermeer 14 dagen
 Zorgvraag
 Zorgsoort
 Den Haag
@@ -604,30 +604,30 @@ Juliana Kinderziekenhuis
 Zoetermeer
 Algemeen
 Polikliniek
-14 werkdagen
+14 dagen
 — Geen gegevens
-42 werkdagen
+14 dagen
 I
 Interne Geneeskunde
 Algemeen
 Zorgsoort Polikliniek
-Den Haag 60 werkdagen
+Den Haag 8 dagen
 JKZ Meer informatie
 Meer informatie Sluiten
 Juliana Kinderziekenhuis
 — Geen gegevens
-Zoetermeer 60 werkdagen
+Zoetermeer 54 dagen
 Endocrinologie
 Zorgsoort Polikliniek
-Den Haag 60 werkdagen
+Den Haag 21 dagen
 JKZ Meer informatie
 Meer informatie Sluiten
 Juliana Kinderziekenhuis
 — Geen gegevens
-Zoetermeer 51 werkdagen
+Zoetermeer 54 dagen
 Immunologie
 Zorgsoort Polikliniek
-Den Haag 60 werkdagen
+Den Haag 21 dagen
 JKZ Meer informatie
 Meer informatie Sluiten
 Juliana Kinderziekenhuis
@@ -635,20 +635,20 @@ Juliana Kinderziekenhuis
 Zoetermeer — Geen gegevens
 Nefrologie
 Zorgsoort Polikliniek
-Den Haag 30 werkdagen
+Den Haag 21 dagen
 JKZ Meer informatie
 Meer informatie Sluiten
 Juliana Kinderziekenhuis
 — Geen gegevens
-Zoetermeer 63 werkdagen
+Zoetermeer 62 dagen
 Oncologie
 Zorgsoort Polikliniek
-Den Haag 14 werkdagen
+Den Haag 28 dagen
 JKZ Meer informatie
 Meer informatie Sluiten
 Juliana Kinderziekenhuis
 — Geen gegevens
-Zoetermeer 10 werkdagen
+Zoetermeer 19 dagen
 Zorgvraag
 Zorgsoort
 Den Haag
@@ -658,34 +658,34 @@ Juliana Kinderziekenhuis
 Zoetermeer
 Algemeen
 Polikliniek
-60 werkdagen
+8 dagen
 — Geen gegevens
-60 werkdagen
+54 dagen
 Endocrinologie
 Polikliniek
-60 werkdagen
+21 dagen
 — Geen gegevens
-51 werkdagen
+54 dagen
 Immunologie
 Polikliniek
-60 werkdagen
+21 dagen
 — Geen gegevens
 — Geen gegevens
 Nefrologie
 Polikliniek
-30 werkdagen
+21 dagen
 — Geen gegevens
-63 werkdagen
+62 dagen
 Oncologie
 Polikliniek
-14 werkdagen
+28 dagen
 — Geen gegevens
-10 werkdagen
+19 dagen
 K
 Kaakchirurgie
 Algemeen
 Zorgsoort Polikliniek
-Den Haag 120 werkdagen
+Den Haag 120 dagen
 JKZ Meer informatie
 Meer informatie Sluiten
 Juliana Kinderziekenhuis
@@ -693,7 +693,7 @@ Juliana Kinderziekenhuis
 Zoetermeer n.n.t.b.
 Apexresectie(s)
 Zorgsoort Behandeling
-Den Haag 120 werkdagen
+Den Haag 120 dagen
 JKZ Meer informatie
 Meer informatie Sluiten
 Juliana Kinderziekenhuis
@@ -701,7 +701,7 @@ Juliana Kinderziekenhuis
 Zoetermeer n.n.t.b.
 Extractie gebitselement(en)
 Zorgsoort Behandeling
-Den Haag 120 werkdagen
+Den Haag 120 dagen
 JKZ Meer informatie
 Meer informatie Sluiten
 Juliana Kinderziekenhuis
@@ -716,43 +716,43 @@ Juliana Kinderziekenhuis
 Zoetermeer
 Algemeen
 Polikliniek
-120 werkdagen
+120 dagen
 — Geen gegevens
 n.n.t.b.
 Apexresectie(s)
 Behandeling
-120 werkdagen
+120 dagen
 — Geen gegevens
 n.n.t.b.
 Extractie gebitselement(en)
 Behandeling
-120 werkdagen
+120 dagen
 — Geen gegevens
 n.n.t.b.
 Keel Neus en Oorheelkunde
 Algemeen
 Zorgsoort Polikliniek
-Den Haag 0 werkdagen
+Den Haag 0 dagen
 JKZ Meer informatie
 Meer informatie Sluiten
 Juliana Kinderziekenhuis
-0 werkdagen
-Zoetermeer 12 werkdagen
+22 dagen
+Zoetermeer 12 dagen
 Doofheid en Gehoorverlies
 Zorgsoort Polikliniek
-Den Haag 0 werkdagen
+Den Haag 0 dagen
 JKZ Meer informatie
 Meer informatie Sluiten
 Juliana Kinderziekenhuis
 — Geen gegevens
-Zoetermeer 48 werkdagen
+Zoetermeer 27 dagen
 Neus- en/of Keelamandel-operatie
 Zorgsoort Behandeling
 Den Haag n.n.t.b.
 JKZ Meer informatie
 Meer informatie Sluiten
 Juliana Kinderziekenhuis
-85 werkdagen
+85 dagen
 Zoetermeer n.n.t.b.
 Neustussenschot-operatie
 Zorgsoort Behandeling
@@ -768,7 +768,7 @@ Den Haag n.n.t.b.
 JKZ Meer informatie
 Meer informatie Sluiten
 Juliana Kinderziekenhuis
-67 werkdagen
+67 dagen
 Zoetermeer n.n.t.b.
 Zorgvraag
 Zorgsoort
@@ -779,18 +779,18 @@ Juliana Kinderziekenhuis
 Zoetermeer
 Algemeen
 Polikliniek
-0 werkdagen
-0 werkdagen
-12 werkdagen
+0 dagen
+22 dagen
+12 dagen
 Doofheid en Gehoorverlies
 Polikliniek
-0 werkdagen
+0 dagen
 — Geen gegevens
-48 werkdagen
+27 dagen
 Neus- en/of Keelamandel-operatie
 Behandeling
 n.n.t.b.
-85 werkdagen
+85 dagen
 n.n.t.b.
 Neustussenschot-operatie
 Behandeling
@@ -800,7 +800,7 @@ n.n.t.b.
 Plaatsen middenoorbeluchtingsbuisjes (Trommelvliesbuisjes)
 Behandeling
 n.n.t.b.
-67 werkdagen
+67 dagen
 n.n.t.b.
 Kindergeneeskunde
 Algemeen
@@ -809,15 +809,15 @@ Den Haag — Geen gegevens
 JKZ Meer informatie
 Meer informatie Sluiten
 Juliana Kinderziekenhuis
-20 werkdagen
-Zoetermeer 68 werkdagen
+28 dagen
+Zoetermeer 56 dagen
 Cardiologie
 Zorgsoort Polikliniek
 Den Haag — Geen gegevens
 JKZ Meer informatie
 Meer informatie Sluiten
 Juliana Kinderziekenhuis
-41 werkdagen
+40 dagen
 Zoetermeer — Geen gegevens
 Interne geneeskunde
 Zorgsoort Polikliniek
@@ -825,7 +825,7 @@ Den Haag — Geen gegevens
 JKZ Meer informatie
 Meer informatie Sluiten
 Juliana Kinderziekenhuis
-26 werkdagen
+80 dagen
 Zoetermeer — Geen gegevens
 Longgeneeskunde
 Zorgsoort Polikliniek
@@ -833,7 +833,7 @@ Den Haag — Geen gegevens
 JKZ Meer informatie
 Meer informatie Sluiten
 Juliana Kinderziekenhuis
-30 werkdagen
+28 dagen
 Zoetermeer — Geen gegevens
 Maag Darm Leverziekten
 Zorgsoort Polikliniek
@@ -841,7 +841,7 @@ Den Haag — Geen gegevens
 JKZ Meer informatie
 Meer informatie Sluiten
 Juliana Kinderziekenhuis
-30 werkdagen
+28 dagen
 Zoetermeer — Geen gegevens
 Neurologie
 Zorgsoort Polikliniek
@@ -849,7 +849,7 @@ Den Haag — Geen gegevens
 JKZ Meer informatie
 Meer informatie Sluiten
 Juliana Kinderziekenhuis
-21 werkdagen
+21 dagen
 Zoetermeer — Geen gegevens
 Orthopedie
 Zorgsoort Polikliniek
@@ -857,7 +857,7 @@ Den Haag — Geen gegevens
 JKZ Meer informatie
 Meer informatie Sluiten
 Juliana Kinderziekenhuis
-54 werkdagen
+49 dagen
 Zoetermeer — Geen gegevens
 Reumatologie
 Zorgsoort Polikliniek
@@ -865,7 +865,7 @@ Den Haag — Geen gegevens
 JKZ Meer informatie
 Meer informatie Sluiten
 Juliana Kinderziekenhuis
-30 werkdagen
+40 dagen
 Zoetermeer — Geen gegevens
 Zorgvraag
 Zorgsoort
@@ -877,61 +877,61 @@ Zoetermeer
 Algemeen
 Polikliniek
 — Geen gegevens
-20 werkdagen
-68 werkdagen
+28 dagen
+56 dagen
 Cardiologie
 Polikliniek
 — Geen gegevens
-41 werkdagen
+40 dagen
 — Geen gegevens
 Interne geneeskunde
 Polikliniek
 — Geen gegevens
-26 werkdagen
+80 dagen
 — Geen gegevens
 Longgeneeskunde
 Polikliniek
 — Geen gegevens
-30 werkdagen
+28 dagen
 — Geen gegevens
 Maag Darm Leverziekten
 Polikliniek
 — Geen gegevens
-30 werkdagen
+28 dagen
 — Geen gegevens
 Neurologie
 Polikliniek
 — Geen gegevens
-21 werkdagen
+21 dagen
 — Geen gegevens
 Orthopedie
 Polikliniek
 — Geen gegevens
-54 werkdagen
+49 dagen
 — Geen gegevens
 Reumatologie
 Polikliniek
 — Geen gegevens
-30 werkdagen
+40 dagen
 — Geen gegevens
 L
 Longgeneeskunde
 Algemeen
 Zorgsoort Polikliniek
-Den Haag 61 werkdagen
+Den Haag 56 dagen
 JKZ Meer informatie
 Meer informatie Sluiten
 Juliana Kinderziekenhuis
-30 werkdagen
-Zoetermeer 49 werkdagen
+20 dagen
+Zoetermeer 49 dagen
 Slaapapneu diagnostisch onderzoek
 Zorgsoort Diagnostiek
-Den Haag 14 werkdagen
+Den Haag 14 dagen
 JKZ Meer informatie
 Meer informatie Sluiten
 Juliana Kinderziekenhuis
 — Geen gegevens
-Zoetermeer 14 werkdagen
+Zoetermeer 14 dagen
 Zorgvraag
 Zorgsoort
 Den Haag
@@ -941,40 +941,40 @@ Juliana Kinderziekenhuis
 Zoetermeer
 Algemeen
 Polikliniek
-61 werkdagen
-30 werkdagen
-49 werkdagen
+56 dagen
+20 dagen
+49 dagen
 Slaapapneu diagnostisch onderzoek
 Diagnostiek
-14 werkdagen
+14 dagen
 — Geen gegevens
-14 werkdagen
+14 dagen
 M
 Maag Darm en Leverziekten
 Algemeen
 Zorgsoort Polikliniek
-Den Haag 365 werkdagen
+Den Haag 365 dagen
 JKZ Meer informatie
 Meer informatie Sluiten
 Juliana Kinderziekenhuis
 — Geen gegevens
-Zoetermeer 365 werkdagen
+Zoetermeer 365 dagen
 Colonoscopie
 Zorgsoort Diagnostiek
-Den Haag 60 werkdagen
+Den Haag 60 dagen
 JKZ Meer informatie
 Meer informatie Sluiten
 Juliana Kinderziekenhuis
 — Geen gegevens
-Zoetermeer 60 werkdagen
+Zoetermeer 60 dagen
 Gastroscopie
 Zorgsoort Diagnostiek
-Den Haag 60 werkdagen
+Den Haag 60 dagen
 JKZ Meer informatie
 Meer informatie Sluiten
 Juliana Kinderziekenhuis
 — Geen gegevens
-Zoetermeer 60 werkdagen
+Zoetermeer 60 dagen
 Zorgvraag
 Zorgsoort
 Den Haag
@@ -984,24 +984,24 @@ Juliana Kinderziekenhuis
 Zoetermeer
 Algemeen
 Polikliniek
-365 werkdagen
+365 dagen
 — Geen gegevens
-365 werkdagen
+365 dagen
 Colonoscopie
 Diagnostiek
-60 werkdagen
+60 dagen
 — Geen gegevens
-60 werkdagen
+60 dagen
 Gastroscopie
 Diagnostiek
-60 werkdagen
+60 dagen
 — Geen gegevens
-60 werkdagen
+60 dagen
 N
 Neurochirurgie
 Algemeen
 Zorgsoort Polikliniek
-Den Haag 10 werkdagen
+Den Haag 10 dagen
 JKZ Meer informatie
 Meer informatie Sluiten
 Juliana Kinderziekenhuis
@@ -1009,7 +1009,7 @@ Juliana Kinderziekenhuis
 Zoetermeer — Geen gegevens
 Hernia nek
 Zorgsoort Polikliniek
-Den Haag 10 werkdagen
+Den Haag 10 dagen
 JKZ Meer informatie
 Meer informatie Sluiten
 Juliana Kinderziekenhuis
@@ -1017,7 +1017,7 @@ Juliana Kinderziekenhuis
 Zoetermeer — Geen gegevens
 Hernia rug
 Zorgsoort Polikliniek
-Den Haag 10 werkdagen
+Den Haag 10 dagen
 JKZ Meer informatie
 Meer informatie Sluiten
 Juliana Kinderziekenhuis
@@ -1025,7 +1025,7 @@ Juliana Kinderziekenhuis
 Zoetermeer — Geen gegevens
 Hernia- of wervelkanaalstenose-operatie
 Zorgsoort Behandeling
-Den Haag n.n.t.b.
+Den Haag 42 dagen
 JKZ Meer informatie
 Meer informatie Sluiten
 Juliana Kinderziekenhuis
@@ -1033,7 +1033,7 @@ Juliana Kinderziekenhuis
 Zoetermeer — Geen gegevens
 Release perifere zenuw (waaronder CTS)
 Zorgsoort Behandeling
-Den Haag n.n.t.b.
+Den Haag 14 dagen
 JKZ Meer informatie
 Meer informatie Sluiten
 Juliana Kinderziekenhuis
@@ -1041,7 +1041,7 @@ Juliana Kinderziekenhuis
 Zoetermeer — Geen gegevens
 Spondylodese-operatie
 Zorgsoort Behandeling
-Den Haag n.n.t.b.
+Den Haag 49 dagen
 JKZ Meer informatie
 Meer informatie Sluiten
 Juliana Kinderziekenhuis
@@ -1056,54 +1056,54 @@ Juliana Kinderziekenhuis
 Zoetermeer
 Algemeen
 Polikliniek
-10 werkdagen
+10 dagen
 — Geen gegevens
 — Geen gegevens
 Hernia nek
 Polikliniek
-10 werkdagen
+10 dagen
 — Geen gegevens
 — Geen gegevens
 Hernia rug
 Polikliniek
-10 werkdagen
+10 dagen
 — Geen gegevens
 — Geen gegevens
 Hernia- of wervelkanaalstenose-operatie
 Behandeling
-n.n.t.b.
+42 dagen
 — Geen gegevens
 — Geen gegevens
 Release perifere zenuw (waaronder CTS)
 Behandeling
-n.n.t.b.
+14 dagen
 — Geen gegevens
 — Geen gegevens
 Spondylodese-operatie
 Behandeling
-n.n.t.b.
+49 dagen
 — Geen gegevens
 — Geen gegevens
 Neurologie
 Algemeen
 Zorgsoort Polikliniek
-Den Haag 70 werkdagen
+Den Haag 60 dagen
 JKZ Meer informatie
 Meer informatie Sluiten
 Juliana Kinderziekenhuis
 — Geen gegevens
-Zoetermeer 42 werkdagen
+Zoetermeer 27 dagen
 Carpaal Tunnel Syndroom (CTS)
 Zorgsoort Polikliniek
-Den Haag 20 werkdagen
+Den Haag 20 dagen
 JKZ Meer informatie
 Meer informatie Sluiten
 Juliana Kinderziekenhuis
 — Geen gegevens
-Zoetermeer 20 werkdagen
+Zoetermeer 55 dagen
 Hernia nek
 Zorgsoort Polikliniek
-Den Haag n.n.t.b.
+Den Haag 100 dagen
 JKZ Meer informatie
 Meer informatie Sluiten
 Juliana Kinderziekenhuis
@@ -1111,12 +1111,12 @@ Juliana Kinderziekenhuis
 Zoetermeer — Geen gegevens
 Hernia rug
 Zorgsoort Polikliniek
-Den Haag n.n.t.b.
+Den Haag 100 dagen
 JKZ Meer informatie
 Meer informatie Sluiten
 Juliana Kinderziekenhuis
 — Geen gegevens
-Zoetermeer 22 werkdagen
+Zoetermeer 20 dagen
 Zorgvraag
 Zorgsoort
 Den Haag
@@ -1126,58 +1126,58 @@ Juliana Kinderziekenhuis
 Zoetermeer
 Algemeen
 Polikliniek
-70 werkdagen
+60 dagen
 — Geen gegevens
-42 werkdagen
+27 dagen
 Carpaal Tunnel Syndroom (CTS)
 Polikliniek
-20 werkdagen
+20 dagen
 — Geen gegevens
-20 werkdagen
+55 dagen
 Hernia nek
 Polikliniek
-n.n.t.b.
+100 dagen
 — Geen gegevens
 — Geen gegevens
 Hernia rug
 Polikliniek
-n.n.t.b.
+100 dagen
 — Geen gegevens
-22 werkdagen
+20 dagen
 O
 Oogheelkunde
 Algemeen
 Zorgsoort Polikliniek
-Den Haag 330 werkdagen
+Den Haag 330 dagen
 JKZ Meer informatie
 Meer informatie Sluiten
 Juliana Kinderziekenhuis
 — Geen gegevens
-Zoetermeer 330 werkdagen
+Zoetermeer 330 dagen
 Staar
 Zorgsoort Polikliniek
-Den Haag 5 werkdagen
+Den Haag 5 dagen
 JKZ Meer informatie
 Meer informatie Sluiten
 Juliana Kinderziekenhuis
 — Geen gegevens
-Zoetermeer 5 werkdagen
+Zoetermeer 5 dagen
 Ooglidcorrectie
 Zorgsoort Behandeling
-Den Haag 330 werkdagen
+Den Haag 330 dagen
 JKZ Meer informatie
 Meer informatie Sluiten
 Juliana Kinderziekenhuis
 — Geen gegevens
-Zoetermeer 150 werkdagen
+Zoetermeer 330 dagen
 Staaroperatie
 Zorgsoort Behandeling
-Den Haag 10 werkdagen
+Den Haag 10 dagen
 JKZ Meer informatie
 Meer informatie Sluiten
 Juliana Kinderziekenhuis
 — Geen gegevens
-Zoetermeer 10 werkdagen
+Zoetermeer 10 dagen
 Zorgvraag
 Zorgsoort
 Den Haag
@@ -1187,37 +1187,37 @@ Juliana Kinderziekenhuis
 Zoetermeer
 Algemeen
 Polikliniek
-330 werkdagen
+330 dagen
 — Geen gegevens
-330 werkdagen
+330 dagen
 Staar
 Polikliniek
-5 werkdagen
+5 dagen
 — Geen gegevens
-5 werkdagen
+5 dagen
 Ooglidcorrectie
 Behandeling
-330 werkdagen
+330 dagen
 — Geen gegevens
-150 werkdagen
+330 dagen
 Staaroperatie
 Behandeling
-10 werkdagen
+10 dagen
 — Geen gegevens
-10 werkdagen
+10 dagen
 P
 Plastische Chirurgie
 Algemeen
 Zorgsoort Polikliniek
-Den Haag 7 werkdagen
+Den Haag 1 dagen
 JKZ Meer informatie
 Meer informatie Sluiten
 Juliana Kinderziekenhuis
-27 werkdagen
-Zoetermeer 37 werkdagen
+20 dagen
+Zoetermeer 19 dagen
 Hand- en Polscentrum
 Zorgsoort Polikliniek
-Den Haag 8 werkdagen
+Den Haag 8 dagen
 JKZ Meer informatie
 Meer informatie Sluiten
 Juliana Kinderziekenhuis
@@ -1225,7 +1225,7 @@ Juliana Kinderziekenhuis
 Zoetermeer — Geen gegevens
 Oncologie
 Zorgsoort Polikliniek
-Den Haag 7 werkdagen
+Den Haag 1 dagen
 JKZ Meer informatie
 Meer informatie Sluiten
 Juliana Kinderziekenhuis
@@ -1272,17 +1272,17 @@ Juliana Kinderziekenhuis
 Zoetermeer
 Algemeen
 Polikliniek
-7 werkdagen
-27 werkdagen
-37 werkdagen
+1 dagen
+20 dagen
+19 dagen
 Hand- en Polscentrum
 Polikliniek
-8 werkdagen
+8 dagen
 — Geen gegevens
 — Geen gegevens
 Oncologie
 Polikliniek
-7 werkdagen
+1 dagen
 — Geen gegevens
 — Geen gegevens
 Borstreconstructie operatief
@@ -1309,84 +1309,84 @@ R
 Radiologie
 Botdichtheidsmeting/ DEXA-meting
 Zorgsoort Diagnostiek
-Den Haag 6 werkdagen
+Den Haag 52 dagen
 JKZ Meer informatie
 Meer informatie Sluiten
 Juliana Kinderziekenhuis
 — Geen gegevens
-Zoetermeer 15 werkdagen
+Zoetermeer 10 dagen
 CT-scan
 Zorgsoort Diagnostiek
-Den Haag 49 werkdagen
+Den Haag 44 dagen
 JKZ Meer informatie
 Meer informatie Sluiten
 Juliana Kinderziekenhuis
 — Geen gegevens
-Zoetermeer 43 werkdagen
+Zoetermeer 43 dagen
 Echografie
 Zorgsoort Diagnostiek
-Den Haag 5 werkdagen
+Den Haag 23 dagen
 JKZ Meer informatie
 Meer informatie Sluiten
 Juliana Kinderziekenhuis
 — Geen gegevens
-Zoetermeer 10 werkdagen
+Zoetermeer 23 dagen
 Mammografie
 Zorgsoort Diagnostiek
-Den Haag 21 werkdagen
+Den Haag 21 dagen
 JKZ Meer informatie
 Meer informatie Sluiten
 Juliana Kinderziekenhuis
 — Geen gegevens
-Zoetermeer 10 werkdagen
+Zoetermeer 10 dagen
 MRI Hersenen
 Zorgsoort Diagnostiek
-Den Haag 84 werkdagen
+Den Haag 87 dagen
 JKZ Meer informatie
 Meer informatie Sluiten
 Juliana Kinderziekenhuis
 — Geen gegevens
-Zoetermeer 39 werkdagen
+Zoetermeer 36 dagen
 MRI Heup(en)/ Been/ Benen
 Zorgsoort Diagnostiek
-Den Haag 84 werkdagen
+Den Haag 87 dagen
 JKZ Meer informatie
 Meer informatie Sluiten
 Juliana Kinderziekenhuis
 — Geen gegevens
-Zoetermeer 60 werkdagen
+Zoetermeer 64 dagen
 MRI Nek
 Zorgsoort Diagnostiek
-Den Haag 84 werkdagen
+Den Haag 87 dagen
 JKZ Meer informatie
 Meer informatie Sluiten
 Juliana Kinderziekenhuis
 — Geen gegevens
-Zoetermeer 39 werkdagen
+Zoetermeer 36 dagen
 MRI Rug
 Zorgsoort Diagnostiek
-Den Haag 84 werkdagen
+Den Haag 87 dagen
 JKZ Meer informatie
 Meer informatie Sluiten
 Juliana Kinderziekenhuis
 — Geen gegevens
-Zoetermeer 39 werkdagen
+Zoetermeer 36 dagen
 MRI Schouder(s)/ Arm(en)
 Zorgsoort Diagnostiek
-Den Haag 84 werkdagen
+Den Haag 87 dagen
 JKZ Meer informatie
 Meer informatie Sluiten
 Juliana Kinderziekenhuis
 — Geen gegevens
-Zoetermeer 74 werkdagen
+Zoetermeer 67 dagen
 Radiologie (Rontgen)
 Zorgsoort Diagnostiek
-Den Haag 0 werkdagen
+Den Haag 1 dagen
 JKZ Meer informatie
 Meer informatie Sluiten
 Juliana Kinderziekenhuis
 — Geen gegevens
-Zoetermeer 0 werkdagen
+Zoetermeer 0 dagen
 Zorgvraag
 Zorgsoort
 Den Haag
@@ -1396,63 +1396,63 @@ Juliana Kinderziekenhuis
 Zoetermeer
 Botdichtheidsmeting/ DEXA-meting
 Diagnostiek
-6 werkdagen
+52 dagen
 — Geen gegevens
-15 werkdagen
+10 dagen
 CT-scan
 Diagnostiek
-49 werkdagen
+44 dagen
 — Geen gegevens
-43 werkdagen
+43 dagen
 Echografie
 Diagnostiek
-5 werkdagen
+23 dagen
 — Geen gegevens
-10 werkdagen
+23 dagen
 Mammografie
 Diagnostiek
-21 werkdagen
+21 dagen
 — Geen gegevens
-10 werkdagen
+10 dagen
 MRI Hersenen
 Diagnostiek
-84 werkdagen
+87 dagen
 — Geen gegevens
-39 werkdagen
+36 dagen
 MRI Heup(en)/ Been/ Benen
 Diagnostiek
-84 werkdagen
+87 dagen
 — Geen gegevens
-60 werkdagen
+64 dagen
 MRI Nek
 Diagnostiek
-84 werkdagen
+87 dagen
 — Geen gegevens
-39 werkdagen
+36 dagen
 MRI Rug
 Diagnostiek
-84 werkdagen
+87 dagen
 — Geen gegevens
-39 werkdagen
+36 dagen
 MRI Schouder(s)/ Arm(en)
 Diagnostiek
-84 werkdagen
+87 dagen
 — Geen gegevens
-74 werkdagen
+67 dagen
 Radiologie (Rontgen)
 Diagnostiek
-0 werkdagen
+1 dagen
 — Geen gegevens
-0 werkdagen
+0 dagen
 Reumatologie
 Algemeen
 Zorgsoort Polikliniek
-Den Haag 16 werkdagen
+Den Haag 40 dagen
 JKZ Meer informatie
 Meer informatie Sluiten
 Juliana Kinderziekenhuis
-30 werkdagen
-Zoetermeer 9 werkdagen
+40 dagen
+Zoetermeer 20 dagen
 Zorgvraag
 Zorgsoort
 Den Haag
@@ -1462,22 +1462,22 @@ Juliana Kinderziekenhuis
 Zoetermeer
 Algemeen
 Polikliniek
-16 werkdagen
-30 werkdagen
-9 werkdagen
+40 dagen
+40 dagen
+20 dagen
 U
 Urologie
 Algemeen
 Zorgsoort Polikliniek
-Den Haag 42 werkdagen
+Den Haag 42 dagen
 JKZ Meer informatie
 Meer informatie Sluiten
 Juliana Kinderziekenhuis
-54 werkdagen
-Zoetermeer 21 werkdagen
+49 dagen
+Zoetermeer 20 dagen
 Incontinentie bij de vrouw
 Zorgsoort Polikliniek
-Den Haag 60 werkdagen
+Den Haag 60 dagen
 JKZ Meer informatie
 Meer informatie Sluiten
 Juliana Kinderziekenhuis
@@ -1493,7 +1493,7 @@ n.n.t.b.
 Zoetermeer n.n.t.b.
 Niersteenvergruizing
 Zorgsoort Behandeling
-Den Haag 14 werkdagen
+Den Haag 24 dagen
 JKZ Meer informatie
 Meer informatie Sluiten
 Juliana Kinderziekenhuis
@@ -1517,7 +1517,7 @@ Juliana Kinderziekenhuis
 Zoetermeer n.n.t.b.
 Operatieve behandeling vergrote prostaat
 Zorgsoort Behandeling
-Den Haag 105 werkdagen
+Den Haag 105 dagen
 JKZ Meer informatie
 Meer informatie Sluiten
 Juliana Kinderziekenhuis
@@ -1548,12 +1548,12 @@ Juliana Kinderziekenhuis
 Zoetermeer
 Algemeen
 Polikliniek
-42 werkdagen
-54 werkdagen
-21 werkdagen
+42 dagen
+49 dagen
+20 dagen
 Incontinentie bij de vrouw
 Polikliniek
-60 werkdagen
+60 dagen
 — Geen gegevens
 n.n.t.b.
 Besnijdenis als zelfstandige verrichting
@@ -1563,7 +1563,7 @@ n.n.t.b.
 n.n.t.b.
 Niersteenvergruizing
 Behandeling
-14 werkdagen
+24 dagen
 — Geen gegevens
 — Geen gegevens
 Operatieve behandeling prostaatkanker
@@ -1578,7 +1578,7 @@ n.n.t.b.
 n.n.t.b.
 Operatieve behandeling vergrote prostaat
 Behandeling
-105 werkdagen
+105 dagen
 — Geen gegevens
 n.n.t.b.
 Percutane niersteenverwijdering

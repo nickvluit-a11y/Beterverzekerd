@@ -1,5 +1,5 @@
 source: https://www.alrijne.nl/naar-het-ziekenhuis/wanneer-kan-ik-terecht/
-fetched: 2026-12-21
+fetched: 2026-12-24
 
 Wanneer kan ik terecht? Toegangs- en wachttijden bij Alrijne - Alrijne Ziekenhuis
 Flinke wachtlijsten
@@ -18,7 +18,7 @@ We concentreren ons op de patiënten in ons eigen verzorgingsgebied. U kunt Prim
 Wachttijden voor poliklinieken in kalenderdagen
 Op deze pagina pagina vindt u het aantal dagen tussen het moment dat u een afspraak maakt voor een polikliniek bezoek, tot het moment dat u terecht kunt. De wachttijden zijn gemiddelde wachttijden. puc.overheid.nl Lees meer over de verplichting van de NZA om wachttijden te publiceren.
 Let op: dit zijn gemiddelde en geschatte wachttijden. In de praktijk kan dat afwijken, afhankelijk van bijvoorbeeld de ernst van de klacht, het specialisme en de beschikbaarheid van de agenda. Spoedzorg heeft altijd voorrang. Als u precies wilt weten wat de wachttijd voor de polikliniek is, kunt u bellen met de polikliniek van het specialisme.
-De wachttijden zijn voor het laatst bijgewerkt op 8 december 2026.
+De wachttijden zijn voor het laatst bijgewerkt op 22 december 2026.
 Specialisme
 Locatie
 Wachttijd in dagen
@@ -36,25 +36,25 @@ Alphen aan den Rijn
 49
 Chirurgie
 Leiden
-30
+29
 Chirurgie
 Leiderdorp
-3
+4
 Dermatologie
 Alphen aan den Rijn
-52
+45
 Dermatologie
 Leiden
-53
+50
 Dermatologie
 Leiderdorp
-54
+46
 Dermatologie
 Katwijk
-61
+68
 Dermatologie
 Sassenheim
-60
+46
 Gynaecologie
 Alphen aan den Rijn
 60
@@ -69,10 +69,10 @@ Alphen aan den Rijn
 100
 Interne geneeskunde
 Leiden
-79
+72
 Interne geneeskunde
 Leiderdorp
-94
+87
 Kindergeneeskunde
 Alphen aan den Rijn
 180
@@ -95,10 +95,10 @@ Longgeneeskunde
 Alphen aan den Rijn
 Longgeneeskunde
 Leiden
-58
+79
 Longgeneeskunde
 Leiderdorp
-61
+80
 Maag- darm en leverziekten
 Alphen aan den Rijn
 180
@@ -110,7 +110,7 @@ Leiderdorp
 180
 Maag- darm en leverziekten 1e lijns gastrocopie zonder sedatie
 Leiden
-37
+39
 Maag- darm en leverziekten 1e lijns gastrocopie zonder sedatie
 Leiderdorp
 57
@@ -146,13 +146,13 @@ Leiderdorp
 200
 Orthopedie
 Alphen aan den Rijn
-29
+18
 Orthopedie
 Leiden
-9
+10
 Orthopedie
 Leiderdorp
-11
+8
 Ouderen geneeskunde
 Alphen aan den Rijn
 40
@@ -173,10 +173,10 @@ Leiderdorp
 10
 Pijnbehandelcentrum
 Alphen aan den Rijn
-70
+150
 Pijnbehandelcentrum
 Leiden
-70
+150
 Pijnbehandelcentrum neuromodulatie
 Alphen aan den Rijn
 14
@@ -185,103 +185,103 @@ Leiden
 14
 Reumatologie
 Alphen aan den Rijn
-103
+96
 Sportgeneeskunde
 Alphen aan den Rijn
-37
+33
 Sportgeneeskunde
 Leiden
-38
+33
 Sportgeneeskunde
 Leiderdorp
-46
+53
 Urologie
 Alphen aan den Rijn
+30
+Urologie
+Leiden
+24
+Urologie
+Leiderdorp
 9
-Urologie
-Leiden
-29
-Urologie
-Leiderdorp
-2
 Wachttijden Radiologie en Nucleaire Geneeskunde
-Het onderstaande overzicht van wachttijden in kalenderdagen van Radiologie en Nucleaire Geneeskunde is op 8 december 2026 bijgewerkt.
+Het onderstaande overzicht van wachttijden in kalenderdagen van Radiologie en Nucleaire Geneeskunde is op 22 december 2026 bijgewerkt.
 Radiologie
 Angiografie P
 9
 Beenassen P
-11
+14
 CT colongrafie H
 7
 CT met contrast P
-10
+9
 CT zonder contrast P
-6
+4
 Defaecogram P
-40
+39
 Duplex P
-5
+8
 Dupplex carotiden P
-7
+3
 Echo abdomen H
-9
+13
 Echo abdomen P
-9
+13
 Echo mamma links
-7
+3
 Echo mamma rechts
-7
+3
 Echo MSK H
-7
+8
 Echo MSK P
-7
+8
 Injectie medicatie P
-7
-Mammografie CR
-22
-Mammografie HL
 6
+Mammografie CR
+17
+Mammografie HL
+3
 Mammografie HR
 nvt
 Mammografie LR
 nvt
 MRA bekken benen
-22
+21
 MRI 20 min P
-22
+21
 MRI 30 min P
-22
+21
 MRI 40 min P
-22
+21
 MRI arthro P
 16
 Oes. met logopedist P
-16
+7
 Oesphagus P
-9
+7
 Portacath
-32
+41
 VAB links
-11
+9
 VAB rechts
-11
+9
 Nucleaire geneeskunde
 Botdensitometrie zonder behandel advies
-33
+26
 FDG
-4
+3
 Mammascintigrafie
 14
 N2 (schilklierscintigrafie)
-6
+2
 NaF
-34
+23
 PSMA
-16
+30
 RB
-18
+11
 Wachttijden behandelingen en operaties
-Het onderstaande overzicht van wachttijden van behandelingen is op 8 december 2026 bijgewerkt.
+Het onderstaande overzicht van wachttijden van behandelingen is op 22 december 2026 bijgewerkt.
 Niet iedere behandeling of operatie staat in deze lijst. Hier staan alleen de veelvoorkomende behandelingen. Alleen voor deze behandelingen is het mogelijk om een zo betrouwbaar mogelijk beeld voor u te schetsen. Wij baseren onze wachttijden op de planning van de komende twee maanden. De onderstaande tijden geven een inschatting, maar kunnen afwijken van de daadwerkelijke wachttijd, bijvoorbeeld door spoedoperaties of uitval van personeel.
 Als u wilt weten wat de wachttijd van uw operatie of behandeling is, kunt u ook bellen met de Opnameplanning.
 Specialisme
@@ -291,15 +291,14 @@ Wachttijd in dagen
 Cardiologie
 Hartkatheterisatie (cardiologie)
 Leiderdorp
-42
+50
 Chirurgie
 (Vaat)chirurgische behandeling spataderen (heelkunde)
 Leiderdorp
-68
 Chirurgie
 Galblaasverwijdering (heelkunde)
 Leiden
-59
+72
 Chirurgie
 Galblaasverwijdering (heelkunde)
 Leiderdorp
@@ -312,22 +311,22 @@ Leiderdorp
 Chirurgie
 Operatieve behandeling liesbreuk (hernia inguinalis/ hernia femoralis) (heelkunde)
 Alphen aan den Rijn
-81
+120
 Chirurgie
 Operatieve behandeling liesbreuk (hernia inguinalis/ hernia femoralis) (heelkunde)
 Leiden
-135
+151
 Chirurgie
 Operatieve behandeling liesbreuk (hernia inguinalis/ hernia femoralis) (heelkunde)
 Leiderdorp
-74
+62
 Chirurgie
 Operatieve behandeling navelbreuk (hernia umbilicalis) bij volwassenen (heelkunde)
 Alphen aan den Rijn
 Chirurgie
 Operatieve behandeling navelbreuk (hernia umbilicalis) bij volwassenen (heelkunde)
 Leiden
-91
+97
 Chirurgie
 Operatieve behandeling navelbreuk (hernia umbilicalis) bij volwassenen (heelkunde)
 Leiderdorp
@@ -337,7 +336,7 @@ Leiden
 Gynaecologie
 Geïsoleerde/ op zichzelf staande baarmoederverwijdering (gynaecologie)
 Leiderdorp
-91
+119
 Gynaecologie
 Operatieve behandeling urine-incontinentie en/of verzakking bij vrouw (gynaecologie)
 Leiden
@@ -348,29 +347,28 @@ Leiderdorp
 Keel-Neus-Oor Heelkunde
 Plaatsen middenoorbeluchtingsbuisjes (kno)
 Leiden
-49
+48
 Keel-Neus-Oor Heelkunde
 Plaatsen middenoorbeluchtingsbuisjes (kno)
 Leiderdorp
 Keel-Neus-Oor Heelkunde
 Primaire operatieve behandeling van afwijkingen van neustussenschot (kno)
 Leiden
-149
+209
 Keel-Neus-Oor Heelkunde
 Primaire operatieve behandeling van afwijkingen van neustussenschot (kno)
 Leiderdorp
 Keel-Neus-Oor Heelkunde
 Tonsillectomie en/of adenotomie (kno)
 Leiden
-86
+77
 Keel-Neus-Oor Heelkunde
 Tonsillectomie en/of adenotomie (kno)
 Leiderdorp
-66
+70
 Neurochirurgie
 Neurolyse perifere zenuw, waaronder carpaal tunnel syndroom (neurochirurgie)
 Leiden
-111
 Neurochirurgie
 Operatieve behandeling hernia nuclei pulposi/kanaalstenose (orthopedie, neurochirurgie)
 Leiderdorp
@@ -378,19 +376,19 @@ Leiderdorp
 Oogheelkunde
 Initiële staaroperatie (oogheelkunde)
 Alphen aan den Rijn
-53
+56
 Oogheelkunde
 Initiële staaroperatie (oogheelkunde)
 Leiden
-50
+47
 Oogheelkunde
 Initiële staaroperatie (oogheelkunde)
 Leiderdorp
-77
+84
 Oogheelkunde
 Ooglidcorrectie (oogheelkunde)
 Alphen aan den Rijn
-47
+45
 Oogheelkunde
 Ooglidcorrectie (oogheelkunde)
 Leiden
@@ -398,30 +396,30 @@ Leiden
 Orthopedie
 Initiële totale heupvervanging (orthopedie)
 Leiderdorp
-103
+105
 Orthopedie
 Initiële totale knie vervanging (orthopedie)
 Leiderdorp
-142
+153
 Orthopedie
 Operatieve behandeling meniscus en/of kniebanden (geen vers letsel, exclusief artroscopische behandeling) (heelkunde, orthopedie)
 Leiden
-52
+58
 Orthopedie
 Operatieve behandeling meniscus en/of kniebanden (geen vers letsel, exclusief artroscopische behandeling) (heelkunde, orthopedie)
 Leiderdorp
-88
 Plastische chirurgie
 Operatieve behandeling contractuur van Dupuytren (plastische chirurgie)
-Leiderdorp
+Leiden
+59
 Plastische chirurgie
 Operatieve borstreconstructie (plastische chirurgie)
 Leiden
-153
+135
 Plastische chirurgie
 Operatieve borstreconstructie (plastische chirurgie)
 Leiderdorp
-86
+115
 Urologie
 Besnijdenis als zelfstandige verrichting (urologie, heelkunde)
 Leiderdorp
@@ -431,6 +429,5 @@ Leiderdorp
 Urologie
 Percutane niersteenverwijdering (urologie)
 Leiderdorp
-43
 back to top
 Terug naar boven

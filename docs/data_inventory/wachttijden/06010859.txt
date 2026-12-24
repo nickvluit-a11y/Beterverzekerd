@@ -1,5 +1,5 @@
 source: https://www.asz.nl/wachttijden/
-fetched: 2026-12-21
+fetched: 2026-12-24
 
 Wachttijden | Ziekenhuis met hoofd, hart en ziel
 Praktische informatie
@@ -21,49 +21,49 @@ Te lang wachten?
 Wij doen ons best om u zo snel mogelijk te helpen. Wanneer u de wachttijd desondanks te lang vindt, kunt u contact opnemen met de polikliniek/afdeling, of uw huisarts nogmaals om advies vragen, of uw zorgverzekeraar vragen om wachtlijstbemiddeling.
 Kies hier het specialisme:
 Alle specialismen Allergologie Cardiologie Dermatologie Geriatrie Gynaecologie / Verloskunde Heelkunde / Chirurgie Interne geneeskunde Kindergeneeskunde KNO - Keel, Neus- en Oorheelkunde Longziekten Maag-darm-leverziekten (MDL)/ Gastro-enterologie Neurochirurgie Neurologie Nucleaire Geneeskunde Oogheelkunde Orthopedie Pijnbehandelcentrum Plastische chirurgie Psychiatrie Radiologie Regionaal Bekkenbodem Centrum (RBC) Reumatologie Slaapwaakcentrum Sportgeneeskunde Urologie
-De poliklinische wachttijd is actueel en voor het laatst aangepast op: 08-12-2026
-Wachttijd voor behandeling/opname is voor het laatst aangepast op: 08-12-2026
+De poliklinische wachttijd is actueel en voor het laatst aangepast op: 22-12-2026
+Wachttijd voor behandeling/opname is voor het laatst aangepast op: 22-12-2026
 Ziet u een * staan in de tabel dan is er geen wachttijd beschikbaar. De reden hiervoor is dat er onvoldoende metingen zijn om de wachttijd nauwkeurig te kunnen bepalen. De wachttijden worden gemeten in kalenderdagen (dus niet in werkdagen).
 Allergologie
 dagen
 Poliklinisch
 Algemeen
 Zwijndrecht
-51
+49
 Cardiologie
 dagen
 Poliklinisch
 Algemeen
 Dordwijk
-26
+21
 Sliedrecht
-26
+22
 Zwijndrecht
-24
+21
 Behandeling/opname
 Dotterbehandeling
 Dordwijk
-17
+28
 Hartkatheterisatie
 Dordwijk
-14
+24
 Dermatologie
 dagen
 Poliklinisch
 Algemeen
 Dordwijk
-30
+28
 Sliedrecht
-38
+36
 Zwijndrecht
-31
+36
 Ridderkerk
 36
 Spataderen (flebologie / endovasculaire procedure)
 Dordwijk
-93
+72
 Zwijndrecht
-88
+75
 Geriatrie
 dagen
 Poliklinisch
@@ -88,21 +88,21 @@ Dordwijk
 Behandeling/opname
 Geïsoleerde/ op zichzelf staande baarmoederverwijdering
 Dordwijk
-74
+82
 IUI
 Dordwijk
-25
+26
 IVF/ICSI
 Dordwijk
-38
+44
 Operatieve behandeling urine-incontinentie en/of verzakking bij vrouw
 Dordwijk
-77
+99
 Zwijndrecht
-77
+*
 Sterilisatie vrouw als zelfstandige verrichting
 Dordwijk
-57
+*
 Zwijndrecht
 *
 Heelkunde / Chirurgie
@@ -112,43 +112,43 @@ Algemeen
 Dordwijk
 3
 Sliedrecht
-2
+9
 Zwijndrecht
-2
+9
 Claudicatio (vaatchirurgie, etalagebenen)
 Dordwijk
-2
+3
 Kleine verrichtingen
 Dordwijk
-43
+36
 Zwijndrecht
-43
+36
 Mammachirurgie-Breastclinic
 Dordwijk
-4
+3
 Proctologische ingreep
 Dordwijk
 46
 Behandeling/opname
 Galblaasverwijdering
 Dordwijk
-44
+27
 Zwijndrecht
-45
+50
 Operatieve behandeling goedaardige aandoeningen van/rondom de anus
 Zwijndrecht
-38
+60
 Operatieve behandeling liesbreuk (hernia inguinalis/ hernia femoralis)
 Dordwijk
-26
+*
 Zwijndrecht
-42
+40
 Operatieve behandeling navelbreuk (hernia umbilicalis) bij volwassenen
 Zwijndrecht
-55
+56
 Volumereductieoperatie maag bij overgewicht
 Dordwijk
-35
+*
 Zwijndrecht
 *
 Onderzoek
@@ -163,11 +163,11 @@ dagen
 Poliklinisch
 Algemeen
 Dordwijk
-32
+22
 Sliedrecht
-38
+35
 Zwijndrecht
-41
+56
 Diabetes mellitus
 Sliedrecht
 38
@@ -175,22 +175,22 @@ Zwijndrecht
 46
 Hematologie / Oncologie
 Dordwijk
-20
+23
 Nefrologie
 Dordwijk
-31
+28
 Zwijndrecht
-48
+56
 Kindergeneeskunde
 dagen
 Poliklinisch
 Algemeen
 Dordwijk
-21
+34
 Sliedrecht
-21
+34
 Zwijndrecht
-21
+34
 KNO - Keel, Neus- en Oorheelkunde
 dagen
 Poliklinisch
@@ -206,7 +206,7 @@ Plaatsen middenoorbeluchtingsbuisjes
 Dordwijk
 *
 Zwijndrecht
-24
+25
 Primaire operatieve behandeling van afwijkingen van neustussenschot
 Dordwijk
 *
@@ -216,7 +216,7 @@ Tonsillectomie en/of adenotomie
 Dordwijk
 *
 Zwijndrecht
-34
+35
 Onderzoek
 Gehoortest (audiometrie)
 Dordwijk
@@ -361,43 +361,43 @@ dagen
 Poliklinisch
 Algemeen
 Dordwijk
-10
+8
 Sliedrecht
-9
+14
 Zwijndrecht
 9
 Kinderorthopedie
 Dordwijk
-16
+20
 Zwijndrecht
-31
+14
 Behandeling/opname
 Diagnostische en/of therapeutische kijkoperatie knie
 Dordwijk
 *
 Zwijndrecht
-58
+86
 Initiële totale heupvervanging
 Dordwijk
-91
+106
 Zwijndrecht
-69
+75
 Initiële totale knie vervanging
 Dordwijk
-100
+85
 Zwijndrecht
-61
+81
 Operatieve behandeling meniscus en/of kniebanden (geen vers letsel, exclusief artroscopische behandeling)
 Dordwijk
 *
 Zwijndrecht
-55
+86
 Pijnbehandelcentrum
 dagen
 Poliklinisch
 Eerste consult pijnbehandeling
 Zwijndrecht
-46
+42
 Plastische chirurgie
 dagen
 Poliklinisch
@@ -411,7 +411,7 @@ Operatieve behandeling contractuur van Dupuytren
 Dordwijk
 *
 Zwijndrecht
-62
+79
 Operatieve borstreconstructie
 Dordwijk
 *
@@ -422,7 +422,7 @@ dagen
 Poliklinisch
 Afspraak voor Intake
 Dordwijk
-14
+17
 Zwangerenpoli
 Dordwijk
 24
@@ -431,20 +431,20 @@ dagen
 Onderzoek
 CT-scan
 Dordwijk
-20
+28
 Zwijndrecht
-17
+31
 Echografie
 Dordwijk
 54
 Zwijndrecht
-12
+20
 MRI knie
 Dordwijk
-24
+23
 MRI LWK
 Dordwijk
-14
+12
 Röntgenonderzoek
 Dordwijk
 1
@@ -475,7 +475,7 @@ Zwijndrecht
 180
 Slaapstoornissen
 Zwijndrecht
-90
+60
 Snurken
 Zwijndrecht
 45
@@ -484,10 +484,10 @@ dagen
 Poliklinisch
 Aandoeningen houdings- en bewegingsapparaat
 Dordwijk
-67
+65
 Inspanningsgerelateerde klachten
 Dordwijk
-45
+44
 Urologie
 dagen
 Poliklinisch
@@ -504,12 +504,12 @@ Dordwijk
 Behandeling/opname
 Operatieve behandeling bij vergrote prostaat
 Dordwijk
-141
+83
 Zwijndrecht
 *
 Operatieve behandeling prostaatcarcinoom
 Dordwijk
-*
+80
 Zwijndrecht
 *
 Operatieve behandeling urine-incontinentie en/of blaasverzakking bij man

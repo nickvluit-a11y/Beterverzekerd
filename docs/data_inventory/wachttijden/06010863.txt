@@ -1,5 +1,5 @@
 source: https://www.spijkenissemc.nl/patienten/wachttijden/
-fetched: 2026-12-21
+fetched: 2026-12-24
 
 Wachttijden - Spijkenisse Medisch Centrum
 oEmbed (JSON) oEmbed (XML)
@@ -61,7 +61,7 @@ Colonscopie met sedatie
 CT- scan
 42 dagen
 Echografie
-1 dag
+24 dagen
 Gastroscopie
 16 dagen
 Mammografie
@@ -125,7 +125,7 @@ Poliklinische ingrepen
 Besnijdenis volwassenen
 45 dagen
 Carpaal Tunnel Syndroom
-42 dagen
+8 dagen
 Extractie gebitselement(en) zonder algehele verdoving
 8 dagen
 Goedaardige aandoeningen van/rondom de anus
@@ -135,7 +135,7 @@ Spataderen
 Sterilisatie man
 365 dagen
 Triggerfingerrelease
-21 dagen
+8 dagen
 Vergruizen niersteen
 8 dagen
 Wortelpuntbehandeling (apex)

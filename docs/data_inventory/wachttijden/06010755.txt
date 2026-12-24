@@ -1,5 +1,5 @@
 source: https://www.rkz.nl/informatie/wachttijden/
-fetched: 2026-12-21
+fetched: 2026-12-24
 
 Wachttijden - Rode Kruis Ziekenhuis
 Doorgaan naar inhoud
@@ -16,7 +16,7 @@ Heeft u met spoed zorg nodig?
 De vermelde wachttijden gelden niet voor spoedzorg. Heeft u dringend medische hulp nodig? Neem dan contact op met uw huisarts of, buiten kantooruren, de huisartsenpost. Uw huisarts beoordeelt of een spoedafspraak bij een specialist noodzakelijk is.
 Bel bij direct levensgevaar 112.
 Overzicht van wachttijden
-Hieronder vindt u per specialisme de wachttijden voor afspraken, onderzoeken en behandelingen. De wachttijden gelden voor reguliere, geplande zorg. Spoedzorg is niet opgenomen in dit overzicht. Laatst bijgewerkt op: 27 november 2026
+Hieronder vindt u per specialisme de wachttijden voor afspraken, onderzoeken en behandelingen. De wachttijden gelden voor reguliere, geplande zorg. Spoedzorg is niet opgenomen in dit overzicht. Laatst bijgewerkt op: 24 december 2026
 Anaesthesie / pijnpoli
 Specialisme
 Wachttijd (dagen)
@@ -39,10 +39,10 @@ Spataderpoli
 59
 Poli
 (vaat)chirurgische Behandeling Spataderen
-140
+60
 Behandeling
 Volumereductieoperatie Maag
-80
+65
 Behandeling
 Galblaasverwijdering
 60
@@ -54,16 +54,16 @@ Chirurgie – Mammapoli / Borstonderzoek
 0
 Poli
 Chirurgie – Algemeen
-31
+5
 Poli
 Operatieve Behandeling Goedaardige Aandoeningen Van/rondom De Anus
-75
+55
 Behandeling
 Navelbreuk
 85
 Behandeling
 Chirurgie – Vaatchirurgie
-19
+25
 Poli
 Dermatologie
 Specialisme
@@ -76,7 +76,7 @@ Spataderen
 45
 Behandeling
 Dermatologie – Algemeen
-53
+48
 Poli
 Geriatrie
 Specialisme
@@ -96,16 +96,16 @@ Operatieve Behandeling Urine-incontinentie En/of Verzakking Bij De Vrouw
 130
 Behandeling
 Baarmoederverwijdering
-95
+100
 Behandeling
 Fertiliteitpoli
-80
+101
 Poli
 Gynaecologie – Algemeen
-53
+84
 Poli
 Iui (vruchtbaarheidsbehandeling)
-80
+101
 Behandeling
 Interne geneeskunde
 Specialisme
@@ -119,19 +119,19 @@ Specialisme
 Wachttijd (dagen)
 Poli/Behandeling/Radiologie
 Slaaponderzoek / Polysomnografie
-14
+30
 Radiologie
 Oorbuisjes
-25
+20
 Behandeling
 Neustussenschot
-140
+150
 Behandeling
 Neus- En/of Keelamandelen
-130
+140
 Behandeling
 Kno – Algemeen
-25
+35
 Poli
 Kindergeneeskunde
 Specialisme
@@ -145,10 +145,10 @@ Specialisme
 Wachttijd (dagen)
 Poli/Behandeling/Radiologie
 Longgeneeskunde – Algemeen
-45
+38
 Poli
 Slaapcentra
-14
+30
 Poli
 MDL
 Specialisme
@@ -158,13 +158,13 @@ Maag, Darm En Leverziekten – Algemeen
 78
 Poli
 Gastroscopie Met Roesje
-31
+29
 Poli
 Colonoscopie Via Eerste Lijn
-36
+37
 Poli
 Gastroscopie Zonder Roesje
-21
+13
 Poli
 MKA
 Specialisme
@@ -194,7 +194,7 @@ Specialisme
 Wachttijd (dagen)
 Poli/Behandeling/Radiologie
 Neurologie – Algemeen
-28
+42
 Poli
 Orthopedie
 Specialisme
@@ -210,23 +210,23 @@ Kijk Operatie Knie
 70
 Behandeling
 Totale Heupvervanging
-95
+100
 Behandeling
 Behandeling Meniscus En/of Kniebanden
-90
+85
 Behandeling
 Plastische Chirurgie
 Specialisme
 Wachttijd (dagen)
 Poli/Behandeling/Radiologie
 Plastische Chirurgie – Algemeen
-40
+26
 Poli
 Borstreconstructie
-150
+160
 Behandeling
 Dupuytren
-40
+70
 Behandeling
 Triggerfingerrelease
 0
@@ -239,23 +239,23 @@ Specialisme
 Wachttijd (dagen)
 Poli/Behandeling/Radiologie
 Psychiatrie
-14
+16
 Poli
 Radiologie
 Specialisme
 Wachttijd (dagen)
 Poli/Behandeling/Radiologie
 Echografie – Buik
-21
+10
 Radiologie
 Mammografie
 1
 Radiologie
 Mri Rug
-3
+1
 Radiologie
 Mri Heup(en) / Onderste Extremiteit(en).
-3
+1
 Radiologie
 Ct – Buik
 3
@@ -272,23 +272,23 @@ Specialisme
 Wachttijd (dagen)
 Poli/Behandeling/Radiologie
 Revalidatie – Algemeen
-7
+8
 Poli
 Urologie
 Specialisme
 Wachttijd (dagen)
 Poli/Behandeling/Radiologie
 Besnijdenis (circumcisie)
-45
+40
 Behandeling
 Urologie – Algemeen
-61
+82
 Poli
 Operatieve Behandeling Bij Vergrote Prostaat (turp)
-30
+40
 Behandeling
 Sterilisatie Man (vasectomie)
-25
+40
 Behandeling
 Close Modal
 Waar bent u naar op zoek?

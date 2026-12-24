@@ -4,30 +4,30 @@
 
 478 locaties in de zorgzoeker, 189 gekoppeld aan onze locaties, 135 organisaties met een status.
 
-Status per organisatie: gecontracteerd 79, vergoed_als_contract 39, in_onderhandeling 17
+Status per organisatie: gecontracteerd 92, vergoed_als_contract 28, in_onderhandeling 15
 
 Niet gekoppeld (eerste 40):
 
-- Polikliniek Utrecht Overvecht, Neckardreef 6, Utrecht (vergoed_als_contract)
+- Polikliniek Utrecht Overvecht, Neckardreef 6, Utrecht (gecontracteerd)
 - Prinses Máxima Centrum voor Kinderoncologie B.V., Heidelberglaan 25, Utrecht (gecontracteerd)
 - A.A. Hijmans van den Berghgebouw, Universiteitsweg 98, Utrecht (vergoed_als_contract)
 - Stratenum, Universiteitsweg 100, Utrecht (vergoed_als_contract)
 - Wilhelmina Kinderziekenhuis, Lundlaan 6, Utrecht (vergoed_als_contract)
-- St. Antonius Ziekenhuis Locatie Utrecht, Soestwetering 1, Utrecht (vergoed_als_contract)
-- St. Antonius Spatadercentrum, Van Lawick van Pabstlaan 12, De Meern (vergoed_als_contract)
-- Polikliniek Houten, Hofspoor 2, Houten (vergoed_als_contract)
+- St. Antonius Ziekenhuis Locatie Utrecht, Soestwetering 1, Utrecht (gecontracteerd)
+- St. Antonius Spatadercentrum, Van Lawick van Pabstlaan 12, De Meern (gecontracteerd)
+- Polikliniek Houten, Hofspoor 2, Houten (gecontracteerd)
 - UMC Utrecht, loc. Alexander Monro Ziekenhuis, Professor Bronkhorstlaan 10, Bilthoven (vergoed_als_contract)
 - Diakonessenhuis, loc. Zeist, Jagersingel 1, Zeist (vergoed_als_contract)
 - Liesbreukcentrum Nederland, loc. Diakonessenhuis Zeist, Jagersingel 1, Zeist (vergoed_als_contract)
 - Sint Maartenskliniek Woerden, Polanerbaan 2, Woerden (gecontracteerd)
-- St. Antonius Ziekenhuis Locatie Woerden, Polanerbaan 2, Woerden (vergoed_als_contract)
-- St. Antonius Ziekenhuis, spatadercentrum Woerden, Polanerbaan 2, Woerden (vergoed_als_contract)
+- St. Antonius Ziekenhuis Locatie Woerden, Polanerbaan 2, Woerden (gecontracteerd)
+- St. Antonius Ziekenhuis, spatadercentrum Woerden, Polanerbaan 2, Woerden (gecontracteerd)
 - Barbara Polikliniek, Elisabethdreef 4, Culemborg (gecontracteerd)
 - Diakonessenhuis, loc. Doorn, Bergweg 2, Doorn (vergoed_als_contract)
 - Meander Medisch Centrum Locatie Baarn, Baarnsche dijk 8, Baarn (gecontracteerd)
 - Stichting Tergooi (Blaricum), Rijksstraatweg 1, Blaricum (vergoed_als_contract)
 - Meander Medisch Centrum Locatie Leusden, De Mulderij 2, Leusden (gecontracteerd)
-- Bloedafname Mijdrecht, Hoofdweg 1, Mijdrecht (vergoed_als_contract)
+- Bloedafname Mijdrecht, Hoofdweg 1, Mijdrecht (gecontracteerd)
 - Rivas Locatie Lingepolikliniek, Lingesteynplantsoen 3, Leerdam (gecontracteerd)
 - Meander Medisch Centrum Locatie Bunschoten, Chopinstraat 2d, Bunschoten-Spakenburg (gecontracteerd)
 - Polikliniek Schoonhoven, Oranjeplaats 21g, Schoonhoven (gecontracteerd)
@@ -51,9 +51,9 @@ Niet gekoppeld (eerste 40):
 
 ## vgz_zorgzoeker
 
-875 locaties in de zorgzoeker, 321 gekoppeld aan onze locaties, 170 organisaties met een status.
+876 locaties in de zorgzoeker, 322 gekoppeld aan onze locaties, 170 organisaties met een status.
 
-Status per organisatie: gecontracteerd 83, vergoed_als_contract 68, in_onderhandeling 19
+Status per organisatie: gecontracteerd 103, vergoed_als_contract 50, in_onderhandeling 17
 
 Niet gekoppeld (eerste 40):
 
@@ -62,14 +62,14 @@ Niet gekoppeld (eerste 40):
 - Revalidatie-Centrum De Hoogstraat, Rembrandtkade 10, Utrecht (gecontracteerd)
 - Cardiologie Centrum, loc. Utrecht, Herculesplein 379, Utrecht (gecontracteerd)
 - Stichting ZIZ, Utrecht, Smakkelaarshoek 18, Utrecht (gecontracteerd)
-- Stg ZBC Eyescan loc. Utrecht, Koningin Wilhelminalaan 5, Utrecht (vergoed_als_contract)
+- Stg ZBC Eyescan loc. Utrecht, Koningin Wilhelminalaan 5, Utrecht (gecontracteerd)
 - St. Antonius Ziekenhuis, loc. polikliniek Utrecht Overvecht, Neckardreef 6, Utrecht (vergoed_als_contract)
 - TopzorgGroep Utrecht, Jan Cornelisz Maylaan 6, Utrecht (gecontracteerd)
 - Medical Park (Proctos Kliniek), loc. Bosch en Duin, Biltseweg 14, Bosch En Duin (in_onderhandeling)
 - St. Antonius Ziekenhuis, loc. polikliniek Houten, Hofspoor 2, Houten (vergoed_als_contract)
-- Diak Clinic, Jagersingel 1, Zeist (vergoed_als_contract)
-- Diakonessenhuis, loc. Zeist, Jagersingel 1, Zeist (vergoed_als_contract)
-- Liesbreukcentrum Nederland, Jagersingel 1, Zeist (vergoed_als_contract)
+- Diak Clinic, Jagersingel 1, Zeist (gecontracteerd)
+- Diakonessenhuis, loc. Zeist, Jagersingel 1, Zeist (gecontracteerd)
+- Liesbreukcentrum Nederland, Jagersingel 1, Zeist (gecontracteerd)
 - Ceulen Klinieken, loc. Utrecht, Grauwaartsingel 476, Utrecht (gecontracteerd)
 - Het Expertisecentrum - Dr. Brinkmann Kliniek, loc. Nieuwegein, Edisonbaan 22, Nieuwegein (gecontracteerd)
 - St. Antonius Ziekenhuis, loc. Utrecht, Soestwetering 1, Utrecht (vergoed_als_contract)
@@ -83,7 +83,7 @@ Niet gekoppeld (eerste 40):
 - Instituut voor Hyperbare Geneeskunde, loc. Utrecht, Nijverheidsweg 17, Maarssen (in_onderhandeling)
 - MKA Kliniek, loc. Utrecht, Nieuwe Vaart 1, Vleuten (in_onderhandeling)
 - Militair Revalidatiecentrum Aardenburg, Korte Molenweg 3, Doorn (gecontracteerd)
-- Diakonessenhuis, loc. Doorn, Bergweg 2, Doorn (vergoed_als_contract)
+- Diakonessenhuis, loc. Doorn, Bergweg 2, Doorn (gecontracteerd)
 - Velthuis kliniek, loc. Hilversum, Marathon 6, Hilversum (vergoed_als_contract)
 - Xpert Clinics | Oogzorg, loc. Hilversum, Marathon 2, Hilversum (vergoed_als_contract)
 - Ziekenhuis Rivierenland, loc. Barbara polikliniek, Elisabethdreef 4, Culemborg (gecontracteerd)
@@ -102,7 +102,7 @@ Niet gekoppeld (eerste 40):
 
 1023 locaties in de zorgzoeker, 268 gekoppeld aan onze locaties, 167 organisaties met een status.
 
-Status per organisatie: gecontracteerd 71, in_onderhandeling 65, vergoed_als_contract 31
+Status per organisatie: gecontracteerd 93, vergoed_als_contract 56, in_onderhandeling 18
 
 Niet gekoppeld (eerste 40):
 
@@ -115,30 +115,30 @@ Niet gekoppeld (eerste 40):
 - DIANET LOCATIE GEZONDHEIDSHUIS, Bosboomstraat 1, Utrecht (in_onderhandeling)
 - BARTIMEUS, Van Renesselaan 30, Zeist (gecontracteerd)
 - Medinello (TopzorgGroep), loc. Zeist, Badmeester Schenkpad 14, Zeist (gecontracteerd)
-- St. Antonius Ziekenhuis, loc. polikliniek Utrecht Overvecht, Neckardreef 6, Utrecht (in_onderhandeling)
+- St. Antonius Ziekenhuis, loc. polikliniek Utrecht Overvecht, Neckardreef 6, Utrecht (gecontracteerd)
 - Diakonessenhuis, loc. Zeist, Jagersingel 1, Zeist (vergoed_als_contract)
 - CIR, loc. Zeist, Arnhemse Bovenweg 140, Zeist (gecontracteerd)
-- STICHTING BESTE ZORG, Amersfoortseweg 43, Huis ter Heide (in_onderhandeling)
+- STICHTING BESTE ZORG, Amersfoortseweg 43, Huis ter Heide (gecontracteerd)
 - AC UTRECHT, Van Vollenhovenlaan 659, Utrecht (gecontracteerd)
 - MRI Centrum, loc. mobiele standplaats Utrecht, Amazonedreef 41, Utrecht (vergoed_als_contract)
 - GGMD voor Doven en Slechthorenden, Kanaalweg 93, Utrecht (gecontracteerd)
-- St. Antonius Ziekenhuis, loc. polikliniek Houten, Hofspoor 2, Houten (in_onderhandeling)
-- STICHTING PENTO, Burgemeester Verderlaan 15, Utrecht (vergoed_als_contract)
-- Bergman Clinics, loc. Bilthoven, Professor Bronkhorstlaan 10, Bilthoven (in_onderhandeling)
+- St. Antonius Ziekenhuis, loc. polikliniek Houten, Hofspoor 2, Houten (gecontracteerd)
+- STICHTING PENTO, Burgemeester Verderlaan 15, Utrecht (gecontracteerd)
+- Bergman Clinics, loc. Bilthoven, Professor Bronkhorstlaan 10, Bilthoven (vergoed_als_contract)
 - Proctos Kliniek, loc. Bilthoven, Professor Bronkhorstlaan 10, Bilthoven (in_onderhandeling)
 - Ceulen Klinieken, loc. Utrecht, Grauwaartsingel 476, Utrecht (gecontracteerd)
 - Het Expertisecentrum - Chirurgisch Expertisecentrum, loc. Nieuwegein, Edisonbaan 22, Nieuwegein (in_onderhandeling)
 - Het Expertisecentrum - Dr. Brinkmann Kliniek, loc. Nieuwegein, Edisonbaan 22, Nieuwegein (gecontracteerd)
-- St. Antonius Ziekenhuis, loc. Utrecht, Soestwetering 1, Utrecht (in_onderhandeling)
-- Nederlandse Obesitas Kliniek, loc. Nieuwegein, Zoomstede 17, Nieuwegein (in_onderhandeling)
+- St. Antonius Ziekenhuis, loc. Utrecht, Soestwetering 1, Utrecht (gecontracteerd)
+- Nederlandse Obesitas Kliniek, loc. Nieuwegein, Zoomstede 17, Nieuwegein (gecontracteerd)
 - PoliDirect, loc. Nieuwegein, Weverstedehof 6, Nieuwegein (in_onderhandeling)
 - OCA Zorg (TopzorgGroep), loc. Nieuwegein, Nevelgaarde 58, Nieuwegein (gecontracteerd)
 - MKA Kliniek, loc. Utrecht, Nieuwe Vaart 1, Vleuten (gecontracteerd)
 - Militair revalidatiecentrum Aardenburg, Korte Molenweg 3, Doorn (gecontracteerd)
 - Stichting Telezorg/ Hartis, Herenweg 43, Breukeleveen (vergoed_als_contract)
 - Diakonessenhuis, loc. Doorn, Zonnehuis 2, Doorn (vergoed_als_contract)
-- Velthuis kliniek, loc. Hilversum, Marathon 6, Hilversum (in_onderhandeling)
-- Xpert Clinics | Oogzorg, loc. Hilversum, Marathon 2, Hilversum (in_onderhandeling)
+- Velthuis kliniek, loc. Hilversum, Marathon 6, Hilversum (vergoed_als_contract)
+- Xpert Clinics | Oogzorg, loc. Hilversum, Marathon 2, Hilversum (vergoed_als_contract)
 - Merem behandelcentra, Soestdijkerstraatweg 129, Hilversum (in_onderhandeling)
 - Merem, loc. Hilversum, Soestdijkerstraatweg 129, Hilversum (in_onderhandeling)
 - Ziekenhuis Rivierenland, loc. Barbara polikliniek, Elisabethdreef 4, Culemborg (vergoed_als_contract)

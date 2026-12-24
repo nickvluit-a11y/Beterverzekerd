@@ -1,5 +1,5 @@
 source: https://www.ikazia.nl/wachttijden/poliklinieken
-fetched: 2026-12-21
+fetched: 2026-12-24
 
 Poliklinieken | Ikazia Ziekenhuis
 Je browser is verouderd en geeft deze website mogelijk niet correct weer. Download een moderne browser en ervaar het internet beter, sneller en veiliger!
@@ -27,7 +27,7 @@ Specialisme
 Hoofdlocatie Ikazia
 Cardiologie algemeen
 Hoofdlocatie Ikazia
-33
+35
 Cardiologie
 Hartkatheterisatie
 Hoofdlocatie Ikazia
@@ -45,7 +45,7 @@ Hoofdlocatie Ikazia
 20
 Chirurgie / Heelkunde
 Buitenpoli Slikkerveer
-21
+28
 Chirurgie oncologie﻿
 Hoofdlocatie Ikazia
 -
@@ -53,9 +53,9 @@ Buitenpoli Slikkerveer
 -
 Proctologie
 Hoofdlocatie Ikazia
-57
+52
 Buitenpoli Slikkerveer
-69
+52
 Mammapolikliniek
 Hoofdlocatie Ikazia
 14
@@ -64,14 +64,14 @@ Buitenpoli Slikkerveer
 -
 Spataderen
 Hoofdlocatie Ikazia
-85
+57
 Buitenpoli Slikkerveer
-77
+42
 Verrichtingen algemeen
 Hoofdlocatie Ikazia
-31
+22
 Buitenpoli Slikkerveer
-28
+21
 Behandeling van Carpaal Tunnelsyndroom, Triggerfinger, peesontsteking van de Quervain, Ulnaris neuropathie, ziekte van Dupuytren, CMC1-artrose
 Hoofdlocatie Ikazia
 -
@@ -206,10 +206,10 @@ Hoofdlocatie Ikazia
 Haven polikliniek
 MKA-chirurgie algemeen
 Hoofdlocatie Ikazia
-32
+37
 Mondziekten, Kaak- en Aangezichtschirurgie (MKA)
 Haven polikliniek
-21
+27
 Plaatsen implantaat
 Hoofdlocatie Ikazia
 18
@@ -234,7 +234,7 @@ Hoofdlocatie Ikazia
 10
 KNO Heelkunde
 Buitenpoli Slikkerveer
-9
+15
 Gehoorklachten
 Hoofdlocatie Ikazia
 9
@@ -242,7 +242,7 @@ Buitenpoli Slikkerveer
 -
 Stemklachten
 Hoofdlocatie Ikazia
-9
+15
 Buitenpoli Slikkerveer
 -
 Slaap Apneu Centrum (OSAS)
@@ -275,12 +275,12 @@ Buitenpoli Slikkerveer
 90 tot 730*
 Colonoscopie
 Hoofdlocatie Ikazia
-28
+21
 Buitenpoli Slikkerveer
 -
 Gastroscopie
 Hoofdlocatie Ikazia
-49
+56
 Buitenpoli Slikkerveer
 -
 Sigmoïdoscopie
@@ -300,12 +300,12 @@ Buitenpoli Carnisselande
 Buitenpoli Slikkerveer
 Neurologie algemeen
 Hoofdlocatie Ikazia
-21
+26
 Neurologie
 Buitenpoli Carnisselande
-21
+26
 Buitenpoli Slikkerveer
-21
+26
 Carpaal tunnelsyndroom
 Hoofdlocatie Ikazia
 46
@@ -344,26 +344,26 @@ Buitenpoli Carnisselande
 Buitenpoli Slikkerveer
 Orthopedie algemeen
 Hoofdlocatie Ikazia
-10
+26
 Orthopedie
 Buitenpoli Carnisselande
--
+35
 Buitenpoli Slikkerveer
-30
+26
 Acute knie/meniscus poli
 Hoofdlocatie Ikazia
-10
+14
 Buitenpoli Carnisselande
 -
 Buitenpoli Slikkerveer
 -
 Enkel- of voetklachten
 Hoofdlocatie Ikazia
-60
+80
 Buitenpoli Carnisselande
--
+35
 Buitenpoli Slikkerveer
-30
+26
 Rugklachten
 Hoofdlocatie Ikazia
 90
@@ -386,11 +386,11 @@ Specialisme
 Hoofdlocatie Ikazia
 Plastische chirurgie algemeen
 Hoofdlocatie Ikazia
-6
+17
 Plastische chirurgie
 Handproblemen
 Hoofdlocatie Ikazia
-37
+50
 Plastische chirurgie poliklinische verrichtingen onder lokale verdoving, zoals behandeling van Carpaal Tunnelsyndroom, Triggerfinger, ziekte van Dupuytren, (kwaadaardige) huidafwijkingen, bovenooglidcorrectie, onderooglidcorrectie, correctie afstaande oren, schaamlipverkleining, littekencorrectie, M. de Quervain, mucoïd cyste, peesschede ganglion, tepelreconstructie
 Hoofdlocatie Ikazia
 14
@@ -406,7 +406,7 @@ Specialisme
 Hoofdlocatie Ikazia
 Sportpolikliniek Chirurgie
 Hoofdlocatie Ikazia
-10
+55
 Sportpolikliniek Orthopedie
 Hoofdlocatie Ikazia
 90

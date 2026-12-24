@@ -1,5 +1,5 @@
 source: https://www.catharinaziekenhuis.nl/wachttijden/
-fetched: 2026-12-21
+fetched: 2026-12-24
 
 Wachttijden en wachtlijstbemiddeling - Catharina Ziekenhuis
 Met Kerst, op 25 en 26 december, zijn onze poliklinieken, de bloedafname en radiologie gesloten.

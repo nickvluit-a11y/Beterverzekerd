@@ -1,5 +1,5 @@
 source: https://www.ziekenhuisamstelland.nl/patienten-bezoekers/wachttijden/
-fetched: 2026-12-21
+fetched: 2026-12-24
 
 Wachttijden - Ziekenhuis Amstelland
 Patiënten & bezoekers
@@ -73,14 +73,14 @@ Behandeling
 Ziekenhuis Amstelland
 Waterlinie
 Cardiologie
-42 dagen
-42 dagen
+32 dagen
+38 dagen
 Echo
-42 dagen
+32 dagen
 Hartfalen
 4 dagen
 Chirurgie
-11 dagen
+6 dagen
 18 dagen
 Kleine verrichtingen op behandelcentrum
 21 dagen
@@ -99,18 +99,19 @@ Proctologie (chirurgische behandeling rond de anus) op ok
 Verwijdering deel dikke darm
 35 dagen
 Liesbreukoperatie
-4 dagen
+1 dagen
 21 dagen
 (Vaat)chirurgische beh. Spataderen
-17 dagen
-21 dagen
+7 dagen
+6 dagen
 Navelbreuk volwassenen
+1 dag
 21 dagen
 Operatieve beh. Carp. Tunnelsyndroom
 14 dagen
 Dermatologie
-10 dagen (spoed 7 dagen)
-35 dagen
+18 dagen
+28 dagen
 Gynaecologie
 38 dagen
 35 dagen
@@ -125,31 +126,31 @@ Colposcopie
 Operatie Urine incontinentie/verzakking
 25 dagen
 Interne geneeskunde algemeen
-40 dagen
-42 dagen
+34 dagen
+47 dagen
 Hematologie
-40 dagen
+27 dagen
 Nefrologie
-63 dagen
+36 dagen
 Oncologie
-26 dagen
+19 dagen
 Maag- Darm- Leverziekten
-84 dagen
-70 dagen
+91 dagen
+91 dagen
 Gastroscopie
 14 dagen
 Coloscopie
 14 dagen
 Kaakchirurgie (MKA)
-3 dagen (tenzij acuut)
+10 dagen (tenzij acuut)
 –
 gelijk bij afspraak
 Kindergeneeskunde
 21 dagen
 –
 KNO
-21 dagen
-45 dagen
+42 dagen
+49 dagen
 Combi afspraak met gehoortest
 10 dagen
 14 dagen
@@ -169,19 +170,19 @@ Neusbijholten operatie volwassenen
 Uitwendige neuscorrectie
 60 dagen
 Longziekten
-55 dagen
+42 dagen
 Met longfunctie
 56 dagen
 –
 Neurologie
-56 dagen
-84 dagen
+60 dagen
+32 dagen
 Neurochirurgie
-56 dagen
+90 dagen
 –
 30 dagen
 Orthopedie
-2 dagen
+19 dagen
 –
 Nieuwe heup
 28 dagen
@@ -192,7 +193,7 @@ Nieuwe knie
 Voorste kruisband reconstructie
 28 dagen
 Oudergeneeskunde
-43 dagen
+42 dagen
 –
 Plastische chirurgie algemeen
 14 dagen
@@ -200,7 +201,7 @@ oncologie/borstreconstructie
 14 dagen
 102 dagen
 Pijnbestrijding/Anesthesiologie
-18 dagen
+42 dagen
 –
 Urologie
 15 dagen

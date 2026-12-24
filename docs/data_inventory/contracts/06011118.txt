@@ -11,6 +11,10 @@ Contracten zorgverzekeraars 2027
 Met welke zorgverzekeraars heeft Zuyderland een contract voor 2027?
 Zuyderland maakt ieder jaar afspraken met zorgverzekeraars over de zorgverlening in het nieuwe jaar. Vanaf half november maken zorgaanbieders bekend wat de status is van de contractering voor het komende jaar.
 Wij adviseren u om bij uw zorgverzekeraar na te vragen welke vergoeding u in 2027 krijgt. Dit kan verschillen per zorgverzekeraar én per polis.
+Let op: geen akkoord tussen Zuyderland en Zilveren Kruis over zorg in 2027
+Let op: Zuyderland heeft geen overeenkomst met zorgverzekeraar Zilveren Kruis over de vergoeding van ziekenhuiszorg in 2027. Dat kan gevolgen hebben voor de vergoeding van bepaalde zorg bij Zuyderland.
+Bent u verzekerd bij Zilveren Kruis of een betrokken verzekeringsmerk? (zie overzicht beneden). Controleer dan goed uw polisvoorwaarden en vraag uw zorgverzekeraar welke vergoeding voor uw zorg bij Zuyderland geldt.
+Zodra er nieuwe ontwikkelingen zijn, werken we deze pagina bij. Meer informatie over de onderhandelingen met Zilveren Kruis vindt u in dit nieuwsbericht .
 Let op: heeft Zuyderland in 2027 geen contract met uw zorgverzekeraar? Dan kan dit gevolgen hebben voor de kosten die u zelf moet betalen.
 Zonder contract brengt Zuyderland de zogenoemde passantenprijs in rekening. U betaalt deze rekening eerst zelf en dient deze vervolgens in bij uw zorgverzekeraar. Afhankelijk van uw polis krijgt u deze kosten geheel of gedeeltelijk vergoed.
 Wilt u extra kosten voorkomen? Controleer dan of uw polis voldoende dekking biedt in 2027.
@@ -41,97 +45,97 @@ CZ
 CZ
 ✓
 ✓
+✓
 ✗
 ✗
-✗
-✗
+✓
 Czdirect
 ✓
 ✓
+✓
 ✗
 ✗
-✗
-✗
+✓
 Just
 ✓
 ✓
+✓
 ✗
 ✗
-✗
-✗
+✓
 Nationale Nederlanden
 ✓
 ✓
+✓
 ✗
 ✗
-✗
-✗
+✓
 OHRA
 ✓
 ✓
+✓
 ✗
 ✗
-✗
-✗
+✓
 VGZ
 VGZ
-✗
+✓
 ✓
 ✓
 ✓
 ✓
 ✓
 VGZbewuzt
-✗
+✓
 ✓
 ✓
 ✓
 ✓
 ✓
 MVJP
-✗
+✓
 ✓
 ✓
 ✓
 ✓
 ✓
 Univé
-✗
+✓
 ✓
 ✓
 ✓
 ✓
 ✓
 ZEKUR
-✗
+✓
 ✓
 ✓
 ✓
 ✓
 ✓
 UMC
-✗
+✓
 ✓
 ✓
 ✓
 ✓
 ✓
 IZA
-✗
+✓
 ✓
 ✓
 ✓
 ✓
 ✓
 IZZ
-✗
+✓
 ✓
 ✓
 ✓
 ✓
 ✓
 Zorgzaam
-✗
+✓
 ✓
 ✓
 ✓
@@ -176,26 +180,26 @@ De Friesland
 ✗
 Menzis
 Anderzorg
-✗
-✗
-✗
-✗
-✗
-✗
+✓
+✓
+✓
+✓
+✓
+✓
 Menzis
-✗
-✗
-✗
-✗
-✗
-✗
+✓
+✓
+✓
+✓
+✓
+✓
 VinkVink
-✗
-✗
-✗
-✗
-✗
-✗
+✓
+✓
+✓
+✓
+✓
+✓
 Caresq/
 EUCARE
 Aevitae (incl. Care4life)
@@ -271,5 +275,8 @@ Hollandzorg
 ✓
 ✓
 ✓
+Let op!
+Zuyderland heeft geen overeenkomst met zorgverzekeraar Zilveren Kruis over de vergoeding van ziekenhuiszorg in 2027. Dat kan gevolgen hebben voor de vergoeding van bepaalde zorg bij Zuyderland.
+Lees het nieuwsbericht >
 Snel naar
 Contracten zorgverzekeraars 2026

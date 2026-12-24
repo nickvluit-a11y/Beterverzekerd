@@ -1,5 +1,5 @@
 source: https://www.frisiusmc.nl/patienten-en-bezoekers/naar-het-ziekenhuis/wachttijden
-fetched: 2026-12-21
+fetched: 2026-12-24
 
 Wachttijden › Frisius MC
 Spring naar inhoud
@@ -38,9 +38,9 @@ Polikliniekbezoek
 Wachttijden
 Cardiologie - Algemeen
 Frisius MC Heerenveen
-Wachttijd: 24 dagen 24 dagen
+Wachttijd: 8 dagen 8 dagen
 Frisius MC Lemmer
-Wachttijd: 25 dagen 25 dagen
+Wachttijd: 21 dagen 21 dagen
 Medisch Centrum Leeuwarden B.V.
 Wachttijd: 45 dagen 45 dagen
 Cardiopulmonale chirurgie
@@ -48,7 +48,7 @@ Behandeling
 Wachttijden
 Aortocoronaire bypass-operatie als zelfstandige verrichting
 Medisch Centrum Leeuwarden B.V.
-Wachttijd: 26 dagen 26 dagen
+Wachttijd: 19 dagen 19 dagen
 Chirurgie (heelkunde)
 Behandeling
 Wachttijden
@@ -58,9 +58,13 @@ Wachttijd: 165 dagen 165 dagen
 Galblaasverwijdering
 Frisius MC Heerenveen
 Wachttijd: 56 dagen 56 dagen
+Medisch Centrum Leeuwarden B.V.
+Wachttijd: 62 dagen 62 dagen
 Operatieve behandeling goedaardige aandoeningen van/rondom de anus
 Frisius MC Heerenveen
 Wachttijd: 69 dagen 69 dagen
+Medisch Centrum Leeuwarden B.V.
+Wachttijd: 44 dagen 44 dagen
 Operatieve behandeling liesbreuk (hernia inguinalis/ hernia femoralis)
 Frisius MC Heerenveen
 Wachttijd: 151 dagen 151 dagen
@@ -68,13 +72,13 @@ Operatieve behandeling meniscus en/of kniebanden (geen vers letsel, exclusief ar
 Frisius MC Heerenveen
 Wachttijd: 35 dagen 35 dagen
 Medisch Centrum Leeuwarden B.V.
-Wachttijd: 34 dagen 34 dagen
+Wachttijd: 75 dagen 75 dagen
 Operatieve behandeling navelbreuk (hernia umbilicalis) bij volwassenen
 Frisius MC Heerenveen
 Wachttijd: 315 dagen 315 dagen
 Volumereductieoperatie maag bij overgewicht
 Medisch Centrum Leeuwarden B.V.
-Wachttijd: 90 dagen 90 dagen
+Wachttijd: 87 dagen 87 dagen
 Polikliniekbezoek
 Wachttijden
 Chirurgie (heelkunde) - Algemeen
@@ -89,34 +93,33 @@ Chirurgie (heelkunde) - Mammapoli / Borstonderzoek
 Frisius MC Heerenveen
 Wachttijd: 8 dagen 8 dagen
 Medisch Centrum Leeuwarden B.V.
-Wachttijd: 6 dagen 6 dagen
+Wachttijd: 3 dagen 3 dagen
 Chirurgie (heelkunde) - Proctologie
 Frisius MC Heerenveen
-Wachttijd: 75 dagen 75 dagen
+Wachttijd: 50 dagen 50 dagen
 Medisch Centrum Leeuwarden B.V.
 Wachttijd: 50 dagen 50 dagen
 Chirurgie (heelkunde) - Vaatchirurgie
 Frisius MC Heerenveen
 Wachttijd: 35 dagen 35 dagen
 Medisch Centrum Leeuwarden B.V.
-Wachttijd: 22 dagen 22 dagen
+Wachttijd: 25 dagen 25 dagen
 d
 Dermatologie
 Behandeling
 Wachttijden
-Behandeling spataderen (endovasculaire procedure)
-Medisch Centrum Leeuwarden B.V.
-Wachttijd: 32 dagen 32 dagen
 Operatieve behandeling goedaardige aandoeningen van/rondom de anus
 Frisius MC Heerenveen
 Wachttijd: 69 dagen 69 dagen
+Medisch Centrum Leeuwarden B.V.
+Wachttijd: 44 dagen 44 dagen
 Polikliniekbezoek
 Wachttijden
 Dermatologie - Algemeen
 Frisius MC Heerenveen
 Wachttijd: 45 dagen 45 dagen
 Frisius MC Lemmer
-Wachttijd: 70 dagen 70 dagen
+Wachttijd: 80 dagen 80 dagen
 Medisch Centrum Leeuwarden B.V.
 Wachttijd: 57 dagen 57 dagen
 Dermatologie - Oncologie
@@ -140,12 +143,12 @@ Geïsoleerde/ op zichzelf staande baarmoederverwijdering
 Frisius MC Heerenveen
 Wachttijd: 37 dagen 37 dagen
 Medisch Centrum Leeuwarden B.V.
-Wachttijd: 129 dagen 129 dagen
+Wachttijd: 102 dagen 102 dagen
 Operatieve behandeling urine-incontinentie en/of verzakking bij vrouw
 Frisius MC Heerenveen
 Wachttijd: 100 dagen 100 dagen
 Medisch Centrum Leeuwarden B.V.
-Wachttijd: 157 dagen 157 dagen
+Wachttijd: 146 dagen 146 dagen
 Sterilisatie vrouw als zelfstandige verrichting
 Frisius MC Heerenveen
 Wachttijd: 58 dagen 58 dagen
@@ -154,6 +157,8 @@ Wachttijden
 Baarmoederhalsafwijkingen uitstrijkje
 Frisius MC Heerenveen
 Wachttijd: 82 dagen 82 dagen
+Medisch Centrum Leeuwarden B.V.
+Wachttijd: 14 dagen 14 dagen
 Polikliniekbezoek
 Wachttijden
 Gynaecologie - Algemeen
@@ -211,12 +216,12 @@ Plaatsen middenoorbeluchtingsbuisjes
 Frisius MC Heerenveen
 Wachttijd: 69 dagen 69 dagen
 Medisch Centrum Leeuwarden B.V.
-Wachttijd: 22 dagen 22 dagen
+Wachttijd: 25 dagen 25 dagen
 Tonsillectomie en/of adenotomie
 Frisius MC Heerenveen
 Wachttijd: 76 dagen 76 dagen
 Medisch Centrum Leeuwarden B.V.
-Wachttijd: 40 dagen 40 dagen
+Wachttijd: 57 dagen 57 dagen
 Diagnostiek
 Wachttijden
 Slaapapnoe diagnostisch onderzoek / screening
@@ -240,7 +245,7 @@ Wachttijd: 30 dagen 30 dagen
 Frisius MC Lemmer
 Wachttijd: 50 dagen 50 dagen
 Medisch Centrum Leeuwarden B.V.
-Wachttijd: 54 dagen 54 dagen
+Wachttijd: 50 dagen 50 dagen
 Kaakchirurgie
 Polikliniekbezoek
 Wachttijden
@@ -297,7 +302,7 @@ Polikliniekbezoek
 Wachttijden
 Maag, darm en leverziekten - Algemeen
 Frisius MC Heerenveen
-Wachttijd: 60 dagen 60 dagen
+Wachttijd: 50 dagen 50 dagen
 Medisch Centrum Leeuwarden B.V.
 Wachttijd: 50 dagen 50 dagen
 n
@@ -308,7 +313,7 @@ Operatieve behandeling hernia nuclei pulposi/kanaalstenose
 Frisius MC Heerenveen
 Wachttijd: 56 dagen 56 dagen
 Medisch Centrum Leeuwarden B.V.
-Wachttijd: 140 dagen 140 dagen
+Wachttijd: 196 dagen 196 dagen
 Neurologie
 Diagnostiek
 Wachttijden
@@ -329,7 +334,7 @@ Medisch Centrum Leeuwarden B.V.
 Wachttijd: 100 dagen 100 dagen
 Neurologie - Hernia nek
 Frisius MC Heerenveen
-Wachttijd: 153 dagen 153 dagen
+Wachttijd: 100 dagen 100 dagen
 Neurologie - Hernia rug
 Frisius MC Heerenveen
 Wachttijd: 100 dagen 100 dagen
@@ -341,7 +346,7 @@ Initiële staaroperatie
 Frisius MC Heerenveen
 Wachttijd: 44 dagen 44 dagen
 Medisch Centrum Leeuwarden B.V.
-Wachttijd: 57 dagen 57 dagen
+Wachttijd: 62 dagen 62 dagen
 Polikliniekbezoek
 Wachttijden
 Oogheelkunde - Algemeen
@@ -366,22 +371,22 @@ Initiële totale heupvervanging
 Frisius MC Heerenveen
 Wachttijd: 35 dagen 35 dagen
 Medisch Centrum Leeuwarden B.V.
-Wachttijd: 239 dagen 239 dagen
+Wachttijd: 217 dagen 217 dagen
 Initiële totale knie vervanging
 Frisius MC Heerenveen
 Wachttijd: 35 dagen 35 dagen
 Medisch Centrum Leeuwarden B.V.
-Wachttijd: 245 dagen 245 dagen
+Wachttijd: 240 dagen 240 dagen
 Operatieve behandeling hernia nuclei pulposi/kanaalstenose
 Frisius MC Heerenveen
 Wachttijd: 56 dagen 56 dagen
 Medisch Centrum Leeuwarden B.V.
-Wachttijd: 140 dagen 140 dagen
+Wachttijd: 196 dagen 196 dagen
 Operatieve behandeling meniscus en/of kniebanden (geen vers letsel, exclusief artroscopische behandeling)
 Frisius MC Heerenveen
 Wachttijd: 35 dagen 35 dagen
 Medisch Centrum Leeuwarden B.V.
-Wachttijd: 34 dagen 34 dagen
+Wachttijd: 75 dagen 75 dagen
 Polikliniekbezoek
 Wachttijden
 Orthopedie - Algemeen
@@ -393,27 +398,27 @@ Orthopedie - Heupklachten
 Frisius MC Heerenveen
 Wachttijd: 21 dagen 21 dagen
 Medisch Centrum Leeuwarden B.V.
-Wachttijd: 15 dagen 15 dagen
+Wachttijd: 23 dagen 23 dagen
 Orthopedie - Knieklachten
 Frisius MC Heerenveen
 Wachttijd: 21 dagen 21 dagen
 Medisch Centrum Leeuwarden B.V.
-Wachttijd: 21 dagen 21 dagen
+Wachttijd: 10 dagen 10 dagen
 Orthopedie - rugklachten
 Frisius MC Heerenveen
 Wachttijd: 21 dagen 21 dagen
 Medisch Centrum Leeuwarden B.V.
-Wachttijd: 15 dagen 15 dagen
+Wachttijd: 23 dagen 23 dagen
 Orthopedie - Schouderklachten
 Frisius MC Heerenveen
 Wachttijd: 21 dagen 21 dagen
 Medisch Centrum Leeuwarden B.V.
-Wachttijd: 21 dagen 21 dagen
+Wachttijd: 23 dagen 23 dagen
 Orthopedie - Voet en/of enkelklachten
 Frisius MC Heerenveen
 Wachttijd: 71 dagen 71 dagen
 Medisch Centrum Leeuwarden B.V.
-Wachttijd: 15 dagen 15 dagen
+Wachttijd: 23 dagen 23 dagen
 Overige
 Polikliniekbezoek
 Wachttijden
@@ -428,13 +433,13 @@ Behandeling
 Wachttijden
 Operatieve behandeling contractuur van Dupuytren
 Medisch Centrum Leeuwarden B.V.
-Wachttijd: 119 dagen 119 dagen
+Wachttijd: 182 dagen 182 dagen
 Operatieve borstreconstructie
 Medisch Centrum Leeuwarden B.V.
-Wachttijd: 208 dagen 208 dagen
+Wachttijd: 195 dagen 195 dagen
 Triggerfingerrelease
 Medisch Centrum Leeuwarden B.V.
-Wachttijd: 54 dagen 54 dagen
+Wachttijd: 59 dagen 59 dagen
 Polikliniekbezoek
 Wachttijden
 Plastische Chirurgie - Algemeen
@@ -451,7 +456,7 @@ Botdichtheidsmeting DEXA meting
 Frisius MC Heerenveen
 Wachttijd: 15 dagen 15 dagen
 Medisch Centrum Leeuwarden B.V.
-Wachttijd: 17 dagen 17 dagen
+Wachttijd: 24 dagen 24 dagen
 CT
 Frisius MC Heerenveen
 Wachttijd: 29 dagen 29 dagen
@@ -459,12 +464,12 @@ Echografie
 Frisius MC Heerenveen
 Wachttijd: 10 dagen 10 dagen
 Medisch Centrum Leeuwarden B.V.
-Wachttijd: 33 dagen 33 dagen
+Wachttijd: 31 dagen 31 dagen
 Mammografie
 Frisius MC Heerenveen
 Wachttijd: 1 dag 1 dag
 Medisch Centrum Leeuwarden B.V.
-Wachttijd: 7 dagen 7 dagen
+Wachttijd: 3 dagen 3 dagen
 MRI hersenen
 Frisius MC Heerenveen
 Wachttijd: 35 dagen 35 dagen
@@ -472,7 +477,7 @@ MRI heup(en)/ onderste extremiteit(en).
 Frisius MC Heerenveen
 Wachttijd: 35 dagen 35 dagen
 Medisch Centrum Leeuwarden B.V.
-Wachttijd: 35 dagen 35 dagen
+Wachttijd: 30 dagen 30 dagen
 MRI nek
 Frisius MC Heerenveen
 Wachttijd: 35 dagen 35 dagen
@@ -480,7 +485,7 @@ MRI rug
 Frisius MC Heerenveen
 Wachttijd: 35 dagen 35 dagen
 Medisch Centrum Leeuwarden B.V.
-Wachttijd: 25 dagen 25 dagen
+Wachttijd: 30 dagen 30 dagen
 MRI schouder(s)/bovenste extremiteit(en
 Frisius MC Heerenveen
 Wachttijd: 35 dagen 35 dagen
@@ -488,15 +493,15 @@ Röntgen
 Frisius MC Heerenveen
 Wachttijd: 0 dagen 0 dagen
 Medisch Centrum Leeuwarden B.V.
-Wachttijd: 2 dagen 2 dagen
+Wachttijd: 1 dag 1 dag
 Reumatologie
 Polikliniekbezoek
 Wachttijden
 Reumatologie - Algemeen
 Frisius MC Heerenveen
-Wachttijd: 120 dagen 120 dagen
+Wachttijd: 150 dagen 150 dagen
 Medisch Centrum Leeuwarden B.V.
-Wachttijd: 85 dagen 85 dagen
+Wachttijd: 150 dagen 150 dagen
 u
 Urologie
 Behandeling
@@ -508,15 +513,15 @@ Operatieve behandeling bij vergrote prostaat
 Frisius MC Heerenveen
 Wachttijd: 120 dagen 120 dagen
 Medisch Centrum Leeuwarden B.V.
-Wachttijd: 218 dagen 218 dagen
+Wachttijd: 38 dagen 38 dagen
 Operatieve behandeling prostaatcarcinoom
 Medisch Centrum Leeuwarden B.V.
-Wachttijd: 218 dagen 218 dagen
+Wachttijd: 38 dagen 38 dagen
 Polikliniekbezoek
 Wachttijden
 Urologie - algemeen
 Frisius MC Heerenveen
-Wachttijd: 60 dagen 60 dagen
+Wachttijd: 42 dagen 42 dagen
 Medisch Centrum Leeuwarden B.V.
 Wachttijd: 60 dagen 60 dagen
 Deel deze pagina

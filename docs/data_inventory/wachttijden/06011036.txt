@@ -1,5 +1,5 @@
 source: https://www.bravis.nl/wachttijden
-fetched: 2026-12-21
+fetched: 2026-12-24
 
 Wachttijden | Bravis
 Markdown version Ga naar hoofdinhoud
@@ -79,7 +79,7 @@ Behandeling
 7
 Galblaas verwijderen
 Behandeling
-58
+59
 56
 Operatie halsslagader
 Behandeling
@@ -87,15 +87,15 @@ Behandeling
 7
 Behandeling liesbreuk open
 Behandeling
-61
+55
 28
 Behandeling navelbreuk
 Behandeling
-37
+29
 28
 Behandeling aandoening anus
 Behandeling
-68
+53
 28
 Spatader - EVLT
 Behandeling
@@ -151,18 +151,18 @@ Polikliniek
 -
 Baarmoederverwijdering
 Behandeling
-17
+29
 -
 Eierstokkanker
 -
 -
 Sterilisatie bij de vrouw
 Behandeling
-16
+27
 -
 Stressincontinentie
 Behandeling
-37
+40
 -
 Hand- en polszorg
 Omschrijving
@@ -202,15 +202,15 @@ Polikliniek
 -
 Neus- en/of keelamandelen
 Behandeling
-43
+46
 -
 Neustussenschot
 Behandeling
-40
+53
 -
 Oorbuisjes
 Behandeling
-42
+49
 -
 Kindergeneeskunde
 Omschrijving
@@ -274,7 +274,7 @@ Polikliniek
 -
 Neurochirurgie: herniaoperatie
 Behandeling
-21
+15
 -
 Neurochirurgie: Neurolyse
 -
@@ -296,7 +296,7 @@ Polikliniek
 -
 Staaroperatie
 Behandeling
-63
+60
 180
 Visusproblemen/scheelzien <12 jaar
 Polikliniek
@@ -316,11 +316,11 @@ Polikliniek
 -
 Totale heupoperatie
 Behandeling
-20
+28
 47
 Totale knieoperatie
 Behandeling
-24
+29
 53
 Kijkoperatie knie
 Behandeling
@@ -328,7 +328,7 @@ Behandeling
 30
 Meniscus operatie
 Behandeling
-8
+18
 30
 Carpaal tunnel syndroom
 Behandeling
@@ -348,7 +348,7 @@ Behandeling
 40
 Spondylodese
 Behandeling
-34
+11
 57
 Pijncentrum Bravis
 Omschrijving
@@ -389,7 +389,7 @@ Carpaal tunnel syndroom
 -
 Dupuytren
 Behandeling
-29
+36
 -
 Triggerfinger klieven
 -
@@ -499,29 +499,29 @@ Polikliniek
 -
 Vergrote prostaat
 Behandeling
-49
+50
 -
 Operatie prostaatkanker
 Behandeling
-32
+30
 -
 Sterilisatie bij de man
 -
 -
 Besnijdenis
 Behandeling
-29
+43
 -
 Niersteen vergruizing
 -
 -
 Percutane niersteenverwijdering
 Behandeling
-22
+38
 -
 Urine-incontinentie (man)
 Behandeling
-90
+86
 -
 Uitleg wachttijden
 Wachttijden polikliniek/diagnostiek

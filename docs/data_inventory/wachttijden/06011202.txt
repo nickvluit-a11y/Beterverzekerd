@@ -1,25 +1,25 @@
 source: https://flevoziekenhuis.nl/opname-bezoek/wachttijden
-fetched: 2026-12-21
+fetched: 2026-12-24
 
 Wachttijden - Flevoziekenhuis Almere
 Wachttijden
 Laat de tekst voorlezen met ReadSpeaker webReader
 Lees voor
 Het Flevoziekenhuis streeft ernaar u zo snel mogelijk van dienst te zijn. Bij de meeste specialisten kunt u al op korte termijn terecht. Wanneer dat niet mogelijk is, is er sprake van een wachttijd. In de tabel hieronder vindt u een inschatting van de wachttijd per specialisme. Als u een specifieke specialist wilt spreken kan de wachttijd anders zijn dan in de tabel vermeld staat. Wilt u zo snel mogelijk geholpen worden? Vraag dan naar de specialist met de kortste wachttijd. Als de huisarts aangeeft dat er sprake is van spoed kunt u meestal direct terecht.
-Peildatum 9-12-2026
+Peildatum 23-12-2026
 Specialisme
 Anesthesie
 Verwachte wachttijd
 (kalenderdagen)
 Polikliniek:
 - poli Pijnbestrijding*
-56
+45
 Cardiologie
 Verwachte wachttijd
 (kalenderdagen)
 Polikliniek:
 - poli Cardiologie*
-31
+24
 Chirurgie
 Verwachte wachttijd
 (kalenderdagen)
@@ -30,10 +30,10 @@ Polikliniek:
 - proctologie
 - vaatchirurgie
 2
+16
 2
-2
-35
-7
+23
+25
 Behandeling:
 - galblaasverwijdering bij galstenen
 ​- goedaardige aandoeningen van/rondom de anus
@@ -64,7 +64,7 @@ Behandeling:
 - baarmoederverwijdering
 - incontinentie en/of verzakking bij de vrouw
 84
-58
+49
 92
 28
 35
@@ -76,9 +76,9 @@ Polikliniek:
 - endocrinologie*
 - oncologie*
 - poli Interne geneeskunde*
-48
-5
-34
+49
+8
+35
 Kaakchirurgie
 Polikliniek:
 - poli Kaakchirurgie*
@@ -96,8 +96,8 @@ Behandeling:
 -tonsillectomie en/of adenotomie
 -Plaatsen middenoorbeluchtingsbuisjes
 - neustussenschot-correctie
-8
-8
+6
+6
 60
 20
 40
@@ -111,7 +111,7 @@ Polikliniek:
 Diagnostiek:
 - slaapapneu
 - slaaponderzoek/polysomnografie
-13
+20
 60
 20
 Maag-, Darm- en Leverziekten
@@ -137,16 +137,16 @@ Neurochirurgie
 Polikliniek:
 - hernia rug
 - Poli Neurochirurgie
-65
-65
+50
+50
 Neurologie
 Verwachte wachttijd
 (kalenderdagen)
 Polikliniek:
 - hernia rug*
 - poli Neurologie*
-45
-45
+40
+40
 Oogheelkunde
 Verwachte wachttijd
 (kalenderdagen)
@@ -168,8 +168,8 @@ Behandeling:
 - kijkoperatie knie
 - nieuwe heup
 - nieuwe knie
-33
-15
+23
+2
 29
 26
 29
@@ -213,7 +213,7 @@ Verwachte wachttijd
 (kalenderdagen)
 Polikliniek:
 - poli Reumatologie*
-28
+42
 Urologie
 Verwachte wachttijd
 (kalenderdagen)

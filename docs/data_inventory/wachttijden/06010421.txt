@@ -1,5 +1,5 @@
 source: https://www.zgt.nl/afspraak-en-opname/wachttijden/
-fetched: 2026-12-21
+fetched: 2026-12-24
 
 Wachttijden | ZGT
 Wachttijden
@@ -16,42 +16,42 @@ Vind je de wachttijd te lang, neem dan contact met ons op of vraag je zorgverzek
 Wat zijn de wachttijden bij ZGT?
 De wachttijden voor polikliniekbezoeken, diagnostische onderzoeken en behandelingen worden weergegeven in kalenderdagen. Het gaat om een indicatie; de daadwerkelijke wachttijd kan afwijken. De exacte datum ontvang je bij het maken van de afspraak of in de afspraakbevestiging.
 Actuele wachttijden
-De actuele wachttijden gelden per 1 december 2026 en zijn ingedeeld per categorie.
+De actuele wachttijden gelden per 22 december 2026 en zijn ingedeeld per categorie.
 Polikliniek
 De wachttijd voor de polikliniek is de periode tussen de datum van verwijzing en de datum van je afspraak. Daarbij gaan we uit van de derde beschikbare afspraakmogelijkheid op het moment dat de afspraak wordt gemaakt.
 De getoonde wachttijden zijn standaardwachttijden. Je persoonlijke wachttijd kan hiervan afwijken, bijvoorbeeld door je medische situatie, je voorkeuren of de beschikbaarheid van de medisch specialist.
 Allergologie – regulier consult: 365
-Cardiologie – regulier consult: 17
-Cardiologie – fast-track pijn op de borst: 21
-Cardiologie – fast-track hartritme- en geleidingsstoornissen: 50
-Chirurgie – algemeen Almelo: 21
-Chirurgie – algemeen Hengelo: 4
-Vaatchirurgie: 7
-Chirurgie – gastro-enterologie: 28
+Cardiologie – regulier consult: 16
+Cardiologie – fast-track pijn op de borst: 31
+Cardiologie – fast-track hartritme- en geleidingsstoornissen: 59
+Chirurgie – algemeen Almelo: 56
+Chirurgie – algemeen Hengelo: 5
+Vaatchirurgie: 14
+Chirurgie – gastro-enterologie: 26
 Mammapoli (Borstkliniek Oost-Nederland): 1
 Chirurgie – oncologie: 2
 Traumatologie: 14
 Diabetes mellitus met ulcus: 7
-Wondpoli: 10
-Dermatologie – regulier consult: 50
+Wondpoli: 21
+Dermatologie – regulier consult: 30
 Dermatologie – urgent consult dermatoloog (incl. melanoom): 5
 Dermatologie – verdenking oncologie PCC, verdachte laesie lichaam en gelaat: 21
-Dermatologie – verdenking oncologie BCC, verdachte laesie lichaam en gelaat: 25
-MDL - regulier consult Almelo: 190
-MDL - regulier consult Hengelo: 190
-Gynaecologie – regulier consult: 300
+Dermatologie – verdenking oncologie BCC, verdachte laesie lichaam en gelaat: 21
+MDL - regulier consult Almelo: 245
+MDL - regulier consult Hengelo: 245
+Gynaecologie – regulier consult: 270
 Infertiliteit: zie FertiliteitskliniekTwente.nl
-Incontinentie vrouw / Bekkenbodempoli: 73
-Interne geneeskunde – regulier consult Almelo: 40
-Interne geneeskunde – regulier consult Hengelo: 38
-Nefrologie Almelo: 45
-Nefrologie Hengelo: 51
-Hypertensie: 64
+Incontinentie vrouw / Bekkenbodempoli: 90
+Interne geneeskunde – regulier consult Almelo: 38
+Interne geneeskunde – regulier consult Hengelo: 29
+Nefrologie Almelo: 26
+Nefrologie Hengelo: 37
+Hypertensie: 67
 Obesitascentrum: 42
 Kaakchirurgie – regulier consult: zie MST
 KNO – regulier consult Amelo: 16
-KNO – regulier consult Hengelo: 15
-KNO – consult met audiometrie Almelo: 16
+KNO – regulier consult Hengelo: 17
+KNO – consult met audiometrie Almelo: 42
 KNO – consult met audiometrie Hengelo: 15
 Kindergeneeskunde – regulier consult: 70
 Klinische geriatrie – regulier consult Almelo: 25
@@ -60,50 +60,50 @@ Geheugenpoli: 92
 Valpoli: 56
 Longziekten – regulier consult: 40
 Longziekten – oncologie: 5
-Neurologie – regulier consult Almelo: 183
-Neurologie – regulier consult Hengelo: 178
-Carpaal Tunnel Syndroom Almelo: 43
-Carpaal Tunnel Syndroom Hengelo: 45
+Neurologie – regulier consult Almelo: 213
+Neurologie – regulier consult Hengelo: 198
+Carpaal Tunnel Syndroom Almelo: 45
+Carpaal Tunnel Syndroom Hengelo: 32
 TIA-poli: 3
-Hernia / Rugpoli (ALRS) Almelo: 33
-Hernia / Rugpoli (ALRS) Hengelo: 43
-Hoofdpijnpoli: 198
+Hernia / Rugpoli (ALRS) Almelo: 32
+Hernia / Rugpoli (ALRS) Hengelo: 42
+Hoofdpijnpoli: 188
 Oogheelkunde – regulier consult: zie SpectrumOogziekenhuis.nl
 Oogheelkunde – consult optometrist: zie SpectrumOogziekenhuis.nl
 Oogheelkunde – consult orthoptist: zie SpectrumOogziekenhuis.nl
 Orthopedie (OCON): zie Ocon.nl
 Pijnbestrijding / anesthesiologie: zie Nocepta.nl
-Plastische chirurgie – regulier consult: 20
-Psychiatrie – regulier consult: 98
+Plastische chirurgie – regulier consult: 26
+Psychiatrie – regulier consult: 126
 Reumatologie – regulier consult: 200
-Revalidatie – regulier consult Almelo: 28
-Revalidatie – regulier consult Hengelo: 24
-Kinderrevalidatie Almelo: 25
-Kinderrevalidatie Hengelo: 106
+Revalidatie – regulier consult Almelo: 32
+Revalidatie – regulier consult Hengelo: 66
+Kinderrevalidatie Almelo: 74
+Kinderrevalidatie Hengelo: 113
 Urologie – regulier consult: 120
-Bekkenbodem Expertise Centrum Twente: 73
+Bekkenbodem Expertise Centrum Twente: 90
 Diagnostiek
 De wachttijd voor diagnostiek is de periode tussen het moment waarop jij samen met je huisarts of medisch specialist besluit dat diagnostisch onderzoek nodig is en de datum van het onderzoek.
 Daarbij gaan we uit van de derde beschikbare afspraakmogelijkheid op het moment dat de afspraak wordt gemaakt.
 MRI-scan (radiologie) – bovenste ledematen Almelo: 3
-MRI-scan (radiologie) – bovenste ledematen Hengelo: 9
+MRI-scan (radiologie) – bovenste ledematen Hengelo: 2
 MRI-scan (radiologie) – onderste ledematen Almelo: 3
-MRI-scan (radiologie) – onderste ledematen Hengelo: 9
-MRI-scan (radiologie) – wervelkolom Almelo: 7
-MRI-scan (radiologie) – wervelkolom Hengelo: 10
-CT-scan (radiologie) – bovenste ledematen Almelo: 10
-CT-scan (radiologie) – bovenste ledematen Hengelo: 16
-CT-scan (radiologie) – onderste ledematen Almelo: 10
-CT-scan (radiologie) – onderste ledematen Hengelo: 16
-CT-scan (radiologie) – wervelkolom Almelo: 10
-CT-scan (radiologie) – wervelkolom Hengelo: 16
-CT-scan (radiologie) – hoofd / hals Almelo: 10
-CT-scan (radiologie) – hoofd / hals Hengelo: 16
-Echo-onderzoek Almelo: 17
-Echo-onderzoek Hengelo: 17
+MRI-scan (radiologie) – onderste ledematen Hengelo: 2
+MRI-scan (radiologie) – wervelkolom Almelo: 13
+MRI-scan (radiologie) – wervelkolom Hengelo: 17
+CT-scan (radiologie) – bovenste ledematen Almelo: 16
+CT-scan (radiologie) – bovenste ledematen Hengelo: 23
+CT-scan (radiologie) – onderste ledematen Almelo: 16
+CT-scan (radiologie) – onderste ledematen Hengelo: 23
+CT-scan (radiologie) – wervelkolom Almelo: 16
+CT-scan (radiologie) – wervelkolom Hengelo: 23
+CT-scan (radiologie) – hoofd / hals Almelo: 16
+CT-scan (radiologie) – hoofd / hals Hengelo: 23
+Echo-onderzoek Almelo: 22
+Echo-onderzoek Hengelo: 23
 Coloscopie focuskliniek Hengelo: 14
 Gastroscopie focuskliniek Hengelo: 14
-Nucleaire geneeskunde – botscan: 66
+Nucleaire geneeskunde – botscan: 71
 Behandeling
 De wachttijd voor een behandeling is de periode tussen het moment waarop is besloten dat je een behandeling krijgt en de datum waarop de behandeling plaatsvindt.
 De getoonde wachttijden zijn standaardwachttijden. Je persoonlijke wachttijd kan hiervan afwijken, bijvoorbeeld door je medische situatie, je voorkeuren of de beschikbaarheid van de medisch specialist.

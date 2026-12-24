@@ -1,5 +1,5 @@
 source: https://www.mumc.nl/wachtlijsten
-fetched: 2026-12-21
+fetched: 2026-12-24
 
 Wachtlijsten | Maastricht UMC+
 Overslaan en naar de inhoud gaan
@@ -92,11 +92,11 @@ Verloskunde
 Voortplantingsgeneeskunde
 Toepassen
 Anesthesie
-Laatst aangepast: 8 december 2026 16:05
+Laatst aangepast: 22 december 2026 14:17
 Cardiologie
-Laatst aangepast: 8 december 2026 16:05
+Laatst aangepast: 22 december 2026 14:17
 Cardiothoracale chirurgie
-Laatst aangepast: 8 december 2026 16:05
+Laatst aangepast: 22 december 2026 14:17
 Chirurgie
 Polikliniek
 Dagen
@@ -114,14 +114,14 @@ Galblaas verwijdering
 1
 Operatieve behandeling liesbreuk
 49
-Laatst aangepast: 8 december 2026 16:05
+Laatst aangepast: 22 december 2026 14:17
 Dermatologie (huidziekten)
 Polikliniek
 Dagen
 Weken
 Poli Dermatologie
 30
-Laatst aangepast: 8 december 2026 16:05
+Laatst aangepast: 22 december 2026 14:17
 Endoscopie
 Diagnostiek
 Dagen
@@ -130,7 +130,7 @@ Coloscopie
 0
 Gastroscopie
 0
-Laatst aangepast: 8 december 2026 16:05
+Laatst aangepast: 22 december 2026 14:17
 Gynaecologie en Obstetrie
 Polikliniek
 Dagen
@@ -145,7 +145,7 @@ Polikliniek Gynaecologie algemeen
 66
 Polikliniek zwangere
 9
-Laatst aangepast: 8 december 2026 16:05
+Laatst aangepast: 22 december 2026 14:17
 Hart+Vaat Centrum
 Polikliniek
 Dagen
@@ -163,7 +163,7 @@ Cardiologie Hartrevalidatie
 Dotterbehandeling (PCI)
 74
 EFO/ablatie
-71
+21
 Ritme
 30
 Vaatchirurgie Arterieel
@@ -171,7 +171,7 @@ Vaatchirurgie Arterieel
 Vaatchirurgie NP Shunt
 10
 Vaatchirurgie toegangschirurgie (shunt)
--
+10
 Vaatchirurgie Veneus
 35
 Vasculair interne geneeskunde DVT
@@ -197,7 +197,7 @@ Behandeling
 Dagen
 Weken
 Ablatie en EFO (met anesthesie)
--
+60
 Ablatie en EFO (zonder anesthesie)
 -
 Ablatie en EFO (zonder anesthesie)
@@ -218,7 +218,7 @@ Open hart operatie
 55
 TAVI
 -
-Laatst aangepast: 8 december 2026 16:05
+Laatst aangepast: 22 december 2026 14:17
 Interne Geneeskunde
 Polikliniek
 Dagen
@@ -239,7 +239,7 @@ Polikliniek Interne algemeen
 30
 Polikliniek Nefrologie
 14
-Laatst aangepast: 8 december 2026 16:05
+Laatst aangepast: 22 december 2026 14:17
 Keel, Neus en Oor (KNO)
 Polikliniek
 Dagen
@@ -257,7 +257,7 @@ Primair operatieve behandeling van het neustussenschot
 101
 Tonsillectomie en/of adenotomie
 107
-Laatst aangepast: 8 december 2026 16:05
+Laatst aangepast: 22 december 2026 14:17
 Kindergeneeskunde
 Polikliniek
 Dagen
@@ -277,7 +277,7 @@ Polikliniek kinder Reumatologie
 Polikliniek kinder sociale pediatrie
 Polikliniek kindergeneeskunde algemeen
 60
-Laatst aangepast: 8 december 2026 16:05
+Laatst aangepast: 22 december 2026 14:17
 Klinische Genetica
 Polikliniek
 Dagen
@@ -292,7 +292,7 @@ Polikliniek Klinische Genetica algemeen / overige
 226
 Polikliniek Oncogenetica
 248
-Laatst aangepast: 8 december 2026 16:05
+Laatst aangepast: 22 december 2026 14:17
 Klinische neurofysiologie
 Diagnostiek
 Dagen
@@ -303,14 +303,14 @@ EEG
 14
 EMG
 4
-Laatst aangepast: 8 december 2026 16:05
+Laatst aangepast: 22 december 2026 14:17
 Longziekten
 Polikliniek
 Dagen
 Weken
 Polikliniek longziekten algemeen
 30
-Laatst aangepast: 8 december 2026 16:05
+Laatst aangepast: 22 december 2026 14:17
 Maag-, Darm- en Leverziekten
 Polikliniek
 Dagen
@@ -344,7 +344,7 @@ Coloscopie
 0
 Gastroscopie
 0
-Laatst aangepast: 8 december 2026 16:05
+Laatst aangepast: 22 december 2026 14:17
 Mondziekten, Kaak- en Aangezichtchirurgie
 Polikliniek
 Dagen
@@ -355,7 +355,7 @@ Oncologie
 5
 Orthognatie (kaakstandcorrectie)
 28
-Laatst aangepast: 8 december 2026 16:05
+Laatst aangepast: 22 december 2026 14:17
 Neurochirurgie
 Polikliniek
 Dagen
@@ -369,7 +369,7 @@ Initiële operatieve beh hernia nuclei pulposi/kanaalstenose
 27
 Neurolyse perifere zenuw, waaronder carpaal tunnel syndroom
 37
-Laatst aangepast: 8 december 2026 16:05
+Laatst aangepast: 22 december 2026 14:17
 Neurologie
 Polikliniek
 Dagen
@@ -380,7 +380,7 @@ Polikliniek Spastische MD
 30
 Polikliniek Spina Bifida
 30
-Laatst aangepast: 8 december 2026 16:05
+Laatst aangepast: 22 december 2026 14:17
 Oncologie
 Polikliniek
 Dagen
@@ -405,14 +405,14 @@ Polikliniek oncologische Longziekten
 3
 Polikliniek Urologische oncologie
 5
-Laatst aangepast: 8 december 2026 16:05
+Laatst aangepast: 22 december 2026 14:17
 Oogheelkunde
 Behandeling
 Dagen
 Weken
 Initiële staaroperatie
 83
-Laatst aangepast: 8 december 2026 16:05
+Laatst aangepast: 22 december 2026 14:17
 Orthopedie
 Polikliniek
 Dagen
@@ -442,14 +442,14 @@ Initiële totale knievervanging
 240
 Operatieve behandeling meniscus en/of kniebanden
 180
-Laatst aangepast: 8 december 2026 16:05
+Laatst aangepast: 22 december 2026 14:17
 Pijnbestrijding
 Polikliniek
 Dagen
 Weken
 Polikliniek Pijnbestrijding
 120
-Laatst aangepast: 8 december 2026 16:05
+Laatst aangepast: 22 december 2026 14:17
 Plastische Chirurgie
 Polikliniek
 Dagen
@@ -465,7 +465,7 @@ Initiële operatieve behandeling carpaal tunnel syndroom
 59
 Operatieve behandeling Dupuytren
 104
-Laatst aangepast: 8 december 2026 16:05
+Laatst aangepast: 22 december 2026 14:17
 Psychiatrie
 Polikliniek
 Dagen
@@ -488,51 +488,51 @@ Polikliniek Stemming Angst Trauma Depressie Bipolair Bipolaire Stoornissen
 280
 Polikliniek syndroom 22Q11
 570
-Laatst aangepast: 8 december 2026 16:05
+Laatst aangepast: 22 december 2026 14:17
 Radiologie
 Diagnostiek
 Dagen
 Weken
 CT - algemeen
-20
+16
 CT - hart
-29
+37
 Dexa/botdichtheidsmeting
-4
+10
 Echografie - algemeen
 1
 Echografie - hals
 10
 Echografie - musculoskeletaal
-84
+86
 Mammografie
 1
 MRI - angiografie
 35
 MRI - arthrografie
-17
+39
 MRI - buik
 15
 MRI - hals/nek
-34
+35
 MRI - hersenen
-31
+35
 MRI - heup/onderste extremiteit
 35
 MRI - rug
-34
+35
 MRI - schouder/bovenste extremiteit
 35
 Röntgenfoto
 0
-Laatst aangepast: 8 december 2026 16:05
+Laatst aangepast: 22 december 2026 14:17
 Reumatologie
 Polikliniek
 Dagen
 Weken
 Polikliniek Reumatologie
 23
-Laatst aangepast: 8 december 2026 16:05
+Laatst aangepast: 22 december 2026 14:17
 Urologie
 Polikliniek
 Dagen
@@ -570,9 +570,9 @@ Dagen
 Weken
 Sterilisatie man
 87
-Laatst aangepast: 8 december 2026 16:05
+Laatst aangepast: 22 december 2026 14:17
 Vaatchirurgie
-Laatst aangepast: 8 december 2026 16:05
+Laatst aangepast: 22 december 2026 14:17
 Afdrukken
 Deel deze pagina
 Deel deze pagina via e-mail
