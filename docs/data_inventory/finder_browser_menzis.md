@@ -1,4 +1,4 @@
-# Zorgzoeker menzis (browser-verkenning 2026-12-21)
+# Zorgzoeker menzis (browser-verkenning 2026-12-28)
 
 - start: https://www.menzis.nl/zorg-en-vergoedingen/de-zorgvinder
 - link 'Naar de Zorgvinder': /zorgvinder
@@ -14,18 +14,18 @@
 - zoekknoppen gevonden: 1
 
 - na zoeken: https://zorgvinder.menzis.nl/?search=zorgaanbieder&zoektermSearch=ziekenhuis%20%2F%20zbc&zoektermType=SPECIALISME&specialismId=220906197&afstand=35&postcode=3584CX
-- zichtbare tekst: 3,792 tekens
-- JSON-antwoorden voor/na zoeken: 8/6
+- zichtbare tekst: 3,791 tekens
+- JSON-antwoorden voor/na zoeken: 7/6
 
 ## JSON-antwoorden na het zoeken (grootste eerst)
 
 Volledige data van de grootste aanroep: finder_browser_menzis.json
 
-### POST 200 https://zorgvinder.menzis.nl/api/zadvies/MENZIS_ZZ/zorginkoop/zorgaanbieders (204,727 tekens)
+### POST 200 https://zorgvinder.menzis.nl/api/zadvies/MENZIS_ZZ/zorginkoop/zorgaanbieders (205,148 tekens)
 
 Verzonden:
 ```
-{"zorgaanbieder":{"type":""},"locatiebepaling":{"afstandKm":35,"postcode":"3584CX"},"paginaEnSortering":{"offset":0,"aantal":10,"sortering":"afstand"},"pakketIds":["H231538222"],"pakketLijst":"voor_advies_2027","zoektermId":"1160212170","specialismeIds":["220906197"],"aannameNieuwePatienten":false}
+{"zorgaanbieder":{"type":""},"locatiebepaling":{"afstandKm":35,"postcode":"3584CX"},"paginaEnSortering":{"offset":0,"aantal":10,"sortering":"afstand"},"pakketIds":["H231538222"],"pakketLijst":"voor_advies_2027","zoektermId":"1168473521","specialismeIds":["220906197"],"aannameNieuwePatienten":false}
 ```
 ```
 {
@@ -149,7 +149,7 @@ Verzonden:
 {
   "TYPE_ZORGAANBIEDER" : [ ],
   "SPECIALISME" : [ {
-    "id" : "1160212170",
+    "id" : "1168473521",
     "weergaveWaarde" : "Ziekenhuis / ZBC",
     "zoekWaarde" : "ziekenhuis / zbc",
     "zoektermType" : "SPECIALISME",
@@ -158,67 +158,67 @@ Verzonden:
   "AANDOENING" : [ ],
   "BEHANDELING" : [ ],
   "VESTIGING" : [ {
-    "id" : "1160212151",
+    "id" : "1168473502",
     "weergaveWaarde" : "Ziekenhuisgroep Twente (Psychiatrie) (Vestiging)",
     "zoekWaarde" : "ziekenhuisgroep twente (psychiatrie)",
     "zoektermType" : "VESTIGING",
     "referentieId" : "51159679"
   }, {
-    "id" : "1160212160",
+    "id" : "1168473511",
     "weergaveWaarde" : "Ziekenhuis Nij Smellinghe, loc. Dokkum (Vestiging)",
     "zoekWaarde" : "ziekenhuis nij smellinghe, loc. dokkum",
     "zoektermType" : "VESTIGING",
     "referentieId" : "214346381"
   }, {
-    "id" : "1160212147",
+    "id" : "1168473498",
     "weergaveWaarde" : "Ziekenhuis Gelderse Vallei (ZGV) (Vestiging)",
     "zoekWaarde" : "ziekenhuis gelderse vallei (zgv)",
     "zoektermType" : "VESTIGING",
     "referentieId" : "51226417"
   }, {
-    "id" : "1160212150",
+    "id" : "1168473501",
     "weergaveWaarde" : "Ziekenhuis Gelderse Vallei (ZGV), polikliniek Wageningen (Vestiging)",
     "zoekWaarde" : "ziekenhuis gelderse vallei (zgv), polikliniek wageningen",
     "zoektermType" : "VESTIGING",
     "referentieId" : "215437063"
   }, {
-    "id" : "1160212156",
+    "id" : "1168473507",
     "weergaveWaarde" : "Ziekenhuis Groep Twente (ZGT), loc. buitenpolikliniek Rijssen (Vestiging)",
     "zoekWaarde" : "ziekenhuis groep twente (zgt), loc. buitenpolikliniek rijssen",
     "zoektermType" : "VESTIGING",
     "referentieId" : "51225952"
   }, {
-    "id" : "1160212158",
+    "id" : "1168473509",
     "weergaveWaarde" : "Ziekenhuis Nij Smellinghe (Vestiging)",
     "zoekWaarde" : "ziekenhuis nij smellinghe",
     "zoektermType" : "VESTIGING",
     "referentieId" : "51225903"
   }, {
-    "id" : "1160212142",
+    "id" : "1168473493",
     "weergaveWaarde" : "Ziekenhuis Amstelland (Vestiging)",
     "zoekWaarde" : "ziekenhuis amstelland",
     "zoektermType" : "VESTIGING",
     "referentieId" : "51123060"
   }, {
-    "id" : "1160212143",
+    "id" : "1168473494",
     "weergaveWaarde" : "Ziekenhuis Amstelland, loc. Gezondheidscentrum de Waterlinie (Vestiging)",
     "zoekWaarde" : "ziekenhuis amstelland, loc. gezondheidscentrum de waterlinie",
     "zoektermType" : "VESTIGING",
     "referentieId" : "51227051"
   }, {
-    "id" : "1160212148",
+    "id" : "1168473499",
     "weergaveWaarde" : "Ziekenhuis Gelderse Vallei (ZGV), loc. Barneveld (Vestiging)",
     "zoekWaarde" : "ziekenhuis gelderse vallei (zgv), loc. barneveld",
     "zoektermType" : "VESTIGING",
     "referentieId" : "215437364"
   }, {
-    "id" : "1160212149",
+    "id" : "1168473500",
     "weergaveWaarde" : "Ziekenhuis Gelderse Vallei (ZGV), loc. polikliniek Veenendaal (Vestiging)",
     "zoekWaarde" : "ziekenhuis gelderse vallei (zgv), loc. polikliniek veenendaal",
     "zoektermType" : "VESTIGING",
     "referentieId" : "215436846"
   }, {
-    "id" : "1160212154",
+    "id" : "1168473505",
     "weergaveWaarde" : "Ziekenhuis Groep Twente (ZGT), loc. Almelo (Vestiging)",
     "zoekWaarde" : "ziekenhuis groep twente (zgt), loc. almelo",
     "zoektermType" : "VESTIGING",
@@ -239,12 +239,12 @@ Verzonden:
 
 Verzonden:
 ```
-{"zoektermId":"1160212170","locatiebepaling":{"afstandKm":35,"postcode":"3584CX"}}
+{"zoektermId":"1168473521","locatiebepaling":{"afstandKm":35,"postcode":"3584CX"}}
 ```
 ```
 {
   "zoekterm" : {
-    "id" : "1160212170",
+    "id" : "1168473521",
     "weergaveWaarde" : "Ziekenhuis / ZBC",
     "zoekWaarde" : "ziekenhuis / zbc",
     "zoektermType" : "SPECIALISME",

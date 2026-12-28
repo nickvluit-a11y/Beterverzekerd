@@ -1,11 +1,11 @@
 # Zorgzoekers van verzekeraars (verkenning)
 
-Run: 2026-12-21. Alleen kijken, niets massaal ophalen.
+Run: 2026-12-28. Alleen kijken, niets massaal ophalen.
 
 ## CZ
 
 - URL: https://zorgvinder.cz.nl/resultaten/ziekenhuis/utrecht?afstand=10&jaar=2027
-- status: 200, eind-URL: https://zorgvinder.cz.nl/resultaten/ziekenhuis/utrecht?afstand=10&jaar=2027&naam=&patientervaring=0&sortering=2&vergoedbv=ja%2Cinclafsp, 231,645 tekens HTML
+- status: 200, eind-URL: https://zorgvinder.cz.nl/resultaten/ziekenhuis/utrecht?afstand=10&jaar=2027&naam=&patientervaring=0&sortering=2&vergoedbv=ja%2Cinclafsp, 231,495 tekens HTML
 - zichtbare tekst (begin): Ziekenhuis - Utrecht - Vind de beste zorg voor jou - CZ Ga naar de inhoud Ga naar het einde Menu Mijn CZ Zoeken Consument Zakelijk ZZP Zorgaanbieder Over CZ Mijn CZ Consument Zorgverzekering Alle verzekeringen Basisverzekeringen Aanvullende verzekeringen Tandartsverzekeringen Mijn verzekering Zorgverzekering kiezen Collectieve verzekering CZdirect verzekeringen Zorg in het buitenland Zorgverzekeri
 
 Mogelijke data-endpoints:
@@ -40,7 +40,7 @@ Scripts:
 ## VGZ
 
 - URL: https://www.vgz.nl/zorg-regelen/zorgzoeker
-- status: 200, eind-URL: https://www.vgz.nl/zorg-regelen/zorgzoeker, 194,841 tekens HTML
+- status: 200, eind-URL: https://www.vgz.nl/zorg-regelen/zorgzoeker, 195,115 tekens HTML
 - zichtbare tekst (begin): Zorgzoeker VGZ | Vind een zorgverlener bij jou in de buurt - VGZ Werkgevers Zorgaanbieders Bewindvoerders English Zorgverzekering Verzekerd bij VGZ Zorgverzekeringen Zorgverzekeringen Informatie over Alle zorgverzekeringen Basisverzekeringen Aanvullende verzekeringen Tandartsverzekeringen Collectieve verzekeringen Direct regelen Mijn zorgverzekering Zorgverzekering aanvragen Verzekering aanpassen 
 
 Mogelijke data-endpoints:
@@ -50,8 +50,8 @@ Mogelijke data-endpoints:
 - https://api.vgz.nl/zorgzoeker
 - https://cdn.vgz.nl/clf-orienteren-zoeken/main.js
 - https://cdn.vgz.nl/clf-orienteren-zoeken/styles.css
-- https://cdn.vgz.nl/sc/-/media/project/websites/vgz/vgz-website/hero-zorgzoeker-laag-lr.jpg?h=360&amp;iar=0&amp;w=1920&amp;rev=e274353b4e1f4b1a8cf01a05c2283e65&amp;hash=FE7A3368ED0B8F1354394C0A0BE86CDB
 - https://cdn.vgz.nl/sc/-/media/project/websites/vgz/vgz-website/site-images/jaarrond/zorgverlener_past_zorgzoeker_vgz.png?rev=ca8061ff0fd94393b0293bd428dddc7b
+- https://cdn.vgz.nl/sc/-/media/project/websites/vgz/vgz-website/site-images/kmt-giz/hero-zorgzoeker-laag-lr.jpg?h=360&amp;iar=0&amp;w=1920&amp;rev=3cb5c07a520846c1a1299a705c058d7f&amp;hash=70E77FE6C2AB3FE7193FB1019D8E0F46
 - https://cdn.vgz.nl/zorgzoeker/[versienummer]/vgz/assets
 - https://cdn.vgz.nl/zorgzoeker/meta/custom/ng-cdn-loader-ap.min.js
 - https://igs-za-api.vgz.nl
@@ -87,7 +87,7 @@ Scripts:
 ## Zilveren Kruis
 
 - URL: https://www.zilverenkruis.nl/consumenten/zorgzoeker
-- status: 200, eind-URL: https://www.zilverenkruis.nl/consumenten/zorgzoeker, 379,377 tekens HTML
+- status: 200, eind-URL: https://www.zilverenkruis.nl/consumenten/zorgzoeker, 382,180 tekens HTML
 - zichtbare tekst (begin): Zorgzoeker - Zilveren Kruis Abroad accessibility Achmea additional-insurance Address home Aeroplane alert-questionmark Alternative Health app-store apple arrow-down arrow-left arrow-right arrow-up Avatar average Ballpoint icons/rich/96/basic-insurance bijeenkomst Binoculars blind bones brain Calculator calender care-use Chat chaticon-zoe Checklist cheering chevron-right circle-cross Icon clock Ico
 
 Mogelijke data-endpoints:
@@ -132,7 +132,7 @@ Scripts:
 ## ONVZ
 
 - URL: https://www.onvz.nl/zorgzoeker
-- status: 200, eind-URL: https://www.onvz.nl/zorgverzekering/snel-regelen/vind-een-zorgverlener, 252,077 tekens HTML
+- status: 200, eind-URL: https://www.onvz.nl/zorgverzekering/snel-regelen/vind-een-zorgverlener, 252,505 tekens HTML
 - zichtbare tekst (begin): Zorgverlener of ziekenhuis vinden met de Zorgzoeker | ONVZ Overslaan en naar inhoud gaan Particulier Zakelijk kies een taal kies een taal: English Homepage ONVZ Zorgverzekering Klantenservice Voorwaarden en downloads Inloggen Mijn ONVZ Zoekterm Mensen zoeken vaak op: Eigen risico Zorgzoeker Contact Werkfit Declareren Zorgverzekering Vergoedingen Zorgadvies Betalen Snel regelen Informatie over Basi
 
 Mogelijke data-endpoints:

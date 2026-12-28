@@ -4958,8 +4958,8 @@
     "zorgkaartNederlandId" : "3047328",
     "etalageInformatie" : [ ],
     "pakketten" : [ {
-      "contractStatus" : "IN_ONDERHANDELING",
-      "opmerkingen" : "<h4>Bijzonderheid</h4> Deze zorgaanbieder is niet gecontracteerd voor Pijnbestrijding",
+      "contractStatus" : "GEEN_CONTRACT_WEL_VERGOED",
+      "opmerkingen" : "<h4>Bijzonderheid</h4> Deze zorgaanbieder is niet gecontracteerd voor Pijnbestrijding <h4>Plafond</h4> Mogelijk maken wij met deze zorgaanbieder een afspraak over het maximale bedrag dat de zorgaanbieder per jaar bij ons in rekening mag brengen. Dit noemen we een omzetplafond. Heeft de zorgaanbieder het omzetplafond bereikt voor dat jaar? Dan kun je voor een nieuwe behandeling misschien niet meer naar deze zorgaanbieder. Je kunt dan contact opnemen met onze afdeling Zorgadvies voor wachtlijstbemiddeling.",
       "id" : "H231538222",
       "jaar" : 2027,
       "omzetplafond" : "ONBEKEND"
@@ -5014,9 +5014,9 @@
     "email" : "stamtabellen@diakhuis.nl",
     "website" : "www.diakonessenhuis.nl",
     "telefoonnummer" : "0882505000",
-    "latitude" : 52.08190677297884,
-    "longitude" : 5.139549517466876,
-    "afstand" : 2.9,
+    "latitude" : 52.08155913221744,
+    "longitude" : 5.138269090285809,
+    "afstand" : 3.0,
     "landelijkeDekking" : false,
     "specialismen" : [ {
       "id" : "51277359",
@@ -7594,7 +7594,7 @@
       }
     } ],
     "pakketten" : [ {
-      "contractStatus" : "GEEN_CONTRACT_WEL_VERGOED",
+      "contractStatus" : "GECONTRACTEERD",
       "id" : "H231538222",
       "jaar" : 2027,
       "omzetplafond" : "ONBEKEND"
@@ -7614,9 +7614,9 @@
     "land" : "NL",
     "email" : "facturering@dianet.nl",
     "telefoonnummer" : "0308808888",
-    "latitude" : 52.08190677297884,
-    "longitude" : 5.139549517466876,
-    "afstand" : 2.9,
+    "latitude" : 52.08155913221744,
+    "longitude" : 5.138269090285809,
+    "afstand" : 3.0,
     "landelijkeDekking" : false,
     "specialismen" : [ {
       "id" : "215459781",

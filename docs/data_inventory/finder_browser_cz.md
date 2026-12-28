@@ -1,4 +1,4 @@
-# Zorgzoeker cz (browser-verkenning 2026-12-21)
+# Zorgzoeker cz (browser-verkenning 2026-12-28)
 
 - start: https://zorgvinder.cz.nl/resultaten/ziekenhuis/utrecht?afstand=999&jaar=2027
 - zoekpagina: https://zorgvinder.cz.nl/resultaten/ziekenhuis/utrecht?afstand=999&jaar=2027&naam=&patientervaring=0&sortering=2&vergoedbv=ja%2Cinclafsp
@@ -11,8 +11,8 @@
 - klikken 'meer (resultaten|laden|tonen)|toon meer|laad meer': Error
 
 - na zoeken: https://zorgvinder.cz.nl/resultaten/ziekenhuis/utrecht?afstand=999&jaar=2027&naam=&patientervaring=0&sortering=2&vergoedbv=ja%2Cinclafsp
-- zichtbare tekst: 7,627 tekens
-- JSON-antwoorden voor/na zoeken: 5/0
+- zichtbare tekst: 7,423 tekens
+- JSON-antwoorden voor/na zoeken: 3/0
 
 ## JSON-antwoorden na het zoeken (grootste eerst)
 

@@ -80,17 +80,10 @@ Alle reviews
 Actieve filters:
 Met contract
 Met omzetplafond
-15
-3
-3
-2
-3
-Grotere kaart
-Meer resultaten
-Sneltoetsen
-Kaartgegevens ©2026 GeoBasis-DE/BKG (©2009), Google
-Voorwaarden
-Een kaartfout rapporteren
+
+De kaart is tijdelijk niet beschikbaar.
+
+Opnieuw proberen
 2026
 2027
 307 zorgverleners
@@ -124,7 +117,7 @@ Neckardreef 6
 2,6 kilometer van je locatie
 Utrecht, Neckardreef 6
 
-(Nog) geen contract: wel vergoed
+Contract: vergoed
 
 Met omzetplafond
 
@@ -196,7 +189,7 @@ Soestwetering 1
 4,6 kilometer van je locatie
 Utrecht, Soestwetering 1
 
-(Nog) geen contract: wel vergoed
+Contract: vergoed
 
 Met omzetplafond
 
@@ -209,7 +202,7 @@ Van Lawick van Pabstlaan 12
 7,2 kilometer van je locatie
 De Meern, Van Lawick van Pabstlaan 12
 
-(Nog) geen contract: wel vergoed
+Contract: vergoed
 
 Met omzetplafond
 
@@ -220,7 +213,7 @@ Koekoekslaan 1
 7,9 kilometer van je locatie
 Nieuwegein, Koekoekslaan 1
 
-(Nog) geen contract: wel vergoed
+Contract: vergoed
 
 Met omzetplafond
 
@@ -233,7 +226,7 @@ Hofspoor 2
 8,4 kilometer van je locatie
 Houten, Hofspoor 2
 
-(Nog) geen contract: wel vergoed
+Contract: vergoed
 
 Met omzetplafond
 
@@ -322,7 +315,7 @@ Polanerbaan 2
 15,7 kilometer van je locatie
 Woerden, Polanerbaan 2
 
-(Nog) geen contract: wel vergoed
+Contract: vergoed
 
 Met omzetplafond
 
@@ -333,7 +326,7 @@ Polanerbaan 2
 15,7 kilometer van je locatie
 Woerden, Polanerbaan 2
 
-(Nog) geen contract: wel vergoed
+Contract: vergoed
 
 Met omzetplafond
 
@@ -416,7 +409,7 @@ Hoofdweg 1
 21,8 kilometer van je locatie
 Mijdrecht, Hoofdweg 1
 
-(Nog) geen contract: wel vergoed
+Contract: vergoed
 
 Met omzetplafond
 
