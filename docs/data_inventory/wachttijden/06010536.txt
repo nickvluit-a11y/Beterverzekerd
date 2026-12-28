@@ -1,5 +1,5 @@
 source: https://www.gelreziekenhuizen.nl/patient/toegangstijden
-fetched: 2026-12-24
+fetched: 2026-12-28
 
 Toegangstijden / wachttijden - Gelre Ziekenhuizen
 Gelre Ziekenhuizen » feed

@@ -1,5 +1,5 @@
 source: https://www.olvg.nl/uw-bezoek-aan-olvg/wachttijden
-fetched: 2026-12-24
+fetched: 2026-12-28
 
 Wachttijden per specialisatie en locatie | OLVG | OLVG
 Uw bezoek aan OLVG
@@ -17,8 +17,8 @@ Op deze pagina ziet u een overzicht van de actuele wachttijd per specialisme en 
 Voor de polikliniek is de toegangstijd de wachttijd tussen uw verwijzing en afspraak. Het gaat hier om een indicatie voor een normale afspraak. Deze tijd hangt van een paar dingen af, zoals specialisme, ernst van de klacht en beschikbaarheid van de agenda. In veel gevallen bekijkt de specialist uw verwijzing om te bepalen wanneer u een arts moet zien. Dit wordt ook wel de triage genoemd.
 Spoed heeft uiteraard altijd voorrang.
 Op Zorgkaart Nederland vindt u een overzicht van wachttijden voor andere ziekenhuizen of klinieken in Nederland.
-December 2026
-Onderstaande wachttijden zijn op 1 december 2026 bijgewerkt.
+Januari 2027
+Onderstaande wachttijden zijn op 1 januari 2027 bijgewerkt.
 Toegangstijden polikliniek
 Toegangstijden speciale polikliniekafspraken
 Wachttijden ingrepen
@@ -44,73 +44,73 @@ b) Gastro-enterologie
 -
 40 dagen
 Dermatologie
-45 dagen
+41 dagen
 -
-50 dagen
+41 dagen
 Geriatrie
-32 dagen
+36 dagen
 -
-30 dagen
+32 dagen
 Gynaecologie
 200 dagen
 -
-100 dagen
+46 dagen
 a) fertiliteit
 150 dagen
 -
-100 dagen
+120 dagen
 b) Incontinentie voor de vrouw
 85 dagen
 -
 100 dagen
 Interne Geneeskunde
-77 dagen
-77 dagen
+49 dagen
+56 dagen
 49 dagen
 a) Endocrinologie
-77 dagen
+63 dagen
 -
-77 dagen
+63 dagen
 b) Nefrologie
-56 dagen
+21 dagen
 -
-56 dagen
+21 dagen
 c) Vasculair
-28 dagen
+21 dagen
 -
-28 dagen
+49 dagen
 Keel, Neus- en Oorheelkunde
 41 dagen
 50 dagen
 50 dagen
 Kindergeneeskunde
-45 dagen
+34 dagen
 -
 73 dagen
 a) Cardiologie
-45 dagen
+46 dagen
 -
 120 dagen
 b) Reumatologie
-55 dagen
+28 dagen
 -
 120 dagen
 c) Nefrologie
-45 dagen
+34 dagen
 -
 73 dagen
 Longgeneeskunde
-21 dagen
+7 dagen
 -
-21 dagen
+7 dagen
 Maag- Darm- Leverziekten
 214 dagen
 214 dagen
 214 dagen
 Mondziekten, Kaak- en aangezichtschirurgie
-56 dagen
+58 dagen
 -
-47 dagen
+43 dagen
 Neurologie
 220 dagen
 220 dagen
@@ -120,9 +120,9 @@ Oogheelkunde
 255 dagen
 255 dagen
 a) Cataract
-40 dagen
+20 dagen
 225 dagen
-40 dagen
+19 dagen
 Orthopedie
 10 dagen
 -
@@ -183,20 +183,20 @@ Toegangstijden diagnostische onderzoeken regulier
 Locatie Oost
 Locatie West
 CT-scan
-18 dagen
-47 dagen
+61 dagen
+57 dagen
 Mammadiagnostiek niet spoed
-17 dagen
-44 dagen
+51 dagen
+54 dagen
 Mamma sneldiagnostiek
-10 dagen
-12 dagen
+2 dagen
+2 dagen
 MRI
-36 dagen
+30 dagen
 38 dagen
 Echografie
-22 dagen
-29 dagen
+30 dagen
+37 dagen
 Gastroscopie (zonder sedatie)
 120 dagen
 120 dagen
@@ -207,19 +207,19 @@ Locatie Oost
 Locatie West
 Dotterbehandeling (PCI)
 Hartcentrum
-14 dagen
+21 dagen
 -
 Hartkatheterisatie (CAG)
 Hartcentrum
-14 dagen
+21 dagen
 -
 Ablatie
 Hartcentrum
-188 dagen
+120 dagen
 -
 Devices (pacemaker, ICD)
 Hartcentrum
-14 dagen
+10 dagen
 -
 TAVI-behandeling
 Hartcentrum
@@ -243,7 +243,7 @@ Chirurgie
 -
 Liesbreuk
 Chirurgie
-60 dagen
+30 dagen
 30 dagen
 Galblaas
 Chirurgie
@@ -251,7 +251,7 @@ Chirurgie
 20 dagen
 Operatieve behandeling stress-incontinentie
 Urologie en Gynaecologie
-Urologie 60 dagen, 90 dagen (JvG)
+Urologie 30 dagen, 60 dagen (JvG)
 120 dagen (Gynaecologie)
 Operatieve behandeling kniebanden
 Orthopedie
@@ -323,7 +323,7 @@ Urologie
 -
 Operatieve behandeling bij vergrote prostaat
 Urologie
-180 dagen
+90 dagen
 -
 Operatieve behandeling prostaatcarcinoom
 Urologie

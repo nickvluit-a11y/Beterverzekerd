@@ -2,9 +2,9 @@
 
 ## cz_zorgvinder
 
-478 locaties in de zorgzoeker, 189 gekoppeld aan onze locaties, 135 organisaties met een status.
+477 locaties in de zorgzoeker, 188 gekoppeld aan onze locaties, 135 organisaties met een status.
 
-Status per organisatie: gecontracteerd 92, vergoed_als_contract 28, in_onderhandeling 15
+Status per organisatie: gecontracteerd 95, vergoed_als_contract 26, in_onderhandeling 14
 
 Niet gekoppeld (eerste 40):
 
@@ -53,7 +53,7 @@ Niet gekoppeld (eerste 40):
 
 876 locaties in de zorgzoeker, 322 gekoppeld aan onze locaties, 170 organisaties met een status.
 
-Status per organisatie: gecontracteerd 103, vergoed_als_contract 50, in_onderhandeling 17
+Status per organisatie: gecontracteerd 108, vergoed_als_contract 45, in_onderhandeling 17
 
 Niet gekoppeld (eerste 40):
 
@@ -102,7 +102,7 @@ Niet gekoppeld (eerste 40):
 
 1023 locaties in de zorgzoeker, 268 gekoppeld aan onze locaties, 167 organisaties met een status.
 
-Status per organisatie: gecontracteerd 93, vergoed_als_contract 56, in_onderhandeling 18
+Status per organisatie: gecontracteerd 105, vergoed_als_contract 46, in_onderhandeling 16
 
 Niet gekoppeld (eerste 40):
 
@@ -116,7 +116,7 @@ Niet gekoppeld (eerste 40):
 - BARTIMEUS, Van Renesselaan 30, Zeist (gecontracteerd)
 - Medinello (TopzorgGroep), loc. Zeist, Badmeester Schenkpad 14, Zeist (gecontracteerd)
 - St. Antonius Ziekenhuis, loc. polikliniek Utrecht Overvecht, Neckardreef 6, Utrecht (gecontracteerd)
-- Diakonessenhuis, loc. Zeist, Jagersingel 1, Zeist (vergoed_als_contract)
+- Diakonessenhuis, loc. Zeist, Jagersingel 1, Zeist (gecontracteerd)
 - CIR, loc. Zeist, Arnhemse Bovenweg 140, Zeist (gecontracteerd)
 - STICHTING BESTE ZORG, Amersfoortseweg 43, Huis ter Heide (gecontracteerd)
 - AC UTRECHT, Van Vollenhovenlaan 659, Utrecht (gecontracteerd)
@@ -124,7 +124,7 @@ Niet gekoppeld (eerste 40):
 - GGMD voor Doven en Slechthorenden, Kanaalweg 93, Utrecht (gecontracteerd)
 - St. Antonius Ziekenhuis, loc. polikliniek Houten, Hofspoor 2, Houten (gecontracteerd)
 - STICHTING PENTO, Burgemeester Verderlaan 15, Utrecht (gecontracteerd)
-- Bergman Clinics, loc. Bilthoven, Professor Bronkhorstlaan 10, Bilthoven (vergoed_als_contract)
+- Bergman Clinics, loc. Bilthoven, Professor Bronkhorstlaan 10, Bilthoven (gecontracteerd)
 - Proctos Kliniek, loc. Bilthoven, Professor Bronkhorstlaan 10, Bilthoven (in_onderhandeling)
 - Ceulen Klinieken, loc. Utrecht, Grauwaartsingel 476, Utrecht (gecontracteerd)
 - Het Expertisecentrum - Chirurgisch Expertisecentrum, loc. Nieuwegein, Edisonbaan 22, Nieuwegein (in_onderhandeling)
@@ -136,7 +136,7 @@ Niet gekoppeld (eerste 40):
 - MKA Kliniek, loc. Utrecht, Nieuwe Vaart 1, Vleuten (gecontracteerd)
 - Militair revalidatiecentrum Aardenburg, Korte Molenweg 3, Doorn (gecontracteerd)
 - Stichting Telezorg/ Hartis, Herenweg 43, Breukeleveen (vergoed_als_contract)
-- Diakonessenhuis, loc. Doorn, Zonnehuis 2, Doorn (vergoed_als_contract)
+- Diakonessenhuis, loc. Doorn, Zonnehuis 2, Doorn (gecontracteerd)
 - Velthuis kliniek, loc. Hilversum, Marathon 6, Hilversum (vergoed_als_contract)
 - Xpert Clinics | Oogzorg, loc. Hilversum, Marathon 2, Hilversum (vergoed_als_contract)
 - Merem behandelcentra, Soestdijkerstraatweg 129, Hilversum (in_onderhandeling)

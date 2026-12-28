@@ -1,5 +1,5 @@
 source: https://www.treant.nl/zorg/ziekenhuiszorg/wachttijden-ziekenhuiszorg
-fetched: 2026-12-24
+fetched: 2026-12-28
 
 Wachttijden ziekenhuiszorg
 Spring naar inhoud

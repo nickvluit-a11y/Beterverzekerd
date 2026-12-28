@@ -1,5 +1,5 @@
 source: https://www.nwz.nl/naar-het-ziekenhuis/wachttijden
-fetched: 2026-12-24
+fetched: 2026-12-28
 
 Wachttijden Noordwest Ziekenhuisgroep
 Naar het ziekenhuis Naar het ziekenhuis Wachttijden

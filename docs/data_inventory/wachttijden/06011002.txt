@@ -1,5 +1,5 @@
 source: https://www.maasziekenhuispantein.nl/praktische-informatie/wachttijden/
-fetched: 2026-12-24
+fetched: 2026-12-28
 
 Korte wachttijden Maasziekenhuis Pantein Beugen / Boxmeer
 Naar inhoud
@@ -28,7 +28,7 @@ Radiologie
 Reumatologie
 Revalidatie
 Urologie
-De wachttijden zijn geactualiseerd op 23-12-2026.
+De wachttijden zijn geactualiseerd op 24-12-2026.
 Bij het Maasziekenhuis doen wij er alles aan om u zo snel mogelijk van dienst te zijn. Voor de meeste behandelingen geldt een korte wachttijd.
 C
 Cardiologie

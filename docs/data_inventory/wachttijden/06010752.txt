@@ -1,5 +1,5 @@
 source: https://www.dijklander.nl/praktische-informatie/wachttijden
-fetched: 2026-12-24
+fetched: 2026-12-28
 
 Wachttijden | Dijklander Ziekenhuis
 Overslaan en naar de inhoud gaan
@@ -58,22 +58,22 @@ Dijkland Clinics
 3 dagen
 Regulier
 -
-18 dagen
+15 dagen
 10 dagen
 -
 Dermatologie
 Polikliniek
 Regulier
-31 dagen
-30 dagen
-55 dagen
-55 dagen
+35 dagen
+35 dagen
+52 dagen
+48 dagen
 Geriatrie (ouderengeneeskunde)
 Polikliniek
 Regulier
 -
-28 dagen
-46 dagen
+22 dagen
+42 dagen
 -
 Gynaecologie
 Polikliniek
@@ -86,8 +86,8 @@ Interne geneeskunde
 Polikliniek
 Regulier
 -
-68 dagen
-88 dagen
+71 dagen
+82 dagen
 -
 Keel-, neus- en oorheelkunde (KNO)
 Polikliniek
@@ -100,23 +100,23 @@ Kind en Jeugd
 Polikliniek
 Regulier
 -
-60 dagen
-60 dagen
+50 dagen
+50 dagen
 60 dagen
 Longgeneeskunde
 Polikliniek
 Regulier
 -
-57 dagen
-54 dagen
+51 dagen
+51 dagen
 -
 Maag-, darm- en leverziekten (MDL)
 Polikliniek
 Regulier
 -
-90 dagen
-90 dagen
-90 dagen
+70 dagen
+70 dagen
+70 dagen
 Mondziekten, kaak- en aangezichtschirurgie (MKA)
 Behandeling
 Kaakchirurgie
@@ -162,10 +162,10 @@ Dijkland Clinics
 10 dagen
 10 dagen
 Regulier
-38 dagen
+44 dagen
+28 dagen
+37 dagen
 36 dagen
-39 dagen
-43 dagen
 Plastische chirurgie
 Polikliniek
 Algemeen
@@ -177,44 +177,44 @@ Psychiatrie
 Polikliniek
 POP-intake
 -
-16 dagen
-16 dagen
+21 dagen
+21 dagen
 -
 Regulier
 -
-33 dagen
-33 dagen
+48 dagen
+48 dagen
 -
 Radiologie en nucleaire geneeskunde
 Onderzoek
 CT-scan
 -
-12 dagen
-11 dagen
+36 dagen
+30 dagen
 -
 Echografie
 -
-24 dagen
-2 dagen
+27 dagen
+22 dagen
 200 dagen
 MRI-scan
 -
-15 dagen
-7 dagen
+29 dagen
+8 dagen
 -
 Reumatologie
 Polikliniek
 Regulier
 -
-190 dagen
-120 dagen
+150 dagen
+90 dagen
 30 dagen
 Revalidatiegeneeskunde
 Polikliniek
 Regulier
 -
-59 dagen
-44 dagen
+58 dagen
+37 dagen
 -
 Urologie
 Polikliniek
