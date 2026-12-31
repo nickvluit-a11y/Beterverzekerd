@@ -1,5 +1,5 @@
 source: https://www.tergooi.nl/goed-om-weten/wachttijden/
-fetched: 2026-12-28
+fetched: 2026-12-31
 
 Wachttijden in Tergooi MC - Tergooi MC
 Tergooi MC » feed
@@ -36,13 +36,11 @@ Dermatologie
 Gastro-enterologie (MDL)
 30
 Geriatrie
-30
+20
 Gynaecologie
 45
-Hart- en longrevalidatie
-16
 Interne Geneeskunde
-56
+48
 Keel-, Neus- Oorheelkunde
 21
 Kindergeneeskunde
@@ -52,13 +50,13 @@ Longziekten (combinatieafspraak)
 Mondziekten, Kaak- en Aangezichtschirurgie
 12
 Neurochirurgie
-70
+66
 Neurologie
-70
+66
 Oogheelkunde
 52
 Orthopedie
-16
+27
 Orthoptie
 90
 Pijnbestrijding / anesthesiologie
@@ -70,137 +68,136 @@ Psychiatrie
 Reumatologie
 120
 Urologie
-25
+40
 Behandelingen
 Wachttijd in dagen
 Chirurgie
 Behandeling spataderen – endovasculair
-46
+81
 Galblaasverwijdering
-49
+51
 Operatie goedaardige aandoening van/rondom anus
-47
+55
 Operatie liesbreuk (TEPP hernia inguinalis scopisch)
 98
 Operatie navelbreuk (volwassenen)
-55
+48
 Operatie open liesbreuk (hernia inguinalis/hernia femoralis)
-45
+50
 Dermatologie
 2
 Behandeling spataderen – endovasculair
-78
+82
 Mohs chirurgie
-52
+50
 Dialysecentrum
 Dialyse
 0
 Gynaecologie
 Baarmoederverwijdering
-42
+43
 Operatie stressincontinentie vrouw
-71
+67
 Sterilisatie vrouw
-24
+17
 Keel-, Neus- en Oorheelkunde (KNO)
 Amandelen verwijderen (kinderen)
-120
+91
 Amandelen verwijderen (volwassenen)
-120
+91
 Neustussenschot operatie
-84
+88
 Plaatsen middenoorbeluchtingsbuisjes (kinderen)
-56
+52
 Mondziekten, Kaak- en Aangezichtschirurgie
 0
 Apexresectie(s) / wortelpuntbehandeling op de OK
 120
 Apexresectie(s) / wortelpuntbehandeling op de poli
-9
+7
 Extractie gebitselement(en) op de OK
 120
 Extractie gebitselement(en) op de poli
-9
+7
 Neurochirurgie
 Carpaal tunnel syndroom – zenuwbehandeling
-37
+42
 Operatie hernia / kanaalstenose
 26
 Oogheelkunde
 Ooglidcorrectie
 45
 Staaroperatie
-14
+15
 Orthopedie
 Heupvervanging / totale heupprothese
 56
 Kijkoperatie knie
 15
 Knievervanging / totale knieprothese
-49
+57
 Meniscus operatie /kniebanden
-10
+12
 Plastische chirurgie
 Carpaal tunnel syndroom – operatie
-8
+42
 Ooglidcorrectie
-19
+42
 Operatie Dupuytren
-66
+64
 Operatieve borstreconstructie
-18
+70
 Triggerfingerrelease
-22
+17
 Urologie
 Besnijdenis als zelfstandige verrichting
-120
+83
 Operatie vergrote prostaat (gewone OK)
-68
+42
 Operatie vergrote prostaat (grote laser)
 120
 Operatie vergrote prostaat (kleine laser)
 120
 Sterilisatie man
-58
+74
 Vergruizing niersteen
-33
+26
 Diagnostiek
 Wachttijd in dagen
 Gastro-enterologie
 Colonoscopie
-16
+9
 Gastroscopie
-21
+22
 Gynaecologie
 Baarmoederhalsafwijkingen uitstrijkje
 30
 KCHL
 Bloedafname
-13
 Radiologie
 Botdichtheidsmeting DEXA meting
-14
+8
 CT-Scan
-16
+24
 Echografie
-4
+9
 Mammografie
-7
+8
 MRI hersenen
-7
+2
 MRI heup/onderste extremiteiten
-10
+14
 MRI nek
-7
+2
 MRI rug
-7
+2
 MRI schouders/bovenste extremiteiten
-4
+16
 Röntgen
 0
 Afhankelijk van uw klachten of aandoening kan de wachttijd per patiënt verschillen. Meer over wachttijden .
 Update:
-30-11-2026
+30-12-2026
 In het wachttijdenoverzicht gaat het om de wachttijd in dagen. De gegevens worden elke maand bijgewerkt.
 Wachttijdbemiddeling
 Wanneer u de wachttijd te lang vindt, kunt u contact met ons opnemen, of uw zorgverzekeraar vragen om wachtlijstbemiddeling.

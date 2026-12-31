@@ -1,5 +1,5 @@
 source: https://www.dijklander.nl/praktische-informatie/wachttijden
-fetched: 2026-12-28
+fetched: 2026-12-31
 
 Wachttijden | Dijklander Ziekenhuis
 Overslaan en naar de inhoud gaan
@@ -177,13 +177,13 @@ Psychiatrie
 Polikliniek
 POP-intake
 -
-21 dagen
-21 dagen
+25 dagen
+25 dagen
 -
 Regulier
 -
-48 dagen
-48 dagen
+28 dagen
+28 dagen
 -
 Radiologie en nucleaire geneeskunde
 Onderzoek

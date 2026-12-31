@@ -1,4 +1,4 @@
-# NZa wachttijden (2026-12-28)
+# NZa wachttijden (2026-12-31)
 
 269,135 rijen in het bronbestand, 27 peildata (2025-12-23 t/m 2026-12-22).
 

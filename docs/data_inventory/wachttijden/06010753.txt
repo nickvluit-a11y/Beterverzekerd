@@ -1,5 +1,5 @@
 source: https://www.bovenij.nl/praktische-informatie/wachttijden
-fetched: 2026-12-28
+fetched: 2026-12-31
 
 Wachttijden - BovenIJ
 Naar hoofdinhoud

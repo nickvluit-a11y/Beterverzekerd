@@ -1,5 +1,5 @@
 source: https://www.asz.nl/wachttijden/
-fetched: 2026-12-28
+fetched: 2026-12-31
 
 Wachttijden | Ziekenhuis met hoofd, hart en ziel
 Praktische informatie

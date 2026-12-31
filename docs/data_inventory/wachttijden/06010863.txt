@@ -1,5 +1,5 @@
 source: https://www.spijkenissemc.nl/patienten/wachttijden/
-fetched: 2026-12-28
+fetched: 2026-12-31
 
 Wachttijden - Spijkenisse Medisch Centrum
 oEmbed (JSON) oEmbed (XML)

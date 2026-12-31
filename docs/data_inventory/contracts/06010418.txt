@@ -65,10 +65,13 @@ Waar kan ik zien of Saxenburgh een contract heeft met mijn zorgverzekeraar?
 Op deze pagina vindt u een overzicht van de zorgverzekeraars waarmee Saxenburgh afspraken heeft gemaakt voor 2027.
 Zijn de onderhandelingen nog niet afgerond? Dan werken we eraan om goede afspraken te maken. Zodra er meer duidelijkheid is, werken we het overzicht bij.
 Heeft u vragen over de vergoeding van uw behandeling? Neem dan contact op met uw zorgverzekeraar. Die kan u vertellen wat uw polis precies vergoedt.
+Wat is de passantenprijslijst?
+In de passantenprijslijst staan de tarieven voor ziekenhuiszorg die een ziekenhuis in rekening brengt aan patiënten waarvoor geen contractuele prijsafspraak met de zorgverzekeraar geldt. Deze tarieven gelden bijvoorbeeld als je niet verzekerd bent of als Saxenburgh geen contract heeft met jouw zorgverzekeraar. Ook kunnen deze tarieven gelden voor buitenlandse patiënten.
+Bekijk hier de passantenprijslijst van Saxenburgh.
 pagebreak#toggle"
 class="flex w-full py-20 items-center text-sm font-bold text-brown-500 hover:underline"
 >
-Toon nog 4 vragen
+Toon nog 5 vragen
 Contracten met zorgverzekeraars voor ziekenhuiszorg
 Heeft uw zorgverzekeraar een contract afgesloten met Saxenburgh Medisch Centrum, dan krijgt u uw zorgkosten in ons ziekenhuis door uw zorgverzekeraar vergoed.
 Heeft uw zorgverzekeraar geen contract met ons ziekenhuis, dan bestaat er een kans dat u een deel van de zorg zelf moet betalen. In dat geval krijgt u de rekening zelf thuis. Deze rekening kunt u indienen bij uw zorgverzekeraar, zij bepalen wat er aan u wordt vergoed.

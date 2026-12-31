@@ -1,5 +1,5 @@
 source: https://www.catharinaziekenhuis.nl/wachttijden/
-fetched: 2026-12-28
+fetched: 2026-12-31
 
 Wachttijden en wachtlijstbemiddeling - Catharina Ziekenhuis
 Op Nieuwjaarsdag, 1 januari, zijn onze poliklinieken, de bloedafname en radiologie gesloten.

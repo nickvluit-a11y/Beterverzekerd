@@ -1,6 +1,6 @@
 # Contractpagina's ophalen
 
-Laatste run: 2026-12-28.
+Laatste run: 2026-12-31.
 
 | AGB | resultaat | URL |
 |---|---|---|
@@ -52,7 +52,7 @@ Laatste run: 2026-12-28.
 | 06010857 | ok (html, 0 tabellen) | https://reinierdegraaf.nl/kosten-en-verzekeringen |
 | 06010805 | ok (html, 0 tabellen) | https://www.vanweelbethesda.nl/ikkomvooreenbehandeling/algemenebehandelinformatie/zvt/zorgverzekeringenpolisvoorwaarden |
 | 06011033 | ok (html, 0 tabellen) | https://www.amphia.nl/patienten-en-bezoekers/uw-afspraak/kosten-en-verzekering |
-| 06010863 | ok (html, 2 tabellen) | https://www.spijkenissemc.nl/zorgverzekering-en-kosten-voor-zorg/ |
+| 06010863 | ok (html, 3 tabellen) | https://www.spijkenissemc.nl/zorgverzekering-en-kosten-voor-zorg/ |
 | 06011037 | ok (html, 1 tabellen) | https://www.etz.nl/actueel/contractering-zorg-2027/ |
 | 06011118 | ok (html, 2 tabellen) | https://zuyderland.nl/contracten-zorgverzekeraars-2027/ |
 | 06011009 | ok (html, 0 tabellen) | https://www.catharinaziekenhuis.nl/prijzen-en-vergoedingen/contracten-zorgverzekeraars/ |

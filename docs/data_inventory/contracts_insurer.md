@@ -2,9 +2,9 @@
 
 ## cz_zorgvinder
 
-477 locaties in de zorgzoeker, 188 gekoppeld aan onze locaties, 135 organisaties met een status.
+478 locaties in de zorgzoeker, 189 gekoppeld aan onze locaties, 135 organisaties met een status.
 
-Status per organisatie: gecontracteerd 95, vergoed_als_contract 26, in_onderhandeling 14
+Status per organisatie: gecontracteerd 99, vergoed_als_contract 23, in_onderhandeling 13
 
 Niet gekoppeld (eerste 40):
 
@@ -51,9 +51,9 @@ Niet gekoppeld (eerste 40):
 
 ## vgz_zorgzoeker
 
-876 locaties in de zorgzoeker, 322 gekoppeld aan onze locaties, 170 organisaties met een status.
+865 locaties in de zorgzoeker, 312 gekoppeld aan onze locaties, 168 organisaties met een status.
 
-Status per organisatie: gecontracteerd 108, vergoed_als_contract 45, in_onderhandeling 17
+Status per organisatie: gecontracteerd 109, vergoed_als_contract 46, in_onderhandeling 13
 
 Niet gekoppeld (eerste 40):
 
@@ -100,19 +100,19 @@ Niet gekoppeld (eerste 40):
 
 ## menzis_zorgvinder
 
-1023 locaties in de zorgzoeker, 268 gekoppeld aan onze locaties, 167 organisaties met een status.
+1023 locaties in de zorgzoeker, 267 gekoppeld aan onze locaties, 167 organisaties met een status.
 
-Status per organisatie: gecontracteerd 105, vergoed_als_contract 46, in_onderhandeling 16
+Status per organisatie: gecontracteerd 110, vergoed_als_contract 42, in_onderhandeling 15
 
 Niet gekoppeld (eerste 40):
 
 - UMC Utrecht, loc. Wilhelmina Kinderziekenhuis (WKZ), Lundlaan 6, Utrecht (vergoed_als_contract)
 - Prinses Maxima Centrum voor Kinderoncologie, Heidelberglaan 25, Utrecht (gecontracteerd)
 - Medinello (TopzorgGroep), loc. Utrecht, Weg naar Rhijnauwen 3, Utrecht (gecontracteerd)
-- De Hoogstraat Revalidatie, Rembrandtkade 10, Utrecht (in_onderhandeling)
+- De Hoogstraat Revalidatie, Rembrandtkade 10, Utrecht (vergoed_als_contract)
 - Cardiologie Centrum, loc. Utrecht, Herculesplein 379, Utrecht (gecontracteerd)
 - EERSTELIJNS BEHANDELCENTRA B.V., Herculesplein 28, Utrecht (vergoed_als_contract)
-- DIANET LOCATIE GEZONDHEIDSHUIS, Bosboomstraat 1, Utrecht (in_onderhandeling)
+- DIANET LOCATIE GEZONDHEIDSHUIS, Bosboomstraat 1, Utrecht (gecontracteerd)
 - BARTIMEUS, Van Renesselaan 30, Zeist (gecontracteerd)
 - Medinello (TopzorgGroep), loc. Zeist, Badmeester Schenkpad 14, Zeist (gecontracteerd)
 - St. Antonius Ziekenhuis, loc. polikliniek Utrecht Overvecht, Neckardreef 6, Utrecht (gecontracteerd)
@@ -141,7 +141,7 @@ Niet gekoppeld (eerste 40):
 - Xpert Clinics | Oogzorg, loc. Hilversum, Marathon 2, Hilversum (vergoed_als_contract)
 - Merem behandelcentra, Soestdijkerstraatweg 129, Hilversum (in_onderhandeling)
 - Merem, loc. Hilversum, Soestdijkerstraatweg 129, Hilversum (in_onderhandeling)
-- Ziekenhuis Rivierenland, loc. Barbara polikliniek, Elisabethdreef 4, Culemborg (vergoed_als_contract)
+- Ziekenhuis Rivierenland, loc. Barbara polikliniek, Elisabethdreef 4, Culemborg (gecontracteerd)
 - Specialistisch Behandelcentrum Zandheuvelweg (SBZ), Nieuwenoordlaan 12, Baarn (gecontracteerd)
 - Eurocept Clinics, loc. Amersfoort, Maatweg 3, Amersfoort (in_onderhandeling)
 - Andros Blaascentrum (onderdeel van Xpert Clinics), loc. Baarn, Hermesweg 15, Baarn (in_onderhandeling)

@@ -1,5 +1,5 @@
 source: https://www.mumc.nl/wachtlijsten
-fetched: 2026-12-28
+fetched: 2026-12-31
 
 Wachtlijsten | Maastricht UMC+
 Overslaan en naar de inhoud gaan
